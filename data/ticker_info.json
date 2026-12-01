@@ -1861,6 +1861,13 @@
       "type": "ETF"
     }
   },
+  "AFLR": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "AFMC": {
     "info": {
       "industry": "ETF",
@@ -5869,13 +5876,6 @@
     "info": {
       "industry": "Credit Services",
       "sector": "Financial Services",
-      "type": "Stock"
-    }
-  },
-  "ATLCL": {
-    "info": {
-      "industry": "n/a",
-      "sector": "n/a",
       "type": "Stock"
     }
   },
@@ -10541,13 +10541,6 @@
       "type": "ETF"
     }
   },
-  "BOW": {
-    "info": {
-      "industry": "Insurance - Property & Casualty",
-      "sector": "Financial Services",
-      "type": "Stock"
-    }
-  },
   "BOX": {
     "info": {
       "industry": "Software - Infrastructure",
@@ -13667,13 +13660,6 @@
     "info": {
       "industry": "Gambling",
       "sector": "Consumer Cyclical",
-      "type": "Stock"
-    }
-  },
-  "CDROW": {
-    "info": {
-      "industry": "n/a",
-      "sector": "n/a",
       "type": "Stock"
     }
   },
@@ -21480,13 +21466,6 @@
       "industry": "ETF",
       "sector": "ETF",
       "type": "ETF"
-    }
-  },
-  "DV": {
-    "info": {
-      "industry": "Advertising Agencies",
-      "sector": "Communication Services",
-      "type": "Stock"
     }
   },
   "DVA": {
@@ -35722,8 +35701,8 @@
   },
   "HTOEU": {
     "info": {
-      "industry": "n/a",
-      "sector": "n/a",
+      "industry": "Utilities - Regulated Water",
+      "sector": "Utilities",
       "type": "Stock"
     }
   },
@@ -36389,13 +36368,6 @@
     "info": {
       "industry": "Utilities - Regulated Gas",
       "sector": "Utilities",
-      "type": "Stock"
-    }
-  },
-  "HZO": {
-    "info": {
-      "industry": "Specialty Retail",
-      "sector": "Consumer Cyclical",
       "type": "Stock"
     }
   },
@@ -56734,13 +56706,6 @@
       "type": "ETF"
     }
   },
-  "PBK": {
-    "info": {
-      "industry": "Engineering & Construction",
-      "sector": "Industrials",
-      "type": "Stock"
-    }
-  },
   "PBL": {
     "info": {
       "industry": "ETF",
@@ -59021,6 +58986,13 @@
       "industry": "ETF",
       "sector": "ETF",
       "type": "ETF"
+    }
+  },
+  "POWB": {
+    "info": {
+      "industry": "n/a",
+      "sector": "n/a",
+      "type": "Stock"
     }
   },
   "POWI": {
@@ -69180,13 +69152,6 @@
       "type": "ETF"
     }
   },
-  "SOVF": {
-    "info": {
-      "industry": "ETF",
-      "sector": "ETF",
-      "type": "ETF"
-    }
-  },
   "SOWG": {
     "info": {
       "industry": "Confectioners",
@@ -77916,13 +77881,6 @@
       "type": "Stock"
     }
   },
-  "VAL": {
-    "info": {
-      "industry": "Oil & Gas Drilling",
-      "sector": "Energy",
-      "type": "Stock"
-    }
-  },
   "VALE": {
     "info": {
       "industry": "Other Industrial Metals & Mining",
@@ -82748,8 +82706,8 @@
   },
   "XMAX": {
     "info": {
-      "industry": "Furnishings, Fixtures & Appliances",
-      "sector": "Consumer Cyclical",
+      "industry": "Software - Infrastructure",
+      "sector": "Technology",
       "type": "Stock"
     }
   },
@@ -84540,7 +84498,7 @@
   },
   "ZOAR": {
     "info": {
-      "industry": "Drug Manufacturers - General",
+      "industry": "Drug Manufacturers - Specialty & Generic",
       "sector": "Healthcare",
       "type": "Stock"
     }
@@ -84736,8 +84694,8 @@
   },
   "ZYN": {
     "info": {
-      "industry": "Specialty Retail",
-      "sector": "Consumer Cyclical",
+      "industry": "n/a",
+      "sector": "n/a",
       "type": "Stock"
     }
   }
