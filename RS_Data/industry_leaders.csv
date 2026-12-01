@@ -38,7 +38,7 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 4,AEO,21.95,Consumer Cyclical,Apparel Retail,91.0,92.0,97.0,94.0,0.9557,0.9386,0.0,NO,NO
 5,JILL,20.01,Consumer Cyclical,Apparel Retail,91.0,7.0,82.0,96.0,0.8745,0.8691,0.55,NO,NO
 1,SVRN,18.45,Financial Services,Asset Management,98.0,0.0,98.0,97.0,2.4572,2.2694,0.0,NO,NO
-2,DHY,16.6,Financial Services,Asset Management,98.0,67.0,57.0,34.0,0.2682,0.2582,0.0,NO,NO
+2,DHY,16.6,Financial Services,Asset Management,98.0,67.0,57.0,34.0,0.2686,0.2586,0.0,NO,NO
 3,VCTR,121.61,Financial Services,Asset Management,96.0,90.0,83.0,95.0,4.8767,4.4674,0.87,NO,NO
 4,AAMI,85.78,Financial Services,Asset Management,94.0,26.0,27.0,88.0,4.0424,3.6366,0.63,NO,NO
 5,CRBG,35.76,Financial Services,Asset Management,92.0,80.0,90.0,94.0,1.0839,1.002,0.51,NO,NO
@@ -63,7 +63,7 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 4,MUFG,20.09,Financial Services,Banks - Diversified,75.0,18.0,20.0,77.0,0.5357,0.375,0.0,NO,NO
 5,BMO,158.62,Financial Services,Banks - Diversified,74.0,15.0,34.0,50.0,3.535,3.2664,0.0,NO,NO
 1,CMTV,47.98,Financial Services,Banks - Regional,96.0,95.0,94.0,93.0,1.5021,1.4364,0.0,NO,NO
-2,FMBM,47.1,Financial Services,Banks - Regional,96.0,95.0,94.0,95.0,0.6664,0.6025,0.27,NO,NO
+2,FMBM,47.1,Financial Services,Banks - Regional,96.0,95.0,94.0,95.0,0.6664,0.6021,0.28,NO,NO
 3,EGBN,33.46,Financial Services,Banks - Regional,95.0,69.0,96.0,91.0,0.8421,0.8221,0.0,NO,NO
 4,FDBC,65.35,Financial Services,Banks - Regional,95.0,60.0,95.0,95.0,1.69,1.6221,0.0,NO,NO
 5,CFFI,106.18,Financial Services,Banks - Regional,95.0,35.0,94.0,95.0,3.0657,2.9514,0.0,NO,NO
@@ -78,7 +78,7 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 4,KDP,34.11,Consumer Defensive,Beverages - Non-Alcoholic,86.0,43.0,88.0,84.0,1.2471,1.0957,0.0,NO,NO
 5,KOF,117.86,Consumer Defensive,Beverages - Non-Alcoholic,86.0,83.0,87.0,82.0,2.7114,2.6264,0.0,NO,NO
 1,DEO,100.31,Consumer Defensive,Beverages - Wineries & Distilleries,87.0,93.0,90.0,91.0,1.9007,1.445,0.0,NO,NO
-2,CASK,16.91,Consumer Defensive,Beverages - Wineries & Distilleries,15.0,92.0,53.0,26.0,0.7089,0.6796,0.0,NO,NO
+2,CASK,16.91,Consumer Defensive,Beverages - Wineries & Distilleries,15.0,92.0,53.0,26.0,0.7086,0.6793,0.0,NO,NO
 1,SLGL,193.84,Healthcare,Biotechnology,98.0,98.0,98.0,98.0,14.6643,7.76,210.2,NO,YES
 2,KRSA,44.66,Healthcare,Biotechnology,98.0,98.0,98.0,98.0,3.5671,3.5064,2.11,NO,NO
 3,XNCR,39.98,Healthcare,Biotechnology,98.0,98.0,98.0,98.0,1.9676,1.8433,1.19,NO,NO
@@ -118,14 +118,14 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 1,DELL,328.4,Technology,Computer Hardware,95.0,1.0,4.0,6.0,37.1621,29.05,2.73,NO,NO
 2,P,106.15,Technology,Computer Hardware,94.0,3.0,93.0,91.0,10.2411,8.2445,2.99,NO,NO
 3,HPQ,30.66,Technology,Computer Hardware,91.0,41.0,82.0,74.0,1.3936,1.1936,0.0,NO,NO
-4,ANET,182.13,Technology,Computer Hardware,88.0,57.0,34.0,78.0,14.0,11.0386,2.28,NO,NO
-5,SNDK,89.83,Technology,Computer Hardware,87.0,0.0,0.0,1.0,12.8962,10.7329,0.0,NO,NO
+4,SNDK,89.83,Technology,Computer Hardware,89.0,0.0,0.0,0.0,12.46,9.5166,0.0,NO,NO
+5,ANET,182.13,Technology,Computer Hardware,88.0,57.0,34.0,78.0,14.0,11.0386,2.28,NO,NO
 1,MDLZ,66.96,Consumer Defensive,Confectioners,85.0,90.0,89.0,81.0,1.2507,1.1286,0.0,NO,NO
 2,HSY,178.06,Consumer Defensive,Confectioners,24.0,93.0,79.0,37.0,4.9236,4.5914,0.0,NO,NO
 3,TR,36.13,Consumer Defensive,Confectioners,18.0,57.0,20.0,42.0,0.9257,0.9186,0.0,NO,NO
 1,RCMT,31.44,Industrials,Conglomerates,92.0,11.0,6.0,95.0,1.6864,1.5929,0.0,NO,NO
 2,DLX,27.05,Industrials,Conglomerates,88.0,96.0,94.0,82.0,0.9607,0.9443,0.0,NO,NO
-3,GHC,1264.59,Industrials,Conglomerates,88.0,92.0,92.0,85.0,32.7103,31.3603,0.0,NO,NO
+3,GHC,1264.59,Industrials,Conglomerates,88.0,92.0,92.0,85.0,32.7107,31.3607,0.0,NO,NO
 4,MMM,190.04,Industrials,Conglomerates,88.0,91.0,91.0,91.0,4.0793,3.88,0.0,NO,NO
 5,AIRT,24.76,Industrials,Conglomerates,71.0,11.0,7.0,82.0,1.9343,1.91,0.0,NO,NO
 1,CRAI,231.12,Industrials,Consulting Services,95.0,96.0,97.0,96.0,6.9564,6.7029,0.0,NO,NO
@@ -143,7 +143,7 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 4,HBM,18.92,Basic Materials,Copper,5.0,5.0,2.0,3.0,1.355,1.0843,0.0,NO,NO
 5,ERO,21.46,Basic Materials,Copper,2.0,1.0,0.0,5.0,1.8059,1.4211,0.0,NO,NO
 1,SEZL,147.46,Financial Services,Credit Services,97.0,93.0,95.0,89.0,10.4943,9.9271,0.0,NO,NO
-2,PMTS,26.49,Financial Services,Credit Services,97.0,79.0,29.0,97.0,1.5759,1.4401,1.56,NO,NO
+2,PMTS,26.49,Financial Services,Credit Services,97.0,79.0,28.0,97.0,1.5759,1.4401,1.56,NO,NO
 3,ECPG,101.97,Financial Services,Credit Services,95.0,64.0,86.0,92.0,4.3657,4.155,0.0,NO,NO
 4,V,428.75,Financial Services,Credit Services,92.0,87.0,92.0,93.0,8.7743,8.2457,0.0,NO,NO
 5,MA,663.77,Financial Services,Credit Services,91.0,87.0,92.0,94.0,13.645,12.8607,0.0,NO,NO
@@ -180,7 +180,7 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 3,CVSA,112.88,Consumer Defensive,Education & Training Services,56.0,11.0,14.0,28.0,4.3143,4.3021,0.0,NO,NO
 4,EDU,52.11,Consumer Defensive,Education & Training Services,45.0,89.0,25.0,82.0,1.5457,1.4557,0.0,NO,NO
 5,LRN,77.77,Consumer Defensive,Education & Training Services,27.0,41.0,23.0,11.0,2.4536,2.4536,0.0,NO,NO
-1,ELC,18.03,Utilities,Electric utilities,15.0,61.0,29.0,22.0,0.2309,0.2309,0.0,NO,NO
+1,ELC,18.03,Utilities,Electric utilities,15.0,61.0,29.0,22.0,0.2324,0.2324,0.0,NO,NO
 1,ULBI,15.61,Industrials,Electrical Equipment & Parts,98.0,68.0,98.0,98.0,0.0857,0.0836,0.0,NO,NO
 2,ENR,28.17,Industrials,Electrical Equipment & Parts,96.0,96.0,97.0,96.0,1.2868,1.2354,0.0,NO,NO
 3,HAYW,16.61,Industrials,Electrical Equipment & Parts,86.0,90.0,94.0,88.0,0.5404,0.5269,0.0,NO,NO
@@ -218,11 +218,11 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 5,TEX,60.8,Industrials,Farm & Heavy Construction Machinery,72.0,91.0,47.0,74.0,2.6664,2.4471,0.0,NO,NO
 1,TSN,62.8,Consumer Defensive,Farm Products,81.0,94.0,93.0,74.0,2.06,1.865,0.0,NO,NO
 2,ALCO,37.71,Consumer Defensive,Farm Products,38.0,75.0,42.0,30.0,1.4657,1.435,0.0,NO,NO
-3,CHSCP,24.96,Consumer Defensive,Farm Products,18.0,47.0,36.0,23.0,0.3028,0.3021,0.0,NO,NO
+3,CHSCP,24.96,Consumer Defensive,Farm Products,18.0,47.0,36.0,23.0,0.3029,0.3021,0.0,NO,NO
 4,CHSCO,23.66,Consumer Defensive,Farm Products,17.0,24.0,27.0,23.0,0.4021,0.3993,0.0,NO,NO
 5,ADM,67.0,Consumer Defensive,Farm Products,17.0,11.0,11.0,12.0,1.9143,1.8086,0.0,NO,NO
 1,GJS,23.4,Finance,Finance/Rental/Leasing,61.0,79.0,77.0,65.0,0.16,0.09,0.0,NO,NO
-2,KTN,25.83,Finance,Finance/Rental/Leasing,56.0,72.0,80.0,56.0,0.0511,0.0432,0.16,NO,NO
+2,KTN,25.83,Finance,Finance/Rental/Leasing,56.0,72.0,80.0,56.0,0.0514,0.0436,0.0,NO,NO
 3,GJT,22.88,Finance,Finance/Rental/Leasing,53.0,83.0,79.0,62.0,0.0907,0.0364,0.0,NO,NO
 4,GJP,24.47,Finance,Finance/Rental/Leasing,52.0,79.0,74.0,60.0,0.0529,0.0357,0.0,NO,NO
 5,GJO,24.46,Finance,Finance/Rental/Leasing,52.0,64.0,69.0,64.0,0.0664,0.0443,0.0,NO,NO
@@ -237,8 +237,8 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 5,ICE,178.16,Financial Services,Financial Data & Stock Exchanges,87.0,92.0,91.0,90.0,3.62,3.5,0.0,NO,NO
 1,OXLCZ,25.2,Finance,Financial conglomerates,67.0,78.0,79.0,67.0,0.0181,0.0146,0.0,NO,NO
 2,BMNP,92.27,Finance,Financial conglomerates,61.0,28.0,38.0,,2.0871,1.9743,0.0,NO,NO
-3,OXLCM,24.8,Finance,Financial conglomerates,55.0,75.0,66.0,51.0,0.1931,0.1703,0.0,NO,NO
-4,OXLCG,24.86,Finance,Financial conglomerates,50.0,82.0,65.0,53.0,0.1908,0.1745,0.0,NO,NO
+3,OXLCM,24.8,Finance,Financial conglomerates,55.0,75.0,66.0,51.0,0.1929,0.17,0.0,NO,NO
+4,OXLCG,24.86,Finance,Financial conglomerates,50.0,82.0,65.0,53.0,0.1923,0.176,0.0,NO,NO
 5,OXLCL,23.86,Finance,Financial conglomerates,45.0,78.0,59.0,47.0,0.1789,0.1664,0.0,NO,NO
 1,CHEF,101.79,Consumer Defensive,Food Distribution,93.0,74.0,25.0,93.0,3.3214,3.2871,0.0,NO,NO
 2,USFD,112.01,Consumer Defensive,Food Distribution,92.0,92.0,88.0,94.0,2.6066,2.5702,0.0,NO,NO
@@ -259,13 +259,13 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 2,DKNG,17.83,Consumer Cyclical,Gambling,3.0,9.0,5.0,5.0,1.0526,1.0526,0.0,NO,NO
 3,FLUT,70.35,Consumer Cyclical,Gambling,1.0,13.0,3.0,5.0,3.947,3.927,0.0,NO,NO
 1,NFEGP,318.0,Utilities,Gas distributors,98.0,97.0,,,22.0857,21.0021,3.08,NO,NO
-1,TVC,23.74,Government,General government,50.0,68.0,68.0,56.0,0.0987,0.0905,0.0,NO,NO
+1,TVC,23.74,Government,General government,50.0,68.0,68.0,56.0,0.0993,0.0914,0.0,NO,NO
 2,TVE,23.1,Government,General government,38.0,63.0,58.0,53.0,0.1693,0.1664,0.0,NO,NO
-1,FNV,258.69,Basic Materials,Gold,77.0,94.0,62.0,85.0,10.6486,8.6479,0.0,NO,NO
+1,FNV,258.69,Basic Materials,Gold,78.0,94.0,62.0,85.0,10.6486,8.6479,0.0,NO,NO
 2,RGLD,252.48,Basic Materials,Gold,73.0,90.0,52.0,87.0,10.5229,8.5071,0.0,NO,NO
 3,CGAU,19.05,Basic Materials,Gold,73.0,23.0,12.0,83.0,0.9693,0.7514,0.0,NO,NO
 4,AUGO,67.62,Basic Materials,Gold,64.0,9.0,10.0,30.0,5.0334,3.9711,0.0,NO,NO
-5,TXR,48.14,Basic Materials,Gold,46.0,71.0,69.0,80.0,2.5389,2.1882,0.0,NO,NO
+5,TXR,48.14,Basic Materials,Gold,46.0,71.0,69.0,80.0,2.5386,2.1879,0.0,NO,NO
 1,KR,67.06,Consumer Defensive,Grocery Stores,81.0,82.0,94.0,81.0,1.8429,1.6993,0.0,NO,NO
 2,WMK,73.5,Consumer Defensive,Grocery Stores,78.0,53.0,84.0,57.0,2.4286,2.4,0.0,NO,NO
 3,NGVC,26.4,Consumer Defensive,Grocery Stores,32.0,22.0,51.0,27.0,1.2436,1.22,0.0,NO,NO
@@ -342,13 +342,13 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 5,SPOT,622.55,Communication Services,Internet Content & Information,88.0,94.0,93.0,90.0,19.2764,19.0571,0.0,NO,NO
 1,CART,57.02,Consumer Cyclical,Internet Retail,94.0,67.0,92.0,94.0,0.8718,0.8632,0.0,NO,NO
 2,PTRN,20.22,Consumer Cyclical,Internet Retail,92.0,96.0,57.0,72.0,1.2249,1.122,0.82,NO,NO
-3,ETSY,78.64,Consumer Cyclical,Internet Retail,91.0,8.0,52.0,85.0,3.8948,3.8834,0.0,NO,NO
+3,ETSY,78.64,Consumer Cyclical,Internet Retail,91.0,8.0,53.0,85.0,3.8948,3.8834,0.0,NO,NO
 4,EBAY,109.39,Consumer Cyclical,Internet Retail,87.0,16.0,86.0,58.0,3.9679,3.92,0.0,NO,NO
 5,W,97.15,Consumer Cyclical,Internet Retail,84.0,4.0,58.0,94.0,5.6953,5.4581,0.0,NO,NO
 1,METAM,50.6,Technology services,Internet software/Services,67.0,,,,1.5864,1.3843,0.0,YES,NO
-1,SAY,25.03,Miscellaneous,Investment trusts,55.0,58.0,74.0,58.0,0.0835,0.0577,0.0,NO,NO
+1,SAY,25.03,Miscellaneous,Investment trusts,55.0,58.0,74.0,58.0,0.0838,0.058,0.0,NO,NO
 2,NMFCZ,25.15,Miscellaneous,Investment trusts,55.0,58.0,71.0,60.0,0.1174,0.1174,0.0,NO,NO
-3,ECCU,25.14,Miscellaneous,Investment trusts,52.0,81.0,73.0,59.0,0.1496,0.1339,0.0,NO,NO
+3,ECCU,25.14,Miscellaneous,Investment trusts,52.0,81.0,73.0,59.0,0.1485,0.1326,0.0,NO,NO
 4,EIIA,24.95,Miscellaneous,Investment trusts,52.0,76.0,69.0,55.0,0.2282,0.2035,0.0,NO,NO
 5,GECCG,24.45,Miscellaneous,Investment trusts,48.0,78.0,73.0,52.0,0.0646,0.0279,0.0,NO,NO
 1,AOUT,17.81,Consumer Cyclical,Leisure,98.0,46.0,98.0,97.0,0.9533,0.9286,0.0,NO,NO
@@ -365,7 +365,7 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 2,WFG,69.73,Basic Materials,Lumber & Wood Production,77.0,83.0,82.0,71.0,1.9329,1.8607,0.0,NO,NO
 3,UFPI,83.88,Basic Materials,Lumber & Wood Production,30.0,85.0,70.0,76.0,2.5657,2.4971,0.0,NO,NO
 4,BCC,66.3,Basic Materials,Lumber & Wood Production,13.0,8.0,14.0,46.0,2.2691,2.1845,0.0,NO,NO
-1,SIG,113.3,Consumer Cyclical,Luxury Goods,93.0,33.0,97.0,94.0,5.9686,5.9107,0.48,NO,NO
+1,SIG,113.3,Consumer Cyclical,Luxury Goods,94.0,33.0,97.0,94.0,5.9686,5.9107,0.48,NO,NO
 2,CPRI,17.84,Consumer Cyclical,Luxury Goods,77.0,93.0,97.0,46.0,0.9714,0.8707,0.0,NO,NO
 3,TPR,130.25,Consumer Cyclical,Luxury Goods,64.0,93.0,86.0,31.0,4.5436,4.3836,0.47,NO,NO
 4,MOV,27.81,Consumer Cyclical,Luxury Goods,36.0,11.0,11.0,7.0,1.2593,1.2421,0.0,NO,NO
@@ -465,7 +465,7 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 2,ZWS,45.72,Industrials,Pollution & Treatment Controls,28.0,83.0,46.0,52.0,1.0171,0.9943,0.0,NO,NO
 3,CDZIP,18.18,Industrials,Pollution & Treatment Controls,12.0,22.0,11.0,12.0,0.7783,0.6987,0.0,NO,NO
 4,CECO,50.93,Industrials,Pollution & Treatment Controls,7.0,23.0,4.0,4.0,4.7136,4.3107,2.64,NO,NO
-1,KMPB,24.54,Finance,Property/Casualty insurance,68.0,56.0,74.0,71.0,0.1384,0.1364,0.0,NO,NO
+1,KMPB,24.54,Finance,Property/Casualty insurance,68.0,56.0,74.0,71.0,0.1406,0.1386,0.0,NO,NO
 1,WLYB,47.43,Communication Services,Publishing,92.0,33.0,44.0,91.0,0.4663,0.1499,0.0,NO,NO
 2,PSO,16.78,Communication Services,Publishing,88.0,38.0,80.0,82.0,0.27,0.23,0.0,NO,NO
 3,WLY,46.68,Communication Services,Publishing,87.0,17.0,21.0,78.0,1.6713,1.6549,0.0,NO,NO
@@ -478,7 +478,7 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 5,BNL,18.08,Real Estate,REIT - Diversified,20.0,86.0,16.0,25.0,0.3504,0.3414,0.0,NO,NO
 1,AHR,59.15,Real Estate,REIT - Healthcare Facilities,87.0,94.0,88.0,91.0,1.2156,1.2062,0.0,NO,NO
 2,WELL,245.35,Real Estate,REIT - Healthcare Facilities,87.0,88.0,84.0,90.0,5.0593,5.0414,0.0,NO,NO
-3,NHP,15.56,Real Estate,REIT - Healthcare Facilities,86.0,86.0,53.0,80.0,0.7386,0.735,0.0,NO,NO
+3,NHP,15.56,Real Estate,REIT - Healthcare Facilities,86.0,87.0,53.0,80.0,0.7386,0.735,0.0,NO,NO
 4,LTC,42.51,Real Estate,REIT - Healthcare Facilities,84.0,38.0,86.0,87.0,1.0429,1.0407,0.0,NO,NO
 5,HR,20.4,Real Estate,REIT - Healthcare Facilities,82.0,94.0,88.0,74.0,0.355,0.3464,0.0,NO,NO
 1,CLDT,15.74,Real Estate,REIT - Hotel & Motel,97.0,88.0,95.0,96.0,0.5236,0.5236,0.0,NO,NO
@@ -495,7 +495,7 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 2,AGNCO,24.55,Real Estate,REIT - Mortgage,34.0,54.0,45.0,38.0,0.2143,0.2114,0.0,NO,NO
 3,AGNCP,23.9,Real Estate,REIT - Mortgage,28.0,51.0,38.0,34.0,0.2664,0.2414,0.0,NO,NO
 4,AGNCM,23.34,Real Estate,REIT - Mortgage,23.0,44.0,32.0,29.0,0.3157,0.2943,0.0,NO,NO
-5,AGNCZ,23.47,Real Estate,REIT - Mortgage,19.0,58.0,29.0,28.0,0.3041,0.3012,0.0,NO,NO
+5,AGNCZ,23.47,Real Estate,REIT - Mortgage,19.0,58.0,29.0,27.0,0.3041,0.3012,0.0,NO,NO
 1,CUZ,29.84,Real Estate,REIT - Office,86.0,84.0,83.0,85.0,0.6571,0.635,0.0,NO,NO
 2,HIW,30.16,Real Estate,REIT - Office,85.0,57.0,64.0,86.0,0.65,0.62,0.0,NO,NO
 3,PSTL,22.81,Real Estate,REIT - Office,84.0,88.0,55.0,66.0,0.571,0.5674,0.0,NO,NO
@@ -529,14 +529,14 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 1,JOE,65.92,Real Estate,Real Estate - Diversified,63.0,19.0,73.0,75.0,1.9057,1.8143,0.0,NO,NO
 2,VTMX,34.06,Real Estate,Real Estate - Diversified,61.0,26.0,67.0,53.0,0.9356,0.8881,0.0,NO,NO
 1,TCI,45.57,Real Estate,Real Estate Services,90.0,16.0,96.0,88.0,1.5964,1.5071,0.0,NO,NO
-2,ARL,17.91,Real Estate,Real Estate Services,88.0,72.0,95.0,88.0,0.8457,0.4764,1.59,NO,NO
+2,ARL,17.91,Real Estate,Real Estate Services,88.0,72.0,95.0,88.0,0.8457,0.5229,1.59,NO,NO
 3,JLL,368.21,Real Estate,Real Estate Services,86.0,87.0,78.0,92.0,9.85,9.2971,0.0,NO,NO
 4,FSV,159.73,Real Estate,Real Estate Services,85.0,93.0,93.0,88.0,3.4069,3.2954,0.0,NO,NO
 5,BEKE,18.2,Real Estate,Real Estate Services,79.0,87.0,87.0,77.0,0.5149,0.459,0.0,NO,NO
 1,BPYPM,15.79,Finance,Real estate development,31.0,79.0,33.0,28.0,0.4043,0.375,0.77,NO,NO
-1,PMTU,25.27,Finance,Real estate investment trusts,47.0,76.0,58.0,53.0,0.162,0.1541,0.0,NO,NO
+1,PMTU,25.27,Finance,Real estate investment trusts,47.0,76.0,58.0,53.0,0.1634,0.1584,0.0,NO,NO
 2,MFAO,24.1,Finance,Real estate investment trusts,31.0,36.0,45.0,38.0,0.2041,0.1991,0.0,NO,NO
-3,CIMN,23.84,Finance,Real estate investment trusts,28.0,36.0,42.0,33.0,0.2283,0.2233,0.0,NO,NO
+3,CIMN,23.84,Finance,Real estate investment trusts,28.0,36.0,42.0,33.0,0.229,0.224,0.0,NO,NO
 4,MITN,23.83,Finance,Real estate investment trusts,26.0,28.0,38.0,32.0,0.2519,0.2351,0.0,NO,NO
 5,ADAMH,23.63,Finance,Real estate investment trusts,21.0,36.0,33.0,26.0,0.2369,0.227,0.0,NO,NO
 1,HOG,33.95,Consumer Cyclical,Recreational Vehicles,96.0,94.0,96.0,95.0,1.0921,1.0779,0.0,NO,NO
@@ -544,7 +544,7 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 3,MCFT,21.93,Consumer Cyclical,Recreational Vehicles,58.0,85.0,39.0,33.0,1.0816,1.0509,0.0,NO,NO
 4,BC,73.96,Consumer Cyclical,Recreational Vehicles,45.0,62.0,56.0,22.0,2.4671,2.4407,0.0,NO,NO
 5,WGO,31.66,Consumer Cyclical,Recreational Vehicles,43.0,88.0,86.0,81.0,1.1971,1.16,0.0,NO,NO
-1,FCNCN,22.26,Finance,Regional banks,16.0,77.0,23.0,23.0,0.4817,0.4802,0.0,NO,NO
+1,FCNCN,22.26,Finance,Regional banks,16.0,77.0,23.0,23.0,0.4814,0.48,0.0,NO,NO
 1,R,286.96,Industrials,Rental & Leasing Services,94.0,83.0,94.0,85.0,6.9971,6.6979,0.83,NO,NO
 2,AER,173.38,Industrials,Rental & Leasing Services,92.0,92.0,94.0,91.0,4.1379,3.7993,0.79,NO,NO
 3,PRG,42.5,Industrials,Rental & Leasing Services,92.0,97.0,91.0,86.0,1.6607,1.6143,0.0,NO,NO
@@ -587,7 +587,7 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 5,SYNA,116.38,Technology,Semiconductors,94.0,56.0,95.0,18.0,1.2286,1.195,0.0,NO,NO
 1,RIBBU,131.0,Financial Services,Shell Companies,98.0,99.0,98.0,98.0,23.5914,23.1821,0.0,NO,NO
 2,FVNNU,126.06,Financial Services,Shell Companies,98.0,98.0,98.0,98.0,15.2593,14.6614,0.0,NO,NO
-3,WSTNU,25.3,Financial Services,Shell Companies,98.0,98.0,98.0,98.0,1.07,0.9971,0.0,NO,YES
+3,WSTNU,25.3,Financial Services,Shell Companies,98.0,98.0,98.0,98.0,1.405,1.3321,0.0,NO,YES
 4,RFAI,36.03,Financial Services,Shell Companies,98.0,96.0,12.0,98.0,5.2389,4.8279,0.0,NO,NO
 5,RFAIU,37.25,Financial Services,Shell Companies,98.0,93.0,8.0,98.0,6.0571,5.3514,0.0,NO,NO
 1,AYA,22.03,Basic Materials,Silver,84.0,15.0,8.0,78.0,1.6779,1.2321,0.0,NO,NO
@@ -615,7 +615,7 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 3,HWKN,157.2,Basic Materials,Specialty Chemicals,90.0,83.0,97.0,59.0,3.7107,3.575,0.0,NO,NO
 4,DD,154.58,Basic Materials,Specialty Chemicals,88.0,93.0,93.0,80.0,4.2207,3.8743,0.0,NO,NO
 5,AXTA,37.33,Basic Materials,Specialty Chemicals,87.0,93.0,82.0,90.0,0.9002,0.7599,0.0,NO,NO
-1,PKOH,44.38,Industrials,Specialty Industrial Machinery,96.0,56.0,62.0,94.0,2.0543,1.9293,1.24,NO,NO
+1,PKOH,44.38,Industrials,Specialty Industrial Machinery,96.0,55.0,62.0,94.0,2.0543,1.9293,1.24,NO,NO
 2,TWIN,22.94,Industrials,Specialty Industrial Machinery,92.0,17.0,75.0,94.0,1.1493,0.9857,0.0,NO,NO
 3,MIDD,134.06,Industrials,Specialty Industrial Machinery,90.0,95.0,95.0,77.0,3.7021,3.6736,0.0,NO,NO
 4,ITT,224.5,Industrials,Specialty Industrial Machinery,88.0,93.0,92.0,88.0,7.7157,7.3179,0.74,NO,NO
@@ -651,7 +651,7 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 3,PM,182.96,Consumer Defensive,Tobacco,73.0,11.0,57.0,77.0,4.6579,4.4821,0.0,NO,NO
 4,UVV,33.35,Consumer Defensive,Tobacco,2.0,5.0,5.0,3.0,1.2486,1.2221,0.0,NO,NO
 5,TPB,50.18,Consumer Defensive,Tobacco,0.0,2.0,1.0,3.0,3.575,3.5053,0.0,NO,NO
-1,EML,31.73,Industrials,Tools & Accessories,96.0,95.0,94.0,96.0,1.78,1.7171,1.65,NO,NO
+1,EML,31.73,Industrials,Tools & Accessories,96.0,95.0,94.0,96.0,1.78,1.7171,1.66,NO,NO
 2,SWK,110.13,Industrials,Tools & Accessories,94.0,90.0,93.0,95.0,3.7243,3.4657,0.0,NO,NO
 3,TTC,106.06,Industrials,Tools & Accessories,90.0,57.0,89.0,87.0,2.1264,2.0729,0.0,NO,NO
 4,LECO,261.64,Industrials,Tools & Accessories,47.0,20.0,34.0,72.0,8.4429,8.0029,0.91,NO,NO
@@ -683,9 +683,9 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 3,OGE,50.88,Utilities,Utilities - Regulated Electric,84.0,85.0,91.0,83.0,0.6986,0.6786,0.0,NO,NO
 4,EVRG,87.02,Utilities,Utilities - Regulated Electric,82.0,82.0,88.0,80.0,1.2271,1.1971,0.0,NO,NO
 5,WEC,117.89,Utilities,Utilities - Regulated Electric,81.0,84.0,91.0,80.0,1.7236,1.6707,0.0,NO,NO
-1,HZN,79.84,Utilities,Utilities - Regulated Gas,85.0,52.0,91.0,85.0,2.5111,2.4082,0.0,NO,NO
+1,HZN,79.84,Utilities,Utilities - Regulated Gas,85.0,52.0,91.0,85.0,2.525,2.4221,0.0,NO,NO
 2,NJR,55.0,Utilities,Utilities - Regulated Gas,76.0,86.0,83.0,70.0,1.3214,1.2293,0.0,NO,NO
-3,NI,45.02,Utilities,Utilities - Regulated Gas,73.0,77.0,90.0,61.0,0.745,0.7157,0.0,NO,NO
+3,NI,45.02,Utilities,Utilities - Regulated Gas,74.0,77.0,90.0,61.0,0.745,0.7157,0.0,NO,NO
 4,CPK,136.93,Utilities,Utilities - Regulated Gas,73.0,79.0,83.0,85.0,2.4257,2.3036,0.0,NO,NO
 5,NWN,51.11,Utilities,Utilities - Regulated Gas,72.0,83.0,85.0,78.0,0.9436,0.8529,0.0,NO,NO
 1,WTRG,46.04,Utilities,Utilities - Regulated Water,89.0,91.0,92.0,92.0,0.9679,0.8743,0.0,NO,NO
@@ -705,6 +705,6 @@ IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS P
 5,WCN,183.67,Industrials,Waste Management,85.0,78.0,91.0,90.0,4.985,4.895,0.0,NO,NO
 1,RWAYM,25.01,n/a,n/a,63.0,79.0,,,0.3671,0.2657,0.0,YES,NO
 2,NSLRL,25.23,n/a,n/a,60.0,76.0,73.0,63.0,0.0304,0.0246,0.0,NO,NO
-3,TRNZ,25.23,n/a,n/a,53.0,73.0,71.0,58.0,0.1313,0.1241,0.0,NO,NO
+3,TRNZ,25.23,n/a,n/a,53.0,73.0,71.0,58.0,0.1324,0.1252,0.0,NO,NO
 4,TRNI,25.06,n/a,n/a,49.0,72.0,67.0,55.0,0.11,0.1075,0.0,NO,NO
-5,SAX,24.21,n/a,n/a,46.0,39.0,,,0.3239,0.3096,0.0,NO,NO
+5,SAX,24.21,n/a,n/a,46.0,39.0,,,0.33,0.3157,0.0,NO,NO
