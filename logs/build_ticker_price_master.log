@@ -1738,3 +1738,18 @@
 2026-11-28 00:44:27,445 [INFO] Sample blank industry: ['MTEST', 'PNSB', 'MFNTS', 'MWKTS', 'MWMWS', 'AHVAS']
 2026-11-28 00:44:27,445 [INFO] Output: data/ticker_price_master.json
 2026-11-28 00:44:27,445 [INFO] ============================================================
+2026-12-01 03:30:30,970 [INFO] Loaded 7576 rows from source/USA_Tickers_ALL.csv
+2026-12-01 03:30:30,970 [INFO] Columns found: ['Symbol', 'Description', 'Price', 'Price - Currency', 'Price change %, 1 day', 'Volume, 1 day', 'Relative volume, 1 day', 'Sector', 'Industry', 'High, 52 weeks', 'High, 52 weeks - Currency', 'Low, 52 weeks', 'Low, 52 weeks - Currency', 'Exchange', 'Free float %', 'Performance %, Year to date']
+2026-12-01 03:30:31,122 [INFO] ============================================================
+2026-12-01 03:30:31,122 [INFO] TICKER PRICE MASTER BUILD SUMMARY
+2026-12-01 03:30:31,122 [INFO] ============================================================
+2026-12-01 03:30:31,122 [INFO] Master rows written: 7575
+2026-12-01 03:30:31,122 [INFO] Type count: {'Stock': 7575}
+2026-12-01 03:30:31,122 [INFO] Duplicate skipped count: 0
+2026-12-01 03:30:31,122 [INFO] Blank sector count: 0
+2026-12-01 03:30:31,122 [INFO] Blank industry count: 0
+2026-12-01 03:30:31,122 [INFO] Sample duplicates: []
+2026-12-01 03:30:31,122 [INFO] Sample blank sector: []
+2026-12-01 03:30:31,122 [INFO] Sample blank industry: []
+2026-12-01 03:30:31,122 [INFO] Output: data/ticker_price_master.json
+2026-12-01 03:30:31,122 [INFO] ============================================================
