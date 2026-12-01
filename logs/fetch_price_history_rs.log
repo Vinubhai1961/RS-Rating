@@ -1,15 +1,12 @@
 ===== FETCH PRICE HISTORY RS LOG - COMBINED =====
-Run Date: 2026-11-27 20:53:12 EDT
+Run Date: 2026-11-30 23:39:38 EDT
 Total Partitions: 4
 
 >>> Partition 0 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-11-28 00:50:21
-Successful: 1825 | Skipped: 2 | Failed: 0
---- Skipped Tickers ---
-CPHY: Too few valid rows: 1
-DIVA: Too few valid rows: 1
+FINAL SUMMARY - Partition finished at 2026-12-01 03:36:23
+Successful: 1830 | Skipped: 0 | Failed: 0
 ================================================================================
 
 === END OF PARTITION 0 ===
@@ -17,11 +14,10 @@ DIVA: Too few valid rows: 1
 >>> Partition 1 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-11-28 00:50:00
-Successful: 1822 | Skipped: 5 | Failed: 0
+FINAL SUMMARY - Partition finished at 2026-12-01 03:36:36
+Successful: 1826 | Skipped: 4 | Failed: 0
 --- Skipped Tickers ---
 GSCZ: Too few valid rows: 1
-HTOEU: Too few valid rows: 1
 IQES: Too few valid rows: 1
 ISMH: Too few valid rows: 1
 JALL: Too few valid rows: 1
@@ -32,9 +28,10 @@ JALL: Too few valid rows: 1
 >>> Partition 2 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-11-28 00:50:24
-Successful: 1826 | Skipped: 1 | Failed: 0
+FINAL SUMMARY - Partition finished at 2026-12-01 03:36:20
+Successful: 1828 | Skipped: 2 | Failed: 0
 --- Skipped Tickers ---
+LARK: Too few valid rows: 1
 RMTX: Too few valid rows: 1
 ================================================================================
 
@@ -43,8 +40,8 @@ RMTX: Too few valid rows: 1
 >>> Partition 3 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-11-28 00:50:10
-Successful: 1819 | Skipped: 10 | Failed: 0
+FINAL SUMMARY - Partition finished at 2026-12-01 03:36:26
+Successful: 1823 | Skipped: 10 | Failed: 0
 --- Skipped Tickers ---
 SDC: Too few valid rows: 1
 SHLA: Too few valid rows: 1
