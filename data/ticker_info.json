@@ -1637,13 +1637,6 @@
       "type": "Stock"
     }
   },
-  "AES": {
-    "info": {
-      "industry": "Utilities - Diversified",
-      "sector": "Utilities",
-      "type": "Stock"
-    }
-  },
   "AESB": {
     "info": {
       "industry": "ETF",
@@ -2036,6 +2029,13 @@
       "type": "Stock"
     }
   },
+  "AGII": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "AGIO": {
     "info": {
       "industry": "Biotechnology",
@@ -2229,6 +2229,13 @@
     "info": {
       "industry": "Engineering & Construction",
       "sector": "Industrials",
+      "type": "Stock"
+    }
+  },
+  "AGXI": {
+    "info": {
+      "industry": "n/a",
+      "sector": "n/a",
       "type": "Stock"
     }
   },
@@ -4978,7 +4985,7 @@
   },
   "ARE": {
     "info": {
-      "industry": "REIT - Office",
+      "industry": "REIT - Healthcare Facilities",
       "sector": "Real Estate",
       "type": "Stock"
     }
@@ -14216,6 +14223,13 @@
       "type": "ETF"
     }
   },
+  "CGII": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "CGMI": {
     "info": {
       "industry": "ETF",
@@ -16666,6 +16680,13 @@
       "type": "Stock"
     }
   },
+  "CPQL": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "CPRA": {
     "info": {
       "industry": "ETF",
@@ -17240,13 +17261,6 @@
       "type": "Stock"
     }
   },
-  "CRMT": {
-    "info": {
-      "industry": "Auto & Truck Dealerships",
-      "sector": "Consumer Cyclical",
-      "type": "Stock"
-    }
-  },
   "CRMX": {
     "info": {
       "industry": "ETF",
@@ -17298,7 +17312,7 @@
   },
   "CRS": {
     "info": {
-      "industry": "Metal Fabrication",
+      "industry": "Aerospace & Defense",
       "sector": "Industrials",
       "type": "Stock"
     }
@@ -20012,6 +20026,13 @@
       "type": "Stock"
     }
   },
+  "DINK": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "DINO": {
     "info": {
       "industry": "Oil & Gas Refining & Marketing",
@@ -20824,6 +20845,13 @@
       "type": "ETF"
     }
   },
+  "DRFT": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "DRGN": {
     "info": {
       "industry": "ETF",
@@ -21024,13 +21052,6 @@
     "info": {
       "industry": "Biotechnology",
       "sector": "Healthcare",
-      "type": "Stock"
-    }
-  },
-  "DSGR": {
-    "info": {
-      "industry": "Industrial Distribution",
-      "sector": "Industrials",
       "type": "Stock"
     }
   },
@@ -27271,6 +27292,13 @@
       "type": "Stock"
     }
   },
+  "FII": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "FIIG": {
     "info": {
       "industry": "ETF",
@@ -32661,13 +32689,6 @@
       "type": "Stock"
     }
   },
-  "GRABW": {
-    "info": {
-      "industry": "n/a",
-      "sector": "n/a",
-      "type": "Stock"
-    }
-  },
   "GRAG": {
     "info": {
       "industry": "ETF",
@@ -32997,6 +33018,13 @@
       "type": "ETF"
     }
   },
+  "GSEF": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "GSEU": {
     "info": {
       "industry": "ETF",
@@ -33012,6 +33040,13 @@
     }
   },
   "GSG": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
+  "GSGF": {
     "info": {
       "industry": "ETF",
       "sector": "ETF",
@@ -33221,7 +33256,21 @@
       "type": "ETF"
     }
   },
+  "GSVF": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "GSWO": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
+  "GSXF": {
     "info": {
       "industry": "ETF",
       "sector": "ETF",
@@ -34896,7 +34945,7 @@
   },
   "HL": {
     "info": {
-      "industry": "Other Precious Metals & Mining",
+      "industry": "Silver",
       "sector": "Basic Materials",
       "type": "Stock"
     }
@@ -36852,13 +36901,6 @@
       "industry": "Information Technology Services",
       "sector": "Technology",
       "type": "Stock"
-    }
-  },
-  "IBMO": {
-    "info": {
-      "industry": "ETF",
-      "sector": "ETF",
-      "type": "ETF"
     }
   },
   "IBMP": {
@@ -44325,8 +44367,8 @@
   },
   "LFS": {
     "info": {
-      "industry": "Entertainment",
-      "sector": "Communication Services",
+      "industry": "Education & Training Services",
+      "sector": "Consumer Defensive",
       "type": "Stock"
     }
   },
@@ -47923,8 +47965,8 @@
   },
   "MI": {
     "info": {
-      "industry": "Internet Retail",
-      "sector": "Consumer Cyclical",
+      "industry": "Internet Content & Information",
+      "sector": "Communication Services",
       "type": "Stock"
     }
   },
@@ -51323,6 +51365,13 @@
       "type": "ETF"
     }
   },
+  "NDII": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "NDLS": {
     "info": {
       "industry": "Restaurants",
@@ -51486,8 +51535,8 @@
   },
   "NEPH": {
     "info": {
-      "industry": "Medical Instruments & Supplies",
-      "sector": "Healthcare",
+      "industry": "Pollution & Treatment Controls",
+      "sector": "Industrials",
       "type": "Stock"
     }
   },
@@ -51741,13 +51790,6 @@
       "industry": "ETF",
       "sector": "ETF",
       "type": "ETF"
-    }
-  },
-  "NG": {
-    "info": {
-      "industry": "Gold",
-      "sector": "Basic Materials",
-      "type": "Stock"
     }
   },
   "NGEN": {
@@ -52133,6 +52175,13 @@
       "industry": "ETF",
       "sector": "ETF",
       "type": "ETF"
+    }
+  },
+  "NLST": {
+    "info": {
+      "industry": "Electronics & Computer Distribution",
+      "sector": "Technology",
+      "type": "Stock"
     }
   },
   "NLY": {
@@ -56769,13 +56818,6 @@
       "type": "ETF"
     }
   },
-  "PBT": {
-    "info": {
-      "industry": "Oil & Gas Midstream",
-      "sector": "Energy",
-      "type": "Stock"
-    }
-  },
   "PBTP": {
     "info": {
       "industry": "ETF",
@@ -58283,8 +58325,8 @@
   },
   "PLAY": {
     "info": {
-      "industry": "Entertainment",
-      "sector": "Communication Services",
+      "industry": "Leisure",
+      "sector": "Consumer Cyclical",
       "type": "Stock"
     }
   },
@@ -59884,13 +59926,6 @@
       "type": "Stock"
     }
   },
-  "PSNL": {
-    "info": {
-      "industry": "Diagnostics & Research",
-      "sector": "Healthcare",
-      "type": "Stock"
-    }
-  },
   "PSNY": {
     "info": {
       "industry": "Auto Manufacturers",
@@ -60474,7 +60509,7 @@
   },
   "PXLW": {
     "info": {
-      "industry": "Semiconductors",
+      "industry": "Software - Application",
       "sector": "Technology",
       "type": "Stock"
     }
@@ -61828,6 +61863,13 @@
       "industry": "ETF",
       "sector": "ETF",
       "type": "ETF"
+    }
+  },
+  "RACV": {
+    "info": {
+      "industry": "Shell Companies",
+      "sector": "Financial Services",
+      "type": "Stock"
     }
   },
   "RADD": {
@@ -64506,8 +64548,8 @@
   },
   "RUBI": {
     "info": {
-      "industry": "Marine Shipping",
-      "sector": "Industrials",
+      "industry": "Oil & Gas Midstream",
+      "sector": "Energy",
       "type": "Stock"
     }
   },
@@ -70452,13 +70494,6 @@
       "industry": "ETF",
       "sector": "ETF",
       "type": "ETF"
-    }
-  },
-  "SST": {
-    "info": {
-      "industry": "Specialty Business Services",
-      "sector": "Industrials",
-      "type": "Stock"
     }
   },
   "SSTK": {
@@ -79213,7 +79248,7 @@
   },
   "VNO": {
     "info": {
-      "industry": "REIT - Office",
+      "industry": "REIT - Diversified",
       "sector": "Real Estate",
       "type": "Stock"
     }
@@ -83721,7 +83756,7 @@
   },
   "YEXT": {
     "info": {
-      "industry": "Software - Infrastructure",
+      "industry": "Software - Application",
       "sector": "Technology",
       "type": "Stock"
     }
@@ -84190,7 +84225,7 @@
   },
   "ZDAI": {
     "info": {
-      "industry": "Engineering & Construction",
+      "industry": "Trucking",
       "sector": "Industrials",
       "type": "Stock"
     }
