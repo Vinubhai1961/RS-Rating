@@ -1476,6 +1476,13 @@
       "type": "Stock"
     }
   },
+  "AECO": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "AEE": {
     "info": {
       "industry": "Utilities - Regulated Electric",
@@ -2234,8 +2241,8 @@
   },
   "AGXI": {
     "info": {
-      "industry": "n/a",
-      "sector": "n/a",
+      "industry": "Electrical Equipment & Parts",
+      "sector": "Industrials",
       "type": "Stock"
     }
   },
@@ -10345,13 +10352,6 @@
       "type": "Stock"
     }
   },
-  "BNT": {
-    "info": {
-      "industry": "Insurance - Diversified",
-      "sector": "Financial Services",
-      "type": "Stock"
-    }
-  },
   "BNTC": {
     "info": {
       "industry": "Biotechnology",
@@ -10662,8 +10662,8 @@
   },
   "BPYPM": {
     "info": {
-      "industry": "n/a",
-      "sector": "n/a",
+      "industry": "Asset Management",
+      "sector": "Financial Services",
       "type": "Stock"
     }
   },
@@ -12288,13 +12288,6 @@
     "info": {
       "industry": "Internet Content & Information",
       "sector": "Communication Services",
-      "type": "Stock"
-    }
-  },
-  "BZFDW": {
-    "info": {
-      "industry": "n/a",
-      "sector": "n/a",
       "type": "Stock"
     }
   },
@@ -14993,13 +14986,6 @@
       "type": "Stock"
     }
   },
-  "CINGW": {
-    "info": {
-      "industry": "n/a",
-      "sector": "n/a",
-      "type": "Stock"
-    }
-  },
   "CINT": {
     "info": {
       "industry": "Software - Infrastructure",
@@ -16678,6 +16664,13 @@
       "industry": "Entertainment",
       "sector": "Communication Services",
       "type": "Stock"
+    }
+  },
+  "CPQI": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
     }
   },
   "CPQL": {
@@ -19149,6 +19142,13 @@
       "industry": "Software - Application",
       "sector": "Technology",
       "type": "Stock"
+    }
+  },
+  "DDRX": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
     }
   },
   "DDS": {
@@ -23064,6 +23064,20 @@
       "type": "Stock"
     }
   },
+  "ELRY": {
+    "info": {
+      "industry": "n/a",
+      "sector": "n/a",
+      "type": "Stock"
+    }
+  },
+  "ELRYW": {
+    "info": {
+      "industry": "n/a",
+      "sector": "n/a",
+      "type": "Stock"
+    }
+  },
   "ELS": {
     "info": {
       "industry": "REIT - Residential",
@@ -26044,6 +26058,13 @@
       "industry": "Electrical Equipment & Parts",
       "sector": "Industrials",
       "type": "Stock"
+    }
+  },
+  "FCEX": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
     }
   },
   "FCF": {
@@ -39297,27 +39318,6 @@
       "type": "Stock"
     }
   },
-  "IPXG": {
-    "info": {
-      "industry": "Shell Companies",
-      "sector": "Financial Services",
-      "type": "Stock"
-    }
-  },
-  "IPXGU": {
-    "info": {
-      "industry": "Shell Companies",
-      "sector": "Financial Services",
-      "type": "Stock"
-    }
-  },
-  "IPXGW": {
-    "info": {
-      "industry": "n/a",
-      "sector": "n/a",
-      "type": "Stock"
-    }
-  },
   "IQ": {
     "info": {
       "industry": "Entertainment",
@@ -41258,6 +41258,13 @@
     }
   },
   "JIDE": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
+  "JIDG": {
     "info": {
       "industry": "ETF",
       "sector": "ETF",
@@ -47298,6 +47305,13 @@
       "type": "ETF"
     }
   },
+  "MEMT": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "MEMX": {
     "info": {
       "industry": "ETF",
@@ -48467,6 +48481,13 @@
       "type": "ETF"
     }
   },
+  "MLRX": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "MLSS": {
     "info": {
       "industry": "Medical Instruments & Supplies",
@@ -49375,6 +49396,13 @@
       "industry": "Semiconductors",
       "sector": "Technology",
       "type": "Stock"
+    }
+  },
+  "MRVQ": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
     }
   },
   "MRVU": {
@@ -51703,8 +51731,8 @@
   },
   "NFEGP": {
     "info": {
-      "industry": "n/a",
-      "sector": "n/a",
+      "industry": "Oil & Gas Midstream",
+      "sector": "Energy",
       "type": "Stock"
     }
   },
@@ -51790,6 +51818,13 @@
       "industry": "ETF",
       "sector": "ETF",
       "type": "ETF"
+    }
+  },
+  "NG": {
+    "info": {
+      "industry": "Gold",
+      "sector": "Basic Materials",
+      "type": "Stock"
     }
   },
   "NGEN": {
@@ -54137,6 +54172,13 @@
       "type": "ETF"
     }
   },
+  "OAKB": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "OAKG": {
     "info": {
       "industry": "ETF",
@@ -55409,6 +55451,13 @@
       "industry": "Health Information Services",
       "sector": "Healthcare",
       "type": "Stock"
+    }
+  },
+  "OPTC": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
     }
   },
   "OPTH": {
@@ -56818,6 +56867,13 @@
       "type": "ETF"
     }
   },
+  "PBT": {
+    "info": {
+      "industry": "Oil & Gas Midstream",
+      "sector": "Energy",
+      "type": "Stock"
+    }
+  },
   "PBTP": {
     "info": {
       "industry": "ETF",
@@ -57532,6 +57588,13 @@
       "type": "ETF"
     }
   },
+  "PFDM": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "PFE": {
     "info": {
       "industry": "Drug Manufacturers - General",
@@ -58089,13 +58152,6 @@
     "info": {
       "industry": "Medical Care Facilities",
       "sector": "Healthcare",
-      "type": "Stock"
-    }
-  },
-  "PIIIW": {
-    "info": {
-      "industry": "n/a",
-      "sector": "n/a",
       "type": "Stock"
     }
   },
@@ -61607,6 +61663,13 @@
     }
   },
   "QUAL": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
+  "QUAT": {
     "info": {
       "industry": "ETF",
       "sector": "ETF",
@@ -67878,13 +67941,6 @@
       "type": "ETF"
     }
   },
-  "SLE": {
-    "info": {
-      "industry": "Internet Content & Information",
-      "sector": "Communication Services",
-      "type": "Stock"
-    }
-  },
   "SLF": {
     "info": {
       "industry": "Insurance - Diversified",
@@ -69265,6 +69321,13 @@
     }
   },
   "SPAQ": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
+  "SPAT": {
     "info": {
       "industry": "ETF",
       "sector": "ETF",
@@ -71168,6 +71231,13 @@
       "type": "Stock"
     }
   },
+  "SUPA": {
+    "info": {
+      "industry": "n/a",
+      "sector": "n/a",
+      "type": "Stock"
+    }
+  },
   "SUPN": {
     "info": {
       "industry": "Drug Manufacturers - Specialty & Generic",
@@ -72615,13 +72685,6 @@
       "industry": "ETF",
       "sector": "ETF",
       "type": "ETF"
-    }
-  },
-  "TECH": {
-    "info": {
-      "industry": "Biotechnology",
-      "sector": "Healthcare",
-      "type": "Stock"
     }
   },
   "TECK": {
@@ -79029,6 +79092,13 @@
       "type": "Stock"
     }
   },
+  "VLOX": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "VLRS": {
     "info": {
       "industry": "Airlines",
@@ -82998,6 +83068,13 @@
       "type": "Stock"
     }
   },
+  "XPU": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "XQBT": {
     "info": {
       "industry": "ETF",
@@ -83419,6 +83496,13 @@
     }
   },
   "XVAD": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
+  "XVAI": {
     "info": {
       "industry": "ETF",
       "sector": "ETF",
