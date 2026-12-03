@@ -315,18 +315,18 @@ def calculate_rvol_and_strong_start(
             (latest["open"] > prev["close"]) and
             (latest["low"]  >= prev["close"] * ss_low_mult)
         )
-        
-    if ticker == "SNOW":
-        print("=== SNOW RVOL DEBUG ===")
-        print(f"Latest date          : {df.index[-1].date()}")
-        print(f"Latest volume        : {latest_vol:,.0f}")
-        print(f"Avg of prev 20 days  : {avg_vol:,.0f}")
-        print(f"RVOL                 : {rvol:.4f}")
-        print(f"RVOL %               : {rvol_pct}")
-        print("Last 21 volumes (oldest → newest):")
-        print(df["volume"].iloc[-(lookback+1):].astype(int).tolist())
-        
-    return rvol, rvol_pct, avg_vol, latest_vol, strong_start, chg_pct
+
+        if ticker == "SNOW":
+            print("=== SNOW RVOL DEBUG ===")
+            print(f"Latest date          : {df.index[-1].date()}")
+            print(f"Latest volume        : {latest_vol:,.0f}")
+            print(f"Avg of prev 20 days  : {avg_vol:,.0f}")
+            print(f"RVOL                 : {rvol:.4f}")
+            print(f"RVOL %               : {rvol_pct}")
+            print("Last 21 volumes (oldest → newest):")
+            print(df["volume"].iloc[-(lookback+1):].astype(int).tolist())
+
+        return rvol, rvol_pct, avg_vol, latest_vol, strong_start, chg_pct
 
     except Exception as e:
         logging.warning(f"RVOL/SS calculation failed for {ticker}: {e}")
