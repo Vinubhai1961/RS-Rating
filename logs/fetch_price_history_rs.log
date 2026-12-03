@@ -1,15 +1,14 @@
 ===== FETCH PRICE HISTORY RS LOG - COMBINED =====
-Run Date: 2026-12-02 20:36:28 EDT
+Run Date: 2026-12-03 17:53:55 EDT
 Total Partitions: 4
 
 >>> Partition 0 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-12-03 00:33:16
-Successful: 1839 | Skipped: 3 | Failed: 0
+FINAL SUMMARY - Partition finished at 2026-12-03 21:50:23
+Successful: 1840 | Skipped: 2 | Failed: 0
 --- Skipped Tickers ---
-AGII: Too few valid rows: 1
-CGII: Too few valid rows: 1
+AECO: Too few valid rows: 1
 DINK: Too few valid rows: 1
 ================================================================================
 
@@ -18,17 +17,18 @@ DINK: Too few valid rows: 1
 >>> Partition 1 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-12-03 00:33:24
-Successful: 1834 | Skipped: 8 | Failed: 0
+FINAL SUMMARY - Partition finished at 2026-12-03 21:51:06
+Successful: 1833 | Skipped: 9 | Failed: 0
 --- Skipped Tickers ---
-FII: Too few valid rows: 1
 GSCZ: Too few valid rows: 1
 GSEF: Too few valid rows: 1
+GSGF: Too few valid rows: 1
 GSVF: Too few valid rows: 1
 GSXF: Too few valid rows: 1
 IQES: Too few valid rows: 1
 ISMH: Too few valid rows: 1
 JALL: Too few valid rows: 1
+JIDG: Too few valid rows: 1
 ================================================================================
 
 === END OF PARTITION 1 ===
@@ -36,10 +36,11 @@ JALL: Too few valid rows: 1
 >>> Partition 2 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-12-03 00:33:39
-Successful: 1840 | Skipped: 2 | Failed: 0
+FINAL SUMMARY - Partition finished at 2026-12-03 21:49:58
+Successful: 1839 | Skipped: 3 | Failed: 0
 --- Skipped Tickers ---
-NDII: Too few valid rows: 1
+MLRX: Too few valid rows: 1
+PFDM: Too few valid rows: 1
 RMTX: Too few valid rows: 1
 ================================================================================
 
@@ -48,16 +49,15 @@ RMTX: Too few valid rows: 1
 >>> Partition 3 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-12-03 00:33:29
-Successful: 1833 | Skipped: 10 | Failed: 0
+FINAL SUMMARY - Partition finished at 2026-12-03 21:48:58
+Successful: 1836 | Skipped: 9 | Failed: 0
 --- Skipped Tickers ---
 SDC: Too few valid rows: 1
 SHLA: Too few valid rows: 1
 SIMI: Too few valid rows: 1
-SONN: Too few valid rows: 1
 TFIX: Too few valid rows: 1
-TRLL: Too few valid rows: 1
 VEN: Too few valid rows: 1
+XPU: Too few valid rows: 1
 YASX: Too few valid rows: 1
 YLDS: Too few valid rows: 1
 ZECX: Too few valid rows: 1

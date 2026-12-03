@@ -1,0 +1,707 @@
+IndustryRank,Ticker,Price,Sector,Industry,RS Percentile,1M_RS Percentile,3M_RS Percentile,6M_RS Percentile,ATR,ADR,Gap (%),IPO,HVE
+1,MF,18.4,Communication Services,Advertising Agencies,98.0,98.0,98.0,98.0,2.379,2.2331,0.0,NO,NO
+2,TJGC,31.89,Communication Services,Advertising Agencies,98.0,71.0,98.0,98.0,0.0,0.0,0.0,NO,NO
+3,MGNI,28.14,Communication Services,Advertising Agencies,97.0,97.0,92.0,97.0,1.215,1.1743,0.0,NO,NO
+4,QNST,18.83,Communication Services,Advertising Agencies,93.0,83.0,77.0,96.0,0.6439,0.6254,0.0,NO,NO
+5,WPP,26.07,Communication Services,Advertising Agencies,92.0,18.0,78.0,94.0,0.6714,0.4971,0.0,NO,NO
+1,RGR,52.56,Industrials,Aerospace & Defense,96.0,95.0,97.0,93.0,1.7179,1.675,0.0,NO,NO
+2,SWBI,16.43,Industrials,Aerospace & Defense,95.0,96.0,97.0,80.0,0.6778,0.655,0.0,NO,NO
+3,NPK,166.58,Industrials,Aerospace & Defense,94.0,92.0,93.0,91.0,6.01,5.6721,0.36,NO,NO
+4,ARXS,57.99,Industrials,Aerospace & Defense,94.0,93.0,89.0,94.0,2.6679,2.5007,0.0,NO,NO
+5,IA,20.14,Industrials,Aerospace & Defense,91.0,16.0,90.0,83.0,1.0282,0.9554,0.0,NO,NO
+1,CF,120.24,Basic Materials,Agricultural Inputs,80.0,83.0,16.0,70.0,3.5514,3.4343,0.0,NO,NO
+2,SMG,59.5,Basic Materials,Agricultural Inputs,57.0,23.0,77.0,75.0,2.2071,2.1466,0.0,NO,NO
+3,NTR,69.26,Basic Materials,Agricultural Inputs,33.0,67.0,14.0,64.0,1.9369,1.8119,0.0,NO,NO
+4,IPI,32.7,Basic Materials,Agricultural Inputs,17.0,89.0,8.0,18.0,1.0971,1.0814,0.03,NO,NO
+5,MOS,21.88,Basic Materials,Agricultural Inputs,13.0,95.0,14.0,37.0,0.9029,0.8407,0.0,NO,NO
+1,ALGT,96.42,Industrials,Airlines,91.0,97.0,96.0,85.0,4.995,4.8886,0.0,NO,NO
+2,RJET,21.39,Industrials,Airlines,90.0,93.0,95.0,89.0,1.0343,1.0171,0.29,NO,NO
+3,LUV,47.13,Industrials,Airlines,90.0,91.0,95.0,85.0,1.5157,1.4057,0.0,NO,NO
+4,CPA,148.32,Industrials,Airlines,88.0,92.0,92.0,83.0,5.0646,4.3704,0.12,NO,NO
+5,DAL,84.0,Industrials,Airlines,88.0,76.0,87.0,76.0,2.6593,2.3986,0.0,NO,NO
+1,OMAB,105.41,Industrials,Airports & Air Services,65.0,62.0,87.0,76.0,2.9039,2.7468,0.0,NO,NO
+2,PAC,229.77,Industrials,Airports & Air Services,64.0,24.0,90.0,39.0,7.1043,6.8111,0.0,NO,NO
+3,ASR,266.19,Industrials,Airports & Air Services,20.0,84.0,84.0,23.0,7.4379,6.6079,0.0,NO,NO
+4,CAAP,23.19,Industrials,Airports & Air Services,17.0,33.0,47.0,20.0,0.8247,0.7553,0.0,NO,NO
+1,CSTM,20.92,Basic Materials,Aluminum,9.0,9.0,7.0,2.0,0.8257,0.7436,0.24,NO,NO
+2,KALU,103.48,Basic Materials,Aluminum,4.0,5.0,2.0,2.0,5.1336,4.3214,0.63,NO,NO
+3,CENX,31.62,Basic Materials,Aluminum,3.0,18.0,2.0,1.0,1.9239,1.6225,0.0,NO,NO
+4,AA,36.92,Basic Materials,Aluminum,2.0,14.0,4.0,1.0,1.5466,1.2766,0.0,NO,NO
+1,FIGS,21.56,Consumer Cyclical,Apparel Manufacturing,97.0,85.0,97.0,97.0,1.1683,1.1286,0.0,NO,NO
+2,PVH,100.11,Consumer Cyclical,Apparel Manufacturing,94.0,92.0,97.0,91.0,4.5289,4.4232,0.12,NO,NO
+3,COLM,75.67,Consumer Cyclical,Apparel Manufacturing,93.0,91.0,96.0,87.0,2.4293,2.3566,0.0,NO,NO
+4,VFC,19.48,Consumer Cyclical,Apparel Manufacturing,92.0,29.0,98.0,87.0,0.9807,0.9329,0.0,NO,NO
+5,RL,404.56,Consumer Cyclical,Apparel Manufacturing,87.0,82.0,93.0,82.0,12.6371,11.7693,0.0,NO,NO
+1,ANF,178.06,Consumer Cyclical,Apparel Retail,97.0,94.0,95.0,98.0,10.78,9.5414,0.0,NO,NO
+2,REF,18.01,Consumer Cyclical,Apparel Retail,92.0,89.0,96.0,,1.5079,1.4564,0.0,NO,NO
+3,JILL,19.36,Consumer Cyclical,Apparel Retail,88.0,4.0,74.0,95.0,0.9827,0.9781,0.0,NO,NO
+4,VSXY,69.26,Consumer Cyclical,Apparel Retail,88.0,0.0,37.0,34.0,7.8406,6.587,0.0,NO,NO
+5,AEO,20.45,Consumer Cyclical,Apparel Retail,86.0,86.0,94.0,89.0,1.0864,1.0582,0.0,NO,NO
+1,DHY,16.24,Financial Services,Asset Management,98.0,30.0,42.0,27.0,0.2436,0.2307,0.0,NO,NO
+2,SVRN,19.35,Financial Services,Asset Management,96.0,88.0,98.0,97.0,2.5708,2.3986,2.38,NO,NO
+3,VCTR,128.21,Financial Services,Asset Management,96.0,93.0,92.0,95.0,4.9206,4.4999,0.0,NO,NO
+4,AAMI,89.75,Financial Services,Asset Management,95.0,81.0,56.0,87.0,4.0065,3.565,0.0,NO,NO
+5,AMG,401.31,Financial Services,Asset Management,92.0,91.0,89.0,88.0,13.9329,13.0757,0.0,NO,NO
+1,RUSHB,58.33,Consumer Cyclical,Auto & Truck Dealerships,94.0,47.0,93.0,93.0,2.2063,2.1842,0.0,NO,NO
+2,VVV,38.82,Consumer Cyclical,Auto & Truck Dealerships,89.0,94.0,95.0,82.0,1.6084,1.5609,0.0,NO,NO
+3,PAG,213.45,Consumer Cyclical,Auto & Truck Dealerships,88.0,74.0,55.0,90.0,0.7,0.6664,0.0,NO,NO
+4,OPLN,34.62,Consumer Cyclical,Auto & Truck Dealerships,83.0,6.0,70.0,34.0,0.9414,0.9246,0.0,NO,NO
+5,RUSHA,48.06,Consumer Cyclical,Auto & Truck Dealerships,81.0,91.0,48.0,81.0,1.466,1.4025,0.0,NO,NO
+1,HMC,33.76,Consumer Cyclical,Auto Manufacturers,85.0,56.0,81.0,89.0,0.6157,0.4714,0.0,NO,NO
+2,TM,212.1,Consumer Cyclical,Auto Manufacturers,78.0,92.0,87.0,87.0,3.7543,2.9465,0.0,NO,NO
+3,TSLA,424.76,Consumer Cyclical,Auto Manufacturers,77.0,89.0,91.0,67.0,19.3361,16.7175,0.0,NO,NO
+4,RACE,400.15,Consumer Cyclical,Auto Manufacturers,72.0,24.0,47.0,85.0,8.9592,7.3441,0.0,NO,NO
+5,GM,81.58,Consumer Cyclical,Auto Manufacturers,58.0,11.0,35.0,53.0,2.8121,2.6414,0.0,NO,NO
+1,SMP,43.96,Consumer Cyclical,Auto Parts,87.0,36.0,91.0,83.0,1.2471,1.2471,0.0,NO,NO
+2,ALSN,132.19,Consumer Cyclical,Auto Parts,87.0,93.0,83.0,83.0,5.035,4.86,0.0,NO,NO
+3,ATMU,57.42,Consumer Cyclical,Auto Parts,86.0,96.0,94.0,89.0,1.9289,1.8275,0.0,NO,NO
+4,VGNT,44.73,Consumer Cyclical,Auto Parts,86.0,92.0,30.0,20.0,1.8896,1.8368,0.0,NO,NO
+5,DORM,134.85,Consumer Cyclical,Auto Parts,80.0,51.0,84.0,76.0,3.9893,3.9893,0.02,NO,NO
+1,BNY,147.99,Financial Services,Banks - Diversified,81.0,51.0,23.0,71.0,3.6957,3.1954,0.0,NO,NO
+2,TD,112.47,Financial Services,Banks - Diversified,77.0,8.0,26.0,57.0,2.7089,2.3493,0.0,NO,NO
+3,BMO,161.57,Financial Services,Banks - Diversified,72.0,15.0,26.0,51.0,4.3086,4.0232,0.0,NO,NO
+4,MUFG,20.54,Financial Services,Banks - Diversified,72.0,25.0,13.0,70.0,0.5464,0.3736,0.0,NO,NO
+5,CM,108.89,Financial Services,Banks - Diversified,71.0,14.0,29.0,61.0,2.9111,2.6689,0.0,NO,NO
+1,CMTV,48.27,Financial Services,Banks - Regional,96.0,93.0,93.0,92.0,1.4436,1.3843,0.0,NO,NO
+2,FMBM,47.8,Financial Services,Banks - Regional,95.0,94.0,94.0,94.0,0.8764,0.8014,0.0,NO,NO
+3,CBNA,51.67,Financial Services,Banks - Regional,94.0,80.0,90.0,95.0,1.6492,1.6221,0.0,NO,NO
+4,CBC,36.15,Financial Services,Banks - Regional,94.0,37.0,90.0,91.0,1.0071,0.9707,0.0,NO,NO
+5,CFFI,103.57,Financial Services,Banks - Regional,94.0,13.0,89.0,95.0,2.8554,2.6618,0.0,NO,NO
+1,SAM,214.99,Consumer Defensive,Beverages - Brewers,88.0,65.0,95.0,93.0,7.0054,6.3546,0.0,NO,NO
+2,FMX,127.97,Consumer Defensive,Beverages - Brewers,85.0,75.0,86.0,74.0,2.9589,2.9211,0.0,NO,NO
+3,STZ,144.61,Consumer Defensive,Beverages - Brewers,78.0,87.0,91.0,75.0,3.6343,3.3136,0.0,NO,NO
+4,BUD,78.46,Consumer Defensive,Beverages - Brewers,77.0,25.0,60.0,65.0,1.4164,1.0104,0.0,NO,NO
+5,TAP,39.52,Consumer Defensive,Beverages - Brewers,20.0,16.0,57.0,71.0,1.1918,1.0668,0.0,NO,NO
+1,COKE,221.18,Consumer Defensive,Beverages - Non-Alcoholic,90.0,90.0,91.0,92.0,8.7243,8.6443,0.0,NO,NO
+2,CCEP,121.0,Consumer Defensive,Beverages - Non-Alcoholic,90.0,91.0,90.0,92.0,2.27,1.98,0.0,NO,NO
+3,KO,94.85,Consumer Defensive,Beverages - Non-Alcoholic,89.0,69.0,87.0,90.0,1.8371,1.57,0.0,NO,NO
+4,KDP,34.99,Consumer Defensive,Beverages - Non-Alcoholic,87.0,75.0,87.0,86.0,1.0161,0.9496,0.0,NO,NO
+5,PRMB,23.48,Consumer Defensive,Beverages - Non-Alcoholic,86.0,94.0,88.0,69.0,0.8782,0.7782,0.0,NO,NO
+1,DEO,104.19,Consumer Defensive,Beverages - Wineries & Distilleries,90.0,93.0,92.0,92.0,1.9771,1.4114,0.0,NO,NO
+2,CASK,16.59,Consumer Defensive,Beverages - Wineries & Distilleries,17.0,39.0,69.0,48.0,0.6284,0.592,0.0,NO,NO
+1,SLGL,213.99,Healthcare,Biotechnology,98.0,98.0,98.0,98.0,25.37,18.2071,0.0,NO,NO
+2,KYMR,178.72,Healthcare,Biotechnology,98.0,98.0,98.0,98.0,12.0207,9.8236,0.0,NO,NO
+3,XNCR,40.94,Healthcare,Biotechnology,98.0,97.0,98.0,98.0,2.0076,1.9176,0.0,NO,NO
+4,KOD,121.11,Healthcare,Biotechnology,98.0,96.0,98.0,98.0,7.325,7.0457,0.0,NO,NO
+5,REPL,25.69,Healthcare,Biotechnology,98.0,96.0,98.0,98.0,1.3216,1.2338,0.0,NO,NO
+1,SBGI,16.15,Communication Services,Broadcasting,85.0,96.0,93.0,86.0,0.7286,0.7107,0.0,NO,NO
+2,NXST,212.6,Communication Services,Broadcasting,84.0,95.0,94.0,87.0,6.7029,6.5493,0.0,NO,NO
+1,TGLS,56.09,Basic Materials,Building Materials,94.0,98.0,97.0,92.0,2.6093,2.4993,0.07,NO,NO
+2,JHX,28.43,Basic Materials,Building Materials,89.0,86.0,48.0,89.0,0.9486,0.9186,0.0,NO,NO
+3,VMC,290.05,Basic Materials,Building Materials,75.0,81.0,91.0,70.0,7.5557,7.2129,0.0,NO,NO
+4,MLM,561.14,Basic Materials,Building Materials,52.0,84.0,90.0,44.0,16.24,15.8521,0.0,NO,NO
+5,USLM,113.16,Basic Materials,Building Materials,44.0,14.0,59.0,76.0,3.9525,3.8225,0.31,NO,NO
+1,TREX,54.08,Industrials,Building Products & Equipment,94.0,91.0,95.0,93.0,1.9861,1.9632,0.0,NO,NO
+2,APOG,48.5,Industrials,Building Products & Equipment,93.0,88.0,96.0,92.0,1.5761,1.5432,0.0,NO,NO
+3,MAS,87.01,Industrials,Building Products & Equipment,93.0,88.0,95.0,90.0,2.1143,2.1093,0.0,NO,NO
+4,CSL,420.47,Industrials,Building Products & Equipment,91.0,91.0,95.0,89.0,13.1257,12.8732,0.23,NO,NO
+5,GFF,106.18,Industrials,Building Products & Equipment,91.0,85.0,89.0,90.0,4.1152,4.0537,0.0,NO,NO
+1,CXT,57.82,Industrials,Business Equipment & Supplies,91.0,23.0,93.0,96.0,2.4371,2.3121,2.04,NO,NO
+2,LYTS,15.34,Industrials,Business Equipment & Supplies,5.0,1.0,6.0,4.0,0.7432,0.6961,0.0,NO,NO
+1,CHTRP,20.38,Consumer services,Cable/Satellite TV,13.0,17.0,20.0,31.0,0.7376,0.7088,0.1,NO,NO
+1,TOP,17.5,Financial Services,Capital Markets,98.0,98.0,93.0,98.0,1.4713,1.4713,0.0,NO,NO
+2,VIRT,59.6,Financial Services,Capital Markets,92.0,93.0,32.0,86.0,2.7646,2.6414,0.0,NO,NO
+3,MRX,63.14,Financial Services,Capital Markets,92.0,11.0,11.0,86.0,3.7644,3.3769,0.0,NO,NO
+4,TW,131.9,Financial Services,Capital Markets,91.0,87.0,95.0,92.0,2.7813,2.7192,0.0,NO,NO
+5,LCLN,29.08,Financial Services,Capital Markets,90.0,93.0,89.0,90.0,1.1579,1.0971,0.0,NO,NO
+1,MEOH,66.14,Basic Materials,Chemicals,92.0,17.0,91.0,81.0,2.3614,2.1557,0.0,NO,NO
+2,VHI,15.47,Basic Materials,Chemicals,72.0,88.0,14.0,78.0,1.185,1.185,0.0,NO,NO
+3,CE,47.66,Basic Materials,Chemicals,60.0,17.0,86.0,19.0,2.0714,1.9529,3.56,NO,NO
+4,DOW,29.34,Basic Materials,Chemicals,40.0,5.0,52.0,14.0,0.9492,0.9181,0.0,NO,NO
+5,WLKP,20.92,Basic Materials,Chemicals,36.0,22.0,44.0,23.0,0.4236,0.3926,0.0,NO,NO
+1,HCC,85.57,Basic Materials,Coking Coal,19.0,89.0,10.0,11.0,2.8599,2.6571,0.0,NO,NO
+2,AMR,149.48,Basic Materials,Coking Coal,5.0,35.0,3.0,5.0,7.2019,6.7387,0.0,NO,NO
+1,SILC,38.0,Technology,Communication Equipment,96.0,96.0,41.0,19.0,3.4557,2.9593,0.0,NO,NO
+2,EXTR,28.25,Technology,Communication Equipment,95.0,96.0,96.0,36.0,1.4211,1.1832,1.05,NO,NO
+3,VSAT,74.97,Technology,Communication Equipment,95.0,62.0,85.0,71.0,5.3921,4.6707,0.0,NO,NO
+4,HPE,48.01,Technology,Communication Equipment,95.0,8.0,18.0,20.0,3.752,2.797,1.04,NO,NO
+5,FEIM,63.6,Technology,Communication Equipment,94.0,20.0,87.0,18.0,4.4543,3.8507,0.0,NO,NO
+1,DELL,376.18,Technology,Computer Hardware,96.0,11.0,4.0,20.0,33.8371,26.5179,2.32,NO,NO
+2,P,119.32,Technology,Computer Hardware,95.0,79.0,95.0,96.0,9.7014,7.7977,1.96,NO,NO
+3,SNDK,101.12,Technology,Computer Hardware,95.0,1.0,0.0,0.0,11.4735,8.9463,4.1,NO,NO
+4,ANET,201.15,Technology,Computer Hardware,93.0,95.0,86.0,89.0,13.4214,10.9119,0.0,NO,NO
+5,HPQ,31.54,Technology,Computer Hardware,90.0,93.0,67.0,88.0,1.4543,1.2543,0.0,NO,NO
+1,MDLZ,66.46,Consumer Defensive,Confectioners,84.0,81.0,88.0,81.0,1.2364,1.0775,0.0,NO,NO
+2,TR,36.7,Consumer Defensive,Confectioners,26.0,24.0,40.0,42.0,0.9132,0.9004,0.0,NO,NO
+3,HSY,176.96,Consumer Defensive,Confectioners,25.0,88.0,79.0,45.0,5.055,4.6432,0.0,NO,NO
+1,RCMT,32.46,Industrials,Conglomerates,92.0,13.0,8.0,93.0,1.442,1.4263,0.0,NO,NO
+2,MMM,190.97,Industrials,Conglomerates,88.0,91.0,92.0,90.0,4.1261,3.9268,0.0,NO,NO
+3,GHC,1260.49,Industrials,Conglomerates,86.0,88.0,91.0,84.0,32.3343,31.1536,0.0,NO,NO
+4,HON,237.32,Industrials,Conglomerates,82.0,88.0,92.0,73.0,7.1152,6.7031,0.0,NO,NO
+5,AIRT,25.8,Industrials,Conglomerates,77.0,8.0,7.0,85.0,2.092,2.0384,0.0,NO,NO
+1,CRAI,233.55,Industrials,Consulting Services,95.0,96.0,97.0,96.0,7.2025,6.9489,0.0,NO,NO
+2,FCN,210.15,Industrials,Consulting Services,94.0,91.0,97.0,93.0,5.5654,5.0739,0.0,NO,NO
+3,BAH,98.06,Industrials,Consulting Services,92.0,94.0,96.0,89.0,3.193,2.9945,2.0,NO,NO
+4,HURN,180.3,Industrials,Consulting Services,92.0,9.0,92.0,97.0,5.0054,4.7939,0.0,NO,NO
+5,ICFI,83.8,Industrials,Consulting Services,73.0,4.0,33.0,89.0,2.6507,2.535,0.0,NO,NO
+1,TBCH,16.32,Technology,Consumer Electronics,93.0,84.0,96.0,92.0,0.9756,0.9241,0.0,NO,NO
+2,AAPL,346.85,Technology,Consumer Electronics,87.0,86.0,86.0,83.0,7.29,6.7479,0.0,NO,NO
+3,SONO,18.67,Technology,Consumer Electronics,86.0,95.0,93.0,85.0,0.8357,0.8164,0.0,NO,NO
+4,SONY,26.42,Technology,Consumer Electronics,82.0,86.0,86.0,88.0,0.6339,0.4661,0.0,NO,NO
+1,TECK,57.34,Basic Materials,Copper,45.0,12.0,11.0,15.0,2.6336,1.985,0.0,NO,NO
+2,SCCO,152.32,Basic Materials,Copper,12.0,5.0,6.0,10.0,7.655,5.9086,0.0,NO,NO
+3,FCX,53.82,Basic Materials,Copper,12.0,5.0,5.0,8.0,2.9293,2.0707,1.11,NO,NO
+4,HBM,19.87,Basic Materials,Copper,9.0,12.0,4.0,4.0,1.3051,1.0065,0.77,NO,NO
+5,ERO,22.74,Basic Materials,Copper,4.0,1.0,2.0,7.0,1.6821,1.3362,1.33,NO,NO
+1,SEZL,156.67,Financial Services,Credit Services,97.0,97.0,96.0,92.0,10.8573,10.3988,0.0,NO,NO
+2,PMTS,27.8,Financial Services,Credit Services,95.0,93.0,54.0,96.0,1.5037,1.368,0.0,NO,NO
+3,ECPG,100.56,Financial Services,Credit Services,94.0,75.0,84.0,90.0,4.0879,3.8636,0.0,NO,NO
+4,V,430.33,Financial Services,Credit Services,92.0,82.0,92.0,93.0,8.6643,7.8954,0.0,NO,NO
+5,MA,666.83,Financial Services,Credit Services,91.0,83.0,92.0,94.0,13.4843,12.0868,0.0,NO,NO
+1,KSS,27.14,Consumer Cyclical,Department Stores,96.0,94.0,97.0,97.0,1.5336,1.4429,0.0,NO,NO
+2,M,20.44,Consumer Cyclical,Department Stores,21.0,4.0,25.0,20.0,1.2639,1.1418,0.0,NO,NO
+3,DDS,567.51,Consumer Cyclical,Department Stores,13.0,14.0,16.0,26.0,32.2547,31.7769,0.0,NO,NO
+1,CDNA,84.71,Healthcare,Diagnostics & Research,98.0,21.0,98.0,98.0,4.6387,4.3994,0.0,NO,NO
+2,ADPT,31.16,Healthcare,Diagnostics & Research,97.0,96.0,96.0,97.0,1.6441,1.5259,0.0,NO,NO
+3,CRL,359.54,Healthcare,Diagnostics & Research,97.0,81.0,95.0,97.0,14.6613,13.4163,0.0,NO,NO
+4,GRAL,107.79,Healthcare,Diagnostics & Research,96.0,2.0,97.0,96.0,7.7319,7.0361,0.0,NO,NO
+5,ICLR,211.76,Healthcare,Diagnostics & Research,95.0,85.0,96.0,94.0,8.5221,8.45,0.0,NO,NO
+1,TBBB,67.51,Consumer Defensive,Discount Stores,97.0,90.0,97.0,97.0,2.0386,1.9431,0.0,NO,NO
+2,TGT,175.95,Consumer Defensive,Discount Stores,95.0,94.0,88.0,95.0,5.5421,5.3229,0.0,NO,NO
+3,DLTR,148.4,Consumer Defensive,Discount Stores,92.0,93.0,92.0,93.0,5.9386,5.2764,0.0,NO,NO
+4,COST,1095.26,Consumer Defensive,Discount Stores,88.0,90.0,94.0,84.0,17.7422,16.8214,0.0,NO,NO
+5,PSMT,175.45,Consumer Defensive,Discount Stores,85.0,92.0,79.0,67.0,3.6196,3.5311,0.0,NO,NO
+1,BIIB,308.25,Healthcare,Drug Manufacturers - General,96.0,96.0,97.0,96.0,10.925,9.9343,5.52,NO,NO
+2,LLY,1390.95,Healthcare,Drug Manufacturers - General,93.0,44.0,94.0,90.0,38.9881,37.5881,0.0,NO,NO
+3,AMGN,477.52,Healthcare,Drug Manufacturers - General,92.0,85.0,88.0,94.0,12.9307,11.98,0.0,NO,NO
+4,GILD,171.8,Healthcare,Drug Manufacturers - General,91.0,82.0,92.0,93.0,4.1382,4.0596,0.0,NO,NO
+5,ABBV,285.6,Healthcare,Drug Manufacturers - General,90.0,66.0,90.0,91.0,6.7586,6.5036,0.0,NO,NO
+1,XERS,18.48,Healthcare,Drug Manufacturers - Specialty & Generic,98.0,98.0,98.0,98.0,0.6357,0.63,0.0,NO,NO
+2,KNSA,105.1,Healthcare,Drug Manufacturers - Specialty & Generic,98.0,94.0,96.0,98.0,3.5761,3.3657,0.0,NO,NO
+3,ETON,67.49,Healthcare,Drug Manufacturers - Specialty & Generic,98.0,97.0,91.0,98.0,3.7507,3.6771,0.0,NO,NO
+4,AMRX,23.46,Healthcare,Drug Manufacturers - Specialty & Generic,97.0,95.0,96.0,97.0,0.7459,0.7266,0.0,NO,NO
+5,AMLX,33.02,Healthcare,Drug Manufacturers - Specialty & Generic,97.0,94.0,55.0,98.0,1.8687,1.8351,0.0,NO,NO
+1,TTMX,31.77,ETF,ETF,98.0,99.0,98.0,,2.6679,0.6864,1.72,NO,NO
+2,OKTG,61.09,ETF,ETF,98.0,98.0,98.0,98.0,7.6393,5.897,16.94,NO,NO
+3,PALU,75.9,ETF,ETF,98.0,98.0,98.0,98.0,6.763,5.283,20.51,NO,NO
+4,PANG,46.61,ETF,ETF,98.0,98.0,98.0,98.0,4.0831,3.1441,19.62,NO,NO
+5,MRNX,183.2,ETF,ETF,98.0,88.0,98.0,98.0,21.1976,19.2211,0.0,NO,NO
+1,DAO,16.9,Consumer Defensive,Education & Training Services,95.0,4.0,89.0,95.0,1.5999,1.5591,0.3,NO,NO
+2,CVSA,114.83,Consumer Defensive,Education & Training Services,62.0,14.0,23.0,26.0,4.1557,4.1471,0.0,NO,NO
+3,LAUR,33.97,Consumer Defensive,Education & Training Services,61.0,21.0,39.0,67.0,1.0671,1.0421,0.0,NO,NO
+4,LRN,81.69,Consumer Defensive,Education & Training Services,50.0,92.0,43.0,10.0,2.4243,2.4243,1.62,NO,NO
+5,APEI,42.98,Consumer Defensive,Education & Training Services,39.0,79.0,40.0,11.0,1.8607,1.8257,0.0,NO,NO
+1,ELC,18.1,Utilities,Electric utilities,15.0,61.0,31.0,22.0,0.2579,0.2547,0.0,NO,NO
+1,AGXI,36.13,Industrials,Electrical Equipment & Parts,98.0,98.0,98.0,98.0,4.345,3.9343,0.0,NO,NO
+2,ULBI,15.7,Industrials,Electrical Equipment & Parts,98.0,73.0,98.0,98.0,0.0736,0.0721,0.0,NO,NO
+3,ENR,27.78,Industrials,Electrical Equipment & Parts,96.0,95.0,97.0,95.0,1.3193,1.2557,0.0,NO,NO
+4,BE,227.18,Industrials,Electrical Equipment & Parts,92.0,89.0,51.0,9.0,21.2535,16.8442,0.0,NO,NO
+5,HAYW,16.89,Industrials,Electrical Equipment & Parts,88.0,82.0,95.0,88.0,0.5387,0.5316,0.0,NO,NO
+1,RAL,76.21,Technology,Electronic Components,95.0,90.0,95.0,89.0,3.2371,2.8479,1.01,NO,NO
+2,RELL,17.16,Technology,Electronic Components,91.0,3.0,79.0,61.0,1.2846,1.1161,0.0,NO,NO
+3,CTS,62.28,Technology,Electronic Components,88.0,49.0,90.0,31.0,2.385,1.97,0.28,NO,NO
+4,OUST,34.11,Technology,Electronic Components,88.0,95.0,43.0,6.0,3.2412,2.7383,0.93,NO,NO
+5,KN,34.3,Technology,Electronic Components,86.0,76.0,66.0,17.0,1.7107,1.4279,0.92,NO,NO
+1,FIRY,17.49,Communication Services,Electronic Gaming & Multimedia,98.0,98.0,98.0,97.0,1.4471,1.4024,0.82,NO,NO
+2,DDI,15.58,Communication Services,Electronic Gaming & Multimedia,95.0,95.0,94.0,93.0,0.1489,0.1375,0.0,NO,NO
+3,RBLX,57.1,Communication Services,Electronic Gaming & Multimedia,84.0,97.0,97.0,92.0,3.4492,3.0103,0.0,NO,NO
+4,GRVY,70.37,Communication Services,Electronic Gaming & Multimedia,81.0,83.0,52.0,86.0,2.5111,2.3025,0.0,NO,NO
+5,TTWO,229.2,Communication Services,Electronic Gaming & Multimedia,72.0,95.0,88.0,77.0,13.9514,13.1907,0.0,NO,NO
+1,CLMB,44.99,Technology,Electronics & Computer Distribution,97.0,89.0,98.0,98.0,2.3136,2.2464,0.0,NO,NO
+2,NSIT,165.18,Technology,Electronics & Computer Distribution,95.0,44.0,84.0,94.0,10.13,8.9464,0.0,NO,NO
+3,CNXN,83.31,Technology,Electronics & Computer Distribution,89.0,19.0,73.0,86.0,2.7107,2.5507,0.0,NO,NO
+4,SNX,242.62,Technology,Electronics & Computer Distribution,88.0,89.0,30.0,17.0,11.0638,9.6238,0.68,NO,NO
+5,ARW,183.2,Technology,Electronics & Computer Distribution,83.0,5.0,16.0,11.0,8.8046,7.5375,0.34,NO,NO
+1,EXPO,92.63,Industrials,Engineering & Construction,94.0,91.0,96.0,96.0,1.9689,1.8811,0.0,NO,NO
+2,TPC,97.9,Industrials,Engineering & Construction,93.0,95.0,91.0,93.0,4.5207,4.0771,0.0,NO,NO
+3,APG,48.24,Industrials,Engineering & Construction,89.0,86.0,94.0,85.0,1.5434,1.427,0.19,NO,NO
+4,PWR,680.28,Industrials,Engineering & Construction,89.0,85.0,90.0,33.0,34.4204,27.9489,0.0,NO,NO
+5,STN,90.97,Industrials,Engineering & Construction,86.0,95.0,95.0,89.0,2.9907,2.4164,0.0,NO,NO
+1,STRZ,25.08,Communication Services,Entertainment,95.0,90.0,33.0,21.0,1.5506,1.5266,0.0,NO,NO
+2,SIRI,33.37,Communication Services,Entertainment,94.0,91.0,91.0,88.0,0.8921,0.885,0.0,NO,NO
+3,MSGK,320.16,Communication Services,Entertainment,94.0,80.0,90.0,82.0,7.6611,7.4526,0.0,NO,NO
+4,MCS,26.1,Communication Services,Entertainment,93.0,21.0,40.0,92.0,0.7382,0.7296,0.0,NO,NO
+5,FWONA,105.88,Communication Services,Entertainment,92.0,96.0,94.0,93.0,2.2736,2.2243,0.0,NO,NO
+1,MTW,24.58,Industrials,Farm & Heavy Construction Machinery,97.0,84.0,94.0,98.0,1.2239,1.1025,0.0,NO,NO
+2,CMCO,21.26,Industrials,Farm & Heavy Construction Machinery,92.0,95.0,93.0,96.0,1.2943,1.1779,0.0,NO,NO
+3,DE,665.79,Industrials,Farm & Heavy Construction Machinery,85.0,69.0,48.0,84.0,24.2986,23.06,0.0,NO,NO
+4,GENC,17.17,Industrials,Farm & Heavy Construction Machinery,83.0,61.0,40.0,86.0,0.4661,0.4646,0.0,NO,NO
+5,TEX,62.19,Industrials,Farm & Heavy Construction Machinery,75.0,91.0,69.0,58.0,2.845,2.6257,0.18,NO,NO
+1,TSN,62.68,Consumer Defensive,Farm Products,85.0,92.0,94.0,82.0,1.995,1.7557,0.0,NO,NO
+2,ALCO,37.72,Consumer Defensive,Farm Products,31.0,79.0,38.0,29.0,1.6436,1.6071,0.0,NO,NO
+3,CHSCO,24.4,Consumer Defensive,Farm Products,21.0,24.0,39.0,29.0,0.43,0.4243,0.0,NO,NO
+4,CHSCP,25.42,Consumer Defensive,Farm Products,19.0,59.0,42.0,26.0,0.3471,0.3464,0.0,NO,NO
+5,CHSCL,23.45,Consumer Defensive,Farm Products,17.0,24.0,30.0,23.0,0.4571,0.4522,0.0,NO,NO
+1,KTN,25.87,Finance,Finance/Rental/Leasing,54.0,74.0,80.0,54.0,0.0493,0.0414,0.0,NO,NO
+2,BPOPM,25.07,Finance,Finance/Rental/Leasing,53.0,59.0,73.0,62.0,0.0893,0.0371,0.0,NO,NO
+3,GJS,23.2,Finance,Finance/Rental/Leasing,52.0,60.0,68.0,58.0,0.1657,0.09,0.0,NO,NO
+4,NEWTG,24.95,Finance,Finance/Rental/Leasing,49.0,61.0,66.0,58.0,0.3118,0.282,0.0,NO,NO
+5,GJT,22.97,Finance,Finance/Rental/Leasing,49.0,69.0,53.0,57.0,0.0971,0.0364,0.0,NO,NO
+1,FRHC,175.62,Financial Services,Financial Conglomerates,89.0,15.0,88.0,82.0,13.0778,12.9635,0.0,NO,NO
+2,VOYA,99.36,Financial Services,Financial Conglomerates,89.0,24.0,41.0,87.0,2.6943,2.3886,0.0,NO,NO
+3,IX,34.76,Financial Services,Financial Conglomerates,47.0,19.0,12.0,17.0,0.7583,0.5062,0.0,NO,NO
+4,HTH,34.62,Financial Services,Financial Conglomerates,20.0,13.0,20.0,28.0,0.69,0.6557,0.0,NO,NO
+1,CBOE,369.73,Financial Services,Financial Data & Stock Exchanges,93.0,90.0,95.0,92.0,10.7725,10.6889,0.0,NO,NO
+2,NDAQ,111.58,Financial Services,Financial Data & Stock Exchanges,90.0,86.0,92.0,91.0,2.5368,2.2768,0.0,NO,NO
+3,MKTW,19.73,Financial Services,Financial Data & Stock Exchanges,89.0,17.0,89.0,88.0,1.1801,1.1279,0.0,NO,NO
+4,FDS,324.19,Financial Services,Financial Data & Stock Exchanges,89.0,31.0,84.0,91.0,8.8014,8.0279,0.0,NO,NO
+5,MORN,233.42,Financial Services,Financial Data & Stock Exchanges,87.0,43.0,88.0,91.0,7.0057,6.4386,0.0,NO,NO
+1,BMNP,93.82,Finance,Financial conglomerates,65.0,22.0,47.0,,2.3193,2.1486,0.0,NO,NO
+2,OXLCZ,25.21,Finance,Financial conglomerates,64.0,74.0,79.0,68.0,0.019,0.0151,0.0,NO,NO
+3,OXLCM,24.85,Finance,Financial conglomerates,54.0,71.0,71.0,50.0,0.15,0.1379,0.0,NO,NO
+4,OXLCG,24.85,Finance,Financial conglomerates,45.0,79.0,66.0,48.0,0.1934,0.1735,0.0,NO,NO
+5,OXLCL,23.87,Finance,Financial conglomerates,43.0,69.0,55.0,48.0,0.1571,0.1485,0.0,NO,NO
+1,CHEF,106.97,Consumer Defensive,Food Distribution,94.0,88.0,35.0,94.0,3.4536,3.4193,0.0,NO,NO
+2,USFD,113.43,Consumer Defensive,Food Distribution,92.0,93.0,89.0,94.0,2.6099,2.5734,0.0,NO,NO
+3,PFGC,111.67,Consumer Defensive,Food Distribution,88.0,95.0,91.0,88.0,2.4233,2.3226,0.0,NO,NO
+4,UNFI,48.99,Consumer Defensive,Food Distribution,88.0,91.0,91.0,26.0,1.9732,1.7739,0.0,NO,NO
+5,SYY,82.16,Consumer Defensive,Food Distribution,71.0,93.0,80.0,82.0,1.6929,1.5479,0.0,NO,NO
+1,CROX,164.61,Consumer Cyclical,Footwear & Accessories,97.0,90.0,97.0,93.0,5.5811,5.4968,0.0,NO,NO
+2,WWW,25.47,Consumer Cyclical,Footwear & Accessories,96.0,95.0,96.0,96.0,1.0286,1.0171,0.0,NO,NO
+3,RCKY,50.93,Consumer Cyclical,Footwear & Accessories,94.0,33.0,93.0,94.0,1.7666,1.7206,0.0,NO,NO
+4,WEYS,48.99,Consumer Cyclical,Footwear & Accessories,94.0,14.0,90.0,94.0,2.5021,2.3135,0.0,NO,NO
+5,ONON,31.47,Consumer Cyclical,Footwear & Accessories,14.0,4.0,90.0,14.0,1.2504,1.1936,0.0,NO,NO
+1,SN,257.99,Consumer Cyclical,"Furnishings, Fixtures & Appliances",98.0,96.0,98.0,98.0,10.3321,9.8781,0.0,NO,NO
+2,HBB,30.5,Consumer Cyclical,"Furnishings, Fixtures & Appliances",95.0,14.0,51.0,96.0,1.2924,1.2381,0.0,NO,NO
+3,COOK,62.43,Consumer Cyclical,"Furnishings, Fixtures & Appliances",94.0,96.0,96.0,65.0,4.0764,3.9768,0.0,NO,NO
+4,MHK,149.9,Consumer Cyclical,"Furnishings, Fixtures & Appliances",93.0,84.0,92.0,95.0,4.7264,4.6171,0.0,NO,NO
+5,HNI,49.23,Consumer Cyclical,"Furnishings, Fixtures & Appliances",90.0,81.0,81.0,96.0,1.605,1.605,0.0,NO,NO
+1,CHDN,94.41,Consumer Cyclical,Gambling,64.0,25.0,85.0,81.0,2.5407,2.5121,0.0,NO,NO
+2,DKNG,17.88,Consumer Cyclical,Gambling,2.0,3.0,5.0,5.0,0.9853,0.9853,0.0,NO,NO
+3,FLUT,71.06,Consumer Cyclical,Gambling,1.0,4.0,3.0,5.0,3.5145,3.4938,0.53,NO,NO
+1,TVC,23.7,Government,General government,46.0,54.0,69.0,58.0,0.1071,0.1,0.0,NO,NO
+2,TVE,22.97,Government,General government,34.0,49.0,62.0,50.0,0.1643,0.1636,0.0,NO,NO
+1,CGAU,20.04,Basic Materials,Gold,84.0,81.0,16.0,87.0,0.9077,0.6956,0.0,NO,NO
+2,FNV,262.46,Basic Materials,Gold,80.0,95.0,55.0,83.0,10.0579,8.1436,0.0,NO,NO
+3,RGLD,259.16,Basic Materials,Gold,79.0,93.0,60.0,87.0,9.7093,7.8236,0.0,NO,NO
+4,AUGO,71.44,Basic Materials,Gold,79.0,93.0,9.0,78.0,4.6798,3.7644,0.0,NO,NO
+5,WPM,136.73,Basic Materials,Gold,55.0,95.0,16.0,78.0,5.9586,4.4418,0.0,NO,NO
+1,KR,67.75,Consumer Defensive,Grocery Stores,79.0,79.0,93.0,81.0,1.985,1.8414,0.0,NO,NO
+2,WMK,72.21,Consumer Defensive,Grocery Stores,71.0,28.0,79.0,36.0,2.0886,2.06,0.0,NO,NO
+3,YSWY,22.68,Consumer Defensive,Grocery Stores,61.0,8.0,39.0,72.0,1.43,1.255,0.0,NO,NO
+4,NGVC,26.77,Consumer Defensive,Grocery Stores,41.0,21.0,64.0,25.0,1.2757,1.2521,0.0,NO,NO
+5,IMKTA,70.07,Consumer Defensive,Grocery Stores,10.0,3.0,13.0,11.0,3.1957,3.19,0.0,NO,NO
+1,HNGE,117.14,Healthcare,Health Information Services,98.0,72.0,96.0,97.0,6.4433,6.2574,0.0,NO,NO
+2,CARL,23.93,Healthcare,Health Information Services,97.0,98.0,98.0,98.0,1.4337,1.4258,0.0,NO,NO
+3,NRC,27.17,Healthcare,Health Information Services,96.0,94.0,96.0,94.0,1.0729,1.0614,0.0,NO,NO
+4,SDGR,25.5,Healthcare,Health Information Services,96.0,15.0,95.0,96.0,2.3221,2.1399,0.0,NO,NO
+5,BTSGU,221.45,Healthcare,Health Information Services,95.0,41.0,90.0,87.0,6.5718,5.415,0.0,NO,NO
+1,PGNY,36.78,Healthcare,Healthcare Plans,96.0,97.0,97.0,95.0,1.0368,1.0214,0.0,NO,NO
+2,HUM,431.75,Healthcare,Healthcare Plans,96.0,84.0,87.0,90.0,21.3529,19.3357,0.0,NO,NO
+3,CNC,64.91,Healthcare,Healthcare Plans,91.0,23.0,44.0,72.0,3.1393,2.8807,0.0,NO,NO
+4,MOH,210.08,Healthcare,Healthcare Plans,90.0,77.0,84.0,81.0,11.7257,11.3157,0.0,NO,NO
+5,OSCR,25.64,Healthcare,Healthcare Plans,90.0,2.0,8.0,80.0,1.9779,1.9472,0.0,NO,NO
+1,LOW,238.08,Consumer Cyclical,Home Improvement Retail,81.0,93.0,94.0,85.0,5.9693,5.8129,0.0,NO,NO
+2,HD,354.87,Consumer Cyclical,Home Improvement Retail,79.0,89.0,91.0,85.0,8.64,8.3914,0.0,NO,NO
+3,HVT,23.2,Consumer Cyclical,Home Improvement Retail,20.0,2.0,12.0,68.0,0.8357,0.8186,0.0,NO,NO
+4,FND,48.46,Consumer Cyclical,Home Improvement Retail,14.0,75.0,63.0,58.0,2.1554,2.0879,0.0,NO,NO
+1,TANH,44.94,Consumer Defensive,Household & Personal Products,97.0,98.0,98.0,98.0,5.5554,5.5147,0.0,NO,NO
+2,HELE,35.91,Consumer Defensive,Household & Personal Products,97.0,96.0,96.0,95.0,1.2793,1.26,0.0,NO,NO
+3,ELF,125.23,Consumer Defensive,Household & Personal Products,97.0,93.0,93.0,98.0,6.0723,5.6859,0.0,NO,NO
+4,IPAR,141.61,Consumer Defensive,Household & Personal Products,96.0,96.0,95.0,96.0,3.7043,3.6207,0.0,NO,NO
+5,ACU,66.83,Consumer Defensive,Household & Personal Products,95.0,23.0,86.0,96.0,1.8193,1.785,0.0,NO,NO
+1,XMTR,114.22,Industrials,Industrial Distribution,97.0,83.0,95.0,94.0,8.0032,7.4279,0.0,NO,NO
+2,GIC,45.85,Industrials,Industrial Distribution,95.0,85.0,93.0,95.0,1.3014,1.2686,0.0,NO,NO
+3,EVI,20.79,Industrials,Industrial Distribution,93.0,16.0,98.0,87.0,1.2821,1.2679,0.05,NO,NO
+4,GWW,1448.99,Industrials,Industrial Distribution,91.0,85.0,90.0,84.0,32.8935,32.2021,0.0,NO,NO
+5,FAST,53.61,Industrials,Industrial Distribution,87.0,82.0,89.0,85.0,1.2579,1.2214,0.0,NO,NO
+1,MGRT,135.8,Technology,Information Technology Services,98.0,94.0,95.0,97.0,9.8125,7.6139,0.0,NO,NO
+2,SAIH,22.46,Technology,Information Technology Services,98.0,12.0,22.0,98.0,1.7766,1.7051,0.0,NO,NO
+3,IBEX,60.39,Technology,Information Technology Services,97.0,98.0,98.0,98.0,2.2883,2.2801,0.0,NO,NO
+4,SAIC,169.18,Technology,Information Technology Services,97.0,93.0,97.0,95.0,5.7971,5.2268,4.99,NO,NO
+5,PENG,46.39,Technology,Information Technology Services,96.0,5.0,44.0,4.0,4.2,3.3267,1.77,NO,NO
+1,PLGO,27.01,Financial Services,Insurance - Diversified,92.0,84.0,86.0,91.0,0.7943,0.7732,0.0,NO,NO
+2,ACGL,104.36,Financial Services,Insurance - Diversified,82.0,26.0,85.0,87.0,2.2193,1.9989,0.0,NO,NO
+3,AIG,79.56,Financial Services,Insurance - Diversified,71.0,46.0,84.0,80.0,1.4507,1.3714,0.0,NO,NO
+4,SLF,70.64,Financial Services,Insurance - Diversified,57.0,5.0,17.0,45.0,1.2514,1.145,0.0,NO,NO
+5,HIG,134.15,Financial Services,Insurance - Diversified,45.0,58.0,47.0,76.0,2.4064,2.1264,0.0,NO,NO
+1,MET,99.48,Financial Services,Insurance - Life,88.0,46.0,76.0,88.0,2.4971,2.2407,0.0,NO,NO
+2,CNO,55.71,Financial Services,Insurance - Life,88.0,28.0,63.0,87.0,1.3007,1.1886,0.0,NO,NO
+3,JXN,130.06,Financial Services,Insurance - Life,85.0,12.0,34.0,89.0,3.9469,3.5698,0.0,NO,NO
+4,MFC,42.43,Financial Services,Insurance - Life,82.0,17.0,43.0,82.0,0.84,0.7471,0.0,NO,NO
+5,AFL,123.51,Financial Services,Insurance - Life,81.0,61.0,85.0,79.0,2.1696,2.0061,0.0,NO,NO
+1,PRCH,21.8,Financial Services,Insurance - Property & Casualty,98.0,78.0,94.0,98.0,1.0755,0.9837,0.0,NO,NO
+2,DGICB,34.3,Financial Services,Insurance - Property & Casualty,97.0,98.0,97.0,97.0,2.6693,2.4093,0.0,NO,NO
+3,AII,29.72,Financial Services,Insurance - Property & Casualty,95.0,76.0,92.0,97.0,1.1144,1.1009,0.0,NO,NO
+4,TRUP,37.7,Financial Services,Insurance - Property & Casualty,94.0,96.0,96.0,97.0,1.5104,1.494,0.0,NO,NO
+5,PLMR,167.91,Financial Services,Insurance - Property & Casualty,94.0,95.0,95.0,96.0,4.6139,4.33,0.0,NO,NO
+1,RGA,268.11,Financial Services,Insurance - Reinsurance,91.0,78.0,85.0,93.0,5.2189,5.0282,0.0,NO,NO
+2,EG,417.15,Financial Services,Insurance - Reinsurance,90.0,79.0,88.0,92.0,8.8728,8.1035,0.0,NO,NO
+3,HG,36.96,Financial Services,Insurance - Reinsurance,89.0,78.0,82.0,91.0,0.9719,0.9504,0.0,NO,NO
+4,SPNT,26.29,Financial Services,Insurance - Reinsurance,88.0,80.0,86.0,90.0,0.6125,0.5961,0.0,NO,NO
+5,GLRE,15.97,Financial Services,Insurance - Reinsurance,81.0,86.0,83.0,78.0,0.3836,0.3778,0.0,NO,NO
+1,AXS,102.95,Financial Services,Insurance - Specialty,66.0,30.0,80.0,80.0,2.1393,1.8637,0.0,NO,NO
+2,RDN,36.13,Financial Services,Insurance - Specialty,66.0,76.0,63.0,79.0,0.7179,0.6782,0.0,NO,NO
+3,ESNT,63.52,Financial Services,Insurance - Specialty,58.0,15.0,26.0,83.0,1.3721,1.2957,0.0,NO,NO
+4,ACT,43.83,Financial Services,Insurance - Specialty,58.0,11.0,19.0,79.0,0.9275,0.9061,0.0,NO,NO
+5,EIG,44.1,Financial Services,Insurance - Specialty,48.0,13.0,19.0,58.0,1.3907,1.3686,0.0,NO,NO
+1,LIFE,36.38,Financial Services,Insurance Brokers,97.0,6.0,51.0,98.0,2.2077,2.1412,0.0,NO,NO
+2,CRVL,93.48,Financial Services,Insurance Brokers,96.0,94.0,97.0,96.0,2.8529,2.74,0.0,NO,NO
+3,BWIN,32.25,Financial Services,Insurance Brokers,93.0,76.0,83.0,97.0,0.11,0.1093,0.0,NO,NO
+4,ARX,20.0,Financial Services,Insurance Brokers,93.0,76.0,80.0,93.0,0.0459,0.0459,0.0,NO,NO
+5,RYAN,48.97,Financial Services,Insurance Brokers,90.0,90.0,93.0,96.0,1.6317,1.5017,0.0,NO,NO
+1,NCEW,17.64,Industrials,Integrated Freight & Logistics,98.0,90.0,89.0,46.0,0.9725,0.8364,0.0,NO,NO
+2,CYRX,20.37,Industrials,Integrated Freight & Logistics,97.0,96.0,96.0,91.0,0.8579,0.795,0.0,NO,NO
+3,FWRD,23.33,Industrials,Integrated Freight & Logistics,95.0,97.0,97.0,98.0,1.3893,1.365,0.0,NO,NO
+4,EXPD,207.94,Industrials,Integrated Freight & Logistics,93.0,80.0,91.0,92.0,5.3529,5.1121,0.0,NO,NO
+5,GXO,59.83,Industrials,Integrated Freight & Logistics,89.0,94.0,96.0,88.0,2.0708,1.9758,0.0,NO,NO
+1,GIBO,65.12,Communication Services,Internet Content & Information,97.0,0.0,98.0,97.0,10.7657,9.3679,0.0,NO,NO
+2,EVER,28.64,Communication Services,Internet Content & Information,93.0,40.0,92.0,95.0,1.3109,1.2595,0.0,NO,NO
+3,JOYY,78.16,Communication Services,Internet Content & Information,88.0,43.0,85.0,85.0,2.6571,2.5536,0.0,NO,NO
+4,SPOT,629.89,Communication Services,Internet Content & Information,87.0,87.0,91.0,91.0,19.7779,19.36,0.0,NO,NO
+5,MTCH,42.05,Communication Services,Internet Content & Information,87.0,92.0,69.0,89.0,1.3439,1.2974,0.0,NO,NO
+1,PTRN,23.31,Consumer Cyclical,Internet Retail,95.0,98.0,92.0,85.0,1.4584,1.3877,0.0,NO,NO
+2,CART,56.82,Consumer Cyclical,Internet Retail,93.0,31.0,90.0,94.0,0.9332,0.9246,0.0,NO,NO
+3,ETSY,82.12,Consumer Cyclical,Internet Retail,91.0,10.0,76.0,89.0,3.8409,3.8294,0.0,NO,NO
+4,W,99.18,Consumer Cyclical,Internet Retail,86.0,6.0,81.0,94.0,5.5818,5.4355,0.0,NO,NO
+5,EBAY,107.39,Consumer Cyclical,Internet Retail,82.0,8.0,80.0,54.0,4.0386,3.9285,0.0,NO,NO
+1,METAM,50.53,Technology services,Internet software/Services,63.0,76.0,,,1.6073,1.3552,0.0,YES,NO
+1,EIIA,25.15,Miscellaneous,Investment trusts,52.0,76.0,73.0,58.0,0.1891,0.1621,0.0,NO,NO
+2,SAY,25.04,Miscellaneous,Investment trusts,51.0,45.0,75.0,56.0,0.0878,0.0613,0.0,NO,NO
+3,NMFCZ,25.12,Miscellaneous,Investment trusts,51.0,71.0,72.0,58.0,0.1449,0.1449,0.0,NO,NO
+4,ECCU,25.19,Miscellaneous,Investment trusts,48.0,75.0,63.0,54.0,0.1549,0.1412,0.0,NO,NO
+5,GAINI,25.04,Miscellaneous,Investment trusts,44.0,60.0,65.0,53.0,0.188,0.1814,0.0,NO,NO
+1,AOUT,20.58,Consumer Cyclical,Leisure,98.0,94.0,98.0,98.0,1.1394,1.0698,11.91,NO,NO
+2,OSW,32.56,Consumer Cyclical,Leisure,96.0,91.0,97.0,93.0,1.0046,0.9789,0.36,NO,NO
+3,JAKK,30.91,Consumer Cyclical,Leisure,96.0,32.0,96.0,95.0,1.3936,1.3379,0.0,NO,NO
+4,LTH,49.62,Consumer Cyclical,Leisure,96.0,93.0,93.0,96.0,1.5918,1.5775,0.12,NO,NO
+5,ESCA,21.58,Consumer Cyclical,Leisure,94.0,88.0,87.0,87.0,0.7964,0.7964,0.0,NO,NO
+1,CHH,124.97,Consumer Cyclical,Lodging,92.0,87.0,95.0,85.0,3.63,3.4864,0.0,NO,NO
+2,MAR,424.05,Consumer Cyclical,Lodging,92.0,80.0,95.0,82.0,8.2543,7.8157,0.0,NO,NO
+3,IHG,180.79,Consumer Cyclical,Lodging,90.0,89.0,91.0,84.0,3.0936,2.3636,0.0,NO,NO
+4,HLT,368.93,Consumer Cyclical,Lodging,89.0,79.0,93.0,81.0,7.3843,6.9321,0.0,NO,NO
+5,CVEO,35.12,Consumer Cyclical,Lodging,89.0,17.0,84.0,56.0,1.1834,1.1017,0.0,NO,NO
+1,SSD,197.3,Basic Materials,Lumber & Wood Production,83.0,71.0,90.0,76.0,5.4657,5.2907,0.0,NO,NO
+2,WFG,68.25,Basic Materials,Lumber & Wood Production,72.0,85.0,81.0,68.0,1.9509,1.9237,0.0,NO,NO
+3,UFPI,82.2,Basic Materials,Lumber & Wood Production,25.0,78.0,67.0,70.0,2.5779,2.5721,0.0,NO,NO
+4,BCC,65.02,Basic Materials,Lumber & Wood Production,12.0,5.0,12.0,34.0,2.0703,2.0531,0.0,NO,NO
+1,SIG,101.53,Consumer Cyclical,Luxury Goods,88.0,4.0,95.0,87.0,6.6486,6.5496,0.0,NO,NO
+2,CPRI,18.01,Consumer Cyclical,Luxury Goods,79.0,7.0,97.0,38.0,0.9132,0.8211,0.0,NO,NO
+3,TPR,131.94,Consumer Cyclical,Luxury Goods,71.0,92.0,88.0,31.0,4.5471,4.4264,0.0,NO,NO
+4,MOV,28.0,Consumer Cyclical,Luxury Goods,43.0,6.0,11.0,7.0,1.2454,1.2282,0.0,NO,NO
+1,EDRY,38.47,Industrials,Marine Shipping,97.0,30.0,5.0,97.0,3.5884,3.5813,0.0,NO,NO
+2,ECO,79.99,Industrials,Marine Shipping,96.0,4.0,92.0,97.0,3.5126,2.9969,0.0,NO,NO
+3,ZIM,30.8,Industrials,Marine Shipping,91.0,87.0,91.0,89.0,0.776,0.6496,0.0,NO,NO
+4,DAC,147.41,Industrials,Marine Shipping,89.0,23.0,46.0,85.0,3.8893,3.7557,0.21,NO,NO
+5,NMM,85.56,Industrials,Marine Shipping,89.0,39.0,35.0,88.0,2.3789,2.2354,0.0,NO,NO
+1,SGRY,26.45,Healthcare,Medical Care Facilities,98.0,94.0,98.0,97.0,0.36,0.3529,0.0,NO,NO
+2,AGL,98.85,Healthcare,Medical Care Facilities,98.0,93.0,92.0,73.0,9.35,9.1218,0.0,NO,NO
+3,ARDT,16.26,Healthcare,Medical Care Facilities,97.0,98.0,98.0,97.0,0.9177,0.682,0.0,NO,NO
+4,CON,42.88,Healthcare,Medical Care Facilities,97.0,89.0,95.0,97.0,1.1261,1.0868,0.0,NO,NO
+5,ACHC,37.19,Healthcare,Medical Care Facilities,96.0,97.0,96.0,95.0,1.5261,1.5175,0.0,NO,NO
+1,GKOS,263.79,Healthcare,Medical Devices,98.0,94.0,97.0,98.0,9.8607,9.2957,0.0,NO,NO
+2,RCEL,15.87,Healthcare,Medical Devices,98.0,85.0,97.0,98.0,1.2775,1.2168,0.0,NO,NO
+3,TXG,59.69,Healthcare,Medical Devices,98.0,10.0,39.0,97.0,4.6936,4.2329,0.0,NO,NO
+4,KIDS,33.69,Healthcare,Medical Devices,97.0,90.0,98.0,97.0,1.4059,1.4052,0.0,NO,NO
+5,AXGN,63.07,Healthcare,Medical Devices,97.0,97.0,97.0,95.0,2.205,2.1654,0.0,NO,NO
+1,MCK,1054.86,Healthcare,Medical Distribution,91.0,88.0,92.0,94.0,24.2421,23.3093,0.0,NO,NO
+2,CAH,268.23,Healthcare,Medical Distribution,90.0,89.0,88.0,93.0,6.495,6.4029,0.0,NO,NO
+3,COR,352.2,Healthcare,Medical Distribution,80.0,84.0,85.0,92.0,8.5786,8.4043,0.0,NO,NO
+4,HSIC,83.95,Healthcare,Medical Distribution,69.0,80.0,30.0,82.0,2.4086,2.37,0.0,NO,NO
+1,PLSE,47.56,Healthcare,Medical Instruments & Supplies,98.0,9.0,16.0,97.0,2.9575,2.8929,0.0,NO,NO
+2,AZTA,49.32,Healthcare,Medical Instruments & Supplies,97.0,97.0,98.0,98.0,2.6971,2.5757,0.0,NO,NO
+3,ATRC,53.29,Healthcare,Medical Instruments & Supplies,96.0,6.0,80.0,98.0,2.3007,2.2521,0.0,NO,NO
+4,PDEX,69.38,Healthcare,Medical Instruments & Supplies,94.0,94.0,91.0,72.0,3.9371,3.815,0.0,NO,NO
+5,SMTI,32.68,Healthcare,Medical Instruments & Supplies,94.0,79.0,38.0,95.0,0.7079,0.7,0.0,NO,NO
+1,SI,24.15,Health technology,Medical specialties,96.0,96.0,94.0,97.0,1.2614,1.261,0.0,NO,NO
+1,ATI,201.75,Industrials,Metal Fabrication,93.0,93.0,66.0,83.0,10.2386,9.4057,1.5,NO,NO
+2,RYZ,29.02,Industrials,Metal Fabrication,86.0,9.0,91.0,71.0,1.4757,1.4221,0.04,NO,NO
+3,WOR,58.77,Industrials,Metal Fabrication,68.0,11.0,48.0,68.0,2.0496,2.0446,0.0,NO,NO
+4,PRLB,68.51,Industrials,Metal Fabrication,67.0,52.0,15.0,24.0,3.0479,2.6986,0.12,NO,NO
+5,GPGI,15.68,Industrials,Metal Fabrication,58.0,97.0,91.0,92.0,0.9384,0.9026,0.0,NO,NO
+1,FISV,55.14,Commercial services,Miscellaneous commercial services,32.0,16.0,85.0,53.0,2.3814,2.2082,0.0,NO,NO
+1,IOR,17.95,Financial Services,Mortgage Finance,33.0,27.0,32.0,61.0,0.3979,0.2279,0.0,NO,NO
+2,WD,43.07,Financial Services,Mortgage Finance,13.0,96.0,83.0,13.0,1.6664,1.6657,0.0,NO,NO
+3,PFSI,60.82,Financial Services,Mortgage Finance,3.0,19.0,10.0,7.0,1.8243,1.7743,0.0,NO,NO
+4,ONIT,26.4,Financial Services,Mortgage Finance,3.0,11.0,5.0,6.0,1.4182,1.375,0.0,NO,NO
+1,PDS,96.73,Energy,Oil & Gas Drilling,86.0,72.0,85.0,53.0,3.4743,3.0321,0.0,NO,NO
+2,NBR,79.46,Energy,Oil & Gas Drilling,65.0,34.0,13.0,9.0,3.7557,3.4271,0.0,NO,NO
+3,SDRL,41.49,Energy,Oil & Gas Drilling,36.0,7.0,10.0,23.0,1.7429,1.6643,0.0,NO,NO
+4,HP,36.14,Energy,Oil & Gas Drilling,34.0,20.0,8.0,24.0,1.5543,1.5096,0.0,NO,NO
+5,NE,39.31,Energy,Oil & Gas Drilling,20.0,7.0,12.0,14.0,1.5519,1.4504,0.0,NO,NO
+1,APA,45.2,Energy,Oil & Gas E&P,93.0,17.0,81.0,87.0,1.5568,1.3828,0.0,NO,NO
+2,RRC,50.26,Energy,Oil & Gas E&P,91.0,13.0,94.0,90.0,1.4364,1.3443,0.0,NO,NO
+3,PNRG,244.15,Energy,Oil & Gas E&P,91.0,96.0,92.0,92.0,12.3707,10.9893,0.0,NO,NO
+4,COP,137.51,Energy,Oil & Gas E&P,89.0,19.0,80.0,86.0,3.5564,3.1114,0.0,NO,NO
+5,OVV,62.34,Energy,Oil & Gas E&P,86.0,15.0,40.0,75.0,1.8336,1.6595,0.0,NO,NO
+1,FTK,27.04,Energy,Oil & Gas Equipment & Services,95.0,92.0,92.0,81.0,1.6832,1.5811,0.0,NO,NO
+2,FET,76.89,Energy,Oil & Gas Equipment & Services,95.0,68.0,37.0,95.0,3.4793,3.0221,0.0,NO,NO
+3,SEI,74.71,Energy,Oil & Gas Equipment & Services,94.0,91.0,97.0,52.0,5.6961,4.73,0.0,NO,NO
+4,TS,57.68,Energy,Oil & Gas Equipment & Services,83.0,71.0,82.0,22.0,1.4414,1.1471,0.0,NO,NO
+5,WHD,62.63,Energy,Oil & Gas Equipment & Services,82.0,77.0,17.0,78.0,2.3121,2.1324,0.0,NO,NO
+1,EQNR,39.8,Energy,Oil & Gas Integrated,89.0,5.0,33.0,77.0,0.985,0.7057,0.0,NO,NO
+2,SHEL,97.73,Energy,Oil & Gas Integrated,87.0,14.0,86.0,84.0,1.6515,1.2926,0.0,NO,NO
+3,SU,67.83,Energy,Oil & Gas Integrated,87.0,8.0,71.0,73.0,1.6746,1.4368,0.0,NO,NO
+4,CVX,212.33,Energy,Oil & Gas Integrated,86.0,16.0,77.0,84.0,4.4886,3.99,0.0,NO,NO
+5,E,53.99,Energy,Oil & Gas Integrated,84.0,12.0,61.0,58.0,1.0104,0.7718,0.0,NO,NO
+1,NFEGP,350.0,Energy,Oil & Gas Midstream,98.0,98.0,,,24.9393,23.225,0.0,NO,NO
+2,INSW,103.88,Energy,Oil & Gas Midstream,95.0,53.0,80.0,92.0,3.6805,3.433,0.0,NO,NO
+3,TEN,46.24,Energy,Oil & Gas Midstream,94.0,15.0,87.0,91.0,1.7464,1.6436,0.0,NO,NO
+4,FRO,46.9,Energy,Oil & Gas Midstream,94.0,7.0,83.0,94.0,1.6221,1.4779,0.0,NO,NO
+5,LNG,323.51,Energy,Oil & Gas Midstream,93.0,85.0,91.0,93.0,7.3029,6.9464,0.0,NO,NO
+1,MPC,375.78,Energy,Oil & Gas Refining & Marketing,95.0,5.0,54.0,94.0,15.4421,13.6793,0.0,NO,NO
+2,VLO,356.86,Energy,Oil & Gas Refining & Marketing,95.0,11.0,50.0,94.0,12.6096,11.2332,0.0,NO,NO
+3,PSX,251.23,Energy,Oil & Gas Refining & Marketing,94.0,12.0,66.0,94.0,7.6771,6.9693,0.0,NO,NO
+4,WKC,36.97,Energy,Oil & Gas Refining & Marketing,93.0,30.0,86.0,90.0,0.9871,0.9871,0.0,NO,NO
+5,DINO,91.39,Energy,Oil & Gas Refining & Marketing,92.0,2.0,14.0,91.0,3.5557,3.18,0.0,NO,NO
+1,MTRN,217.55,Basic Materials,Other Industrial Metals & Mining,90.0,21.0,24.0,38.0,12.7214,10.5329,2.15,NO,NO
+2,SKE,31.05,Basic Materials,Other Industrial Metals & Mining,78.0,95.0,36.0,75.0,1.7514,1.5496,0.0,NO,NO
+3,BHP,75.82,Basic Materials,Other Industrial Metals & Mining,36.0,28.0,9.0,15.0,2.4921,1.6782,1.39,NO,NO
+4,CMP,22.39,Basic Materials,Other Industrial Metals & Mining,19.0,34.0,20.0,6.0,1.2086,1.1318,1.25,NO,NO
+5,RIO,80.15,Basic Materials,Other Industrial Metals & Mining,11.0,38.0,7.0,8.0,2.0532,1.3986,1.49,NO,NO
+1,TFPM,30.96,Basic Materials,Other Precious Metals & Mining,17.0,92.0,22.0,68.0,1.1309,0.9408,0.0,NO,NO
+2,PPTA,17.35,Basic Materials,Other Precious Metals & Mining,2.0,91.0,3.0,5.0,1.2451,1.1123,0.0,NO,NO
+3,BVN,21.96,Basic Materials,Other Precious Metals & Mining,2.0,3.0,1.0,3.0,1.2629,1.0239,0.0,NO,NO
+1,HLF,18.66,Consumer Defensive,Packaged Foods,96.0,97.0,98.0,97.0,0.805,0.7979,0.0,NO,NO
+2,BRBR,16.95,Consumer Defensive,Packaged Foods,94.0,98.0,98.0,98.0,1.1335,1.0014,0.0,NO,NO
+3,SJM,132.58,Consumer Defensive,Packaged Foods,89.0,85.0,83.0,92.0,4.2507,3.8786,0.0,NO,NO
+4,SENEA,35.98,Consumer Defensive,Packaged Foods,88.0,95.0,18.0,91.0,1.4917,1.4913,0.0,NO,NO
+5,MICC,19.64,Consumer Defensive,Packaged Foods,87.0,78.0,72.0,86.0,0.3786,0.295,0.0,NO,NO
+1,NIQ,17.06,Technology services,Packaged software,92.0,4.0,24.0,98.0,0.8375,0.8132,0.0,NO,NO
+1,CCK,123.17,Consumer Cyclical,Packaging & Containers,88.0,81.0,87.0,93.0,2.79,2.6864,0.0,NO,NO
+2,BALL,66.45,Consumer Cyclical,Packaging & Containers,88.0,87.0,86.0,91.0,1.2846,1.2382,0.0,NO,NO
+3,KRT,35.07,Consumer Cyclical,Packaging & Containers,88.0,0.0,5.0,90.0,1.7464,1.6911,0.0,NO,NO
+4,REYN,25.91,Consumer Cyclical,Packaging & Containers,87.0,90.0,94.0,88.0,0.644,0.6297,0.0,NO,NO
+5,MYE,28.03,Consumer Cyclical,Packaging & Containers,87.0,70.0,24.0,87.0,0.9968,0.9418,0.0,NO,NO
+1,CLW,17.87,Basic Materials,Paper & Paper Products,61.0,97.0,15.0,83.0,0.9836,0.9121,0.0,NO,NO
+2,SLVM,35.93,Basic Materials,Paper & Paper Products,15.0,94.0,79.0,27.0,1.5206,1.511,0.0,NO,NO
+1,ANDG,54.21,Consumer Cyclical,Personal Services,96.0,3.0,39.0,93.0,3.1401,2.9559,0.0,NO,NO
+2,FTDR,95.23,Consumer Cyclical,Personal Services,95.0,90.0,93.0,95.0,3.175,3.1529,0.0,NO,NO
+3,HRB,46.72,Consumer Cyclical,Personal Services,86.0,5.0,27.0,90.0,1.7393,1.6736,0.0,NO,NO
+4,SCI,73.72,Consumer Cyclical,Personal Services,22.0,38.0,20.0,76.0,2.0293,1.9536,0.0,NO,NO
+5,ROL,36.86,Consumer Cyclical,Personal Services,8.0,44.0,83.0,10.0,0.905,0.8729,0.0,NO,NO
+1,VLTO,119.74,Industrials,Pollution & Treatment Controls,92.0,83.0,95.0,95.0,2.2165,2.0855,0.0,NO,NO
+2,ZWS,47.05,Industrials,Pollution & Treatment Controls,45.0,89.0,67.0,58.0,1.0846,1.0596,0.0,NO,NO
+3,CDZIP,17.9,Industrials,Pollution & Treatment Controls,10.0,10.0,9.0,9.0,0.7683,0.6923,0.0,NO,NO
+4,CECO,55.26,Industrials,Pollution & Treatment Controls,10.0,92.0,5.0,4.0,4.3457,3.9686,0.0,NO,NO
+1,KMPB,24.25,Finance,Property/Casualty insurance,62.0,24.0,68.0,70.0,0.1629,0.1579,0.0,NO,NO
+1,PSO,16.47,Communication Services,Publishing,85.0,23.0,81.0,79.0,0.2825,0.2293,0.0,NO,NO
+2,WLY,46.78,Communication Services,Publishing,84.0,11.0,30.0,77.0,1.5467,1.5281,0.0,NO,NO
+3,WLYB,46.62,Communication Services,Publishing,81.0,7.0,15.0,77.0,0.5954,0.1541,0.0,NO,NO
+4,SCHL,37.94,Communication Services,Publishing,71.0,62.0,68.0,17.0,1.1132,1.0946,0.0,NO,NO
+5,NYT,71.86,Communication Services,Publishing,64.0,90.0,88.0,37.0,2.1511,2.0275,0.0,NO,NO
+1,VNO,35.6,Real Estate,REIT - Diversified,72.0,87.0,57.0,69.0,0.955,0.9229,0.0,NO,NO
+2,FVR,18.22,Real Estate,REIT - Diversified,72.0,28.0,43.0,59.0,0.4657,0.4629,0.06,NO,NO
+3,CTO,19.41,Real Estate,REIT - Diversified,36.0,28.0,24.0,44.0,0.3564,0.34,0.0,NO,NO
+4,AAT,20.24,Real Estate,REIT - Diversified,26.0,13.0,26.0,14.0,0.4514,0.4421,0.0,NO,NO
+5,WPC,65.63,Real Estate,REIT - Diversified,20.0,79.0,34.0,20.0,1.0725,1.0175,0.0,NO,NO
+1,AHR,60.65,Real Estate,REIT - Healthcare Facilities,88.0,92.0,89.0,92.0,1.2991,1.2826,0.0,NO,NO
+2,WELL,250.74,Real Estate,REIT - Healthcare Facilities,88.0,85.0,84.0,90.0,5.3896,5.3668,0.0,NO,NO
+3,NHP,15.9,Real Estate,REIT - Healthcare Facilities,87.0,83.0,71.0,83.0,0.8327,0.8327,0.0,NO,NO
+4,LTC,42.21,Real Estate,REIT - Healthcare Facilities,83.0,11.0,78.0,89.0,1.0664,1.0621,0.0,NO,NO
+5,HR,20.57,Real Estate,REIT - Healthcare Facilities,82.0,90.0,87.0,75.0,0.3689,0.3654,0.79,NO,NO
+1,CLDT,15.83,Real Estate,REIT - Hotel & Motel,97.0,88.0,95.0,94.0,0.5011,0.5011,0.0,NO,NO
+2,PEB,21.89,Real Estate,REIT - Hotel & Motel,96.0,64.0,95.0,92.0,0.6371,0.6164,0.0,NO,NO
+3,APLE,20.1,Real Estate,REIT - Hotel & Motel,95.0,91.0,96.0,91.0,0.4217,0.4067,0.0,NO,NO
+4,XHR,22.46,Real Estate,REIT - Hotel & Motel,94.0,87.0,95.0,89.0,0.4828,0.4756,0.0,NO,NO
+5,PK,16.87,Real Estate,REIT - Hotel & Motel,94.0,76.0,91.0,88.0,0.4519,0.4294,0.0,NO,NO
+1,SMA,40.82,Real Estate,REIT - Industrial,92.0,93.0,95.0,93.0,1.0976,1.0655,0.02,NO,NO
+2,COLD,15.71,Real Estate,REIT - Industrial,89.0,91.0,91.0,75.0,0.5001,0.4937,0.0,NO,NO
+3,CUBE,44.95,Real Estate,REIT - Industrial,87.0,79.0,92.0,84.0,0.7871,0.7693,0.0,NO,NO
+4,EXR,160.64,Real Estate,REIT - Industrial,86.0,83.0,92.0,82.0,2.7604,2.7139,0.0,NO,NO
+5,PSA,334.96,Real Estate,REIT - Industrial,85.0,73.0,89.0,81.0,6.2539,6.1975,0.0,NO,NO
+1,AGNCO,24.88,Real Estate,REIT - Mortgage,40.0,70.0,54.0,49.0,0.2169,0.2119,0.0,NO,NO
+2,AGNCN,25.0,Real Estate,REIT - Mortgage,39.0,54.0,54.0,47.0,0.2414,0.2379,0.0,NO,NO
+3,AGNCP,24.2,Real Estate,REIT - Mortgage,31.0,62.0,42.0,42.0,0.2466,0.228,0.04,NO,NO
+4,AGNCM,23.77,Real Estate,REIT - Mortgage,26.0,67.0,38.0,33.0,0.2889,0.2575,0.0,NO,NO
+5,AGNCL,23.06,Real Estate,REIT - Mortgage,17.0,28.0,26.0,25.0,0.4321,0.4296,0.0,NO,NO
+1,PSTL,22.77,Real Estate,REIT - Office,84.0,88.0,45.0,65.0,0.5922,0.5894,0.0,NO,NO
+2,CUZ,29.24,Real Estate,REIT - Office,81.0,69.0,75.0,76.0,0.6421,0.6293,0.0,NO,NO
+3,HIW,29.27,Real Estate,REIT - Office,76.0,18.0,39.0,77.0,0.6554,0.6136,0.0,NO,NO
+4,SLG,48.04,Real Estate,REIT - Office,55.0,30.0,17.0,69.0,1.4454,1.3854,0.0,NO,NO
+5,BXP,63.26,Real Estate,REIT - Office,42.0,77.0,31.0,69.0,1.4736,1.4436,0.0,NO,NO
+1,JAN,35.0,Real Estate,REIT - Residential,94.0,95.0,91.0,95.0,1.0129,1.0021,0.0,NO,NO
+2,AMH,33.07,Real Estate,REIT - Residential,70.0,87.0,79.0,64.0,0.5893,0.5586,0.0,NO,NO
+3,VMRK,65.44,Real Estate,REIT - Residential,62.0,88.0,78.0,42.0,1.1907,1.1121,0.0,NO,NO
+4,ESS,274.04,Real Estate,REIT - Residential,59.0,84.0,64.0,41.0,4.9079,4.71,0.0,NO,NO
+5,UDR,37.07,Real Estate,REIT - Residential,54.0,84.0,81.0,36.0,0.6104,0.5796,0.03,NO,NO
+1,SPG,230.54,Real Estate,REIT - Retail,87.0,85.0,89.0,83.0,3.9536,3.9457,0.0,NO,NO
+2,MAC,24.02,Real Estate,REIT - Retail,87.0,28.0,85.0,72.0,0.6229,0.5993,0.0,NO,NO
+3,CBL,50.09,Real Estate,REIT - Retail,87.0,79.0,26.0,76.0,1.451,1.3724,0.0,NO,NO
+4,KIM,25.4,Real Estate,REIT - Retail,83.0,79.0,87.0,77.0,0.4446,0.4289,0.0,NO,NO
+5,SKT,38.26,Real Estate,REIT - Retail,78.0,80.0,83.0,76.0,0.675,0.6539,0.0,NO,NO
+1,OUT,32.53,Real Estate,REIT - Specialty,87.0,74.0,90.0,73.0,0.8271,0.8071,0.0,NO,NO
+2,LAMR,154.7,Real Estate,REIT - Specialty,79.0,44.0,81.0,70.0,2.9707,2.9229,0.0,NO,NO
+3,EQIX,1016.84,Real Estate,REIT - Specialty,79.0,71.0,59.0,29.0,32.5793,29.9021,0.0,NO,NO
+4,EPR,60.7,Real Estate,REIT - Specialty,77.0,81.0,77.0,80.0,1.1657,1.1107,0.0,NO,NO
+5,AMT,181.78,Real Estate,REIT - Specialty,53.0,28.0,81.0,30.0,4.3871,4.205,0.0,NO,NO
+1,CSX,52.68,Industrials,Railroads,91.0,85.0,88.0,85.0,1.0875,1.0582,0.0,NO,NO
+2,WAB,301.96,Industrials,Railroads,89.0,84.0,88.0,86.0,9.4214,8.7993,0.05,NO,NO
+3,FSTR,39.52,Industrials,Railroads,89.0,91.0,86.0,31.0,1.7532,1.6654,0.0,NO,NO
+4,CNI,128.8,Industrials,Railroads,86.0,81.0,85.0,80.0,2.2229,2.0979,0.0,NO,NO
+5,UNP,301.96,Industrials,Railroads,86.0,60.0,85.0,85.0,6.5843,6.4707,0.0,NO,NO
+1,HHH,78.86,Real Estate,Real Estate - Development,86.0,84.0,95.0,89.0,2.5486,2.5229,0.0,NO,NO
+2,AXR,20.05,Real Estate,Real Estate - Development,10.0,22.0,17.0,9.0,0.8336,0.7971,1.08,NO,NO
+3,CCS,50.72,Real Estate,Real Estate - Development,8.0,26.0,8.0,22.0,1.835,1.8114,0.0,NO,NO
+4,FOR,22.02,Real Estate,Real Estate - Development,7.0,14.0,8.0,8.0,0.6325,0.6318,0.0,NO,NO
+5,OZ,31.51,Real Estate,Real Estate - Development,1.0,15.0,2.0,4.0,1.6073,1.4954,0.0,NO,NO
+1,VTMX,35.45,Real Estate,Real Estate - Diversified,76.0,40.0,81.0,74.0,0.9513,0.9024,0.0,NO,NO
+2,JOE,64.42,Real Estate,Real Estate - Diversified,44.0,22.0,57.0,57.0,1.8643,1.8101,0.0,NO,NO
+1,TCI,45.21,Real Estate,Real Estate Services,88.0,9.0,93.0,88.0,1.5071,1.445,0.0,NO,NO
+2,ARL,17.91,Real Estate,Real Estate Services,85.0,11.0,88.0,90.0,0.7431,0.5059,0.0,NO,NO
+3,FSV,161.36,Real Estate,Real Estate Services,84.0,91.0,92.0,86.0,3.5226,3.3408,0.0,NO,NO
+4,JLL,362.31,Real Estate,Real Estate Services,83.0,26.0,75.0,89.0,9.4357,9.0021,0.0,NO,NO
+5,BEKE,18.46,Real Estate,Real Estate Services,81.0,87.0,83.0,83.0,0.5246,0.4354,0.0,NO,NO
+1,PMTU,25.3,Finance,Real estate investment trusts,44.0,70.0,64.0,51.0,0.1704,0.1676,0.0,NO,NO
+2,CIMN,24.06,Finance,Real estate investment trusts,28.0,39.0,45.0,36.0,0.2325,0.2225,0.0,NO,NO
+3,MFAO,24.08,Finance,Real estate investment trusts,27.0,35.0,43.0,36.0,0.1813,0.1777,0.0,NO,NO
+4,MITN,24.08,Finance,Real estate investment trusts,26.0,32.0,41.0,34.0,0.2653,0.2456,0.0,NO,NO
+5,ADAMH,23.9,Finance,Real estate investment trusts,20.0,27.0,34.0,27.0,0.2489,0.2319,0.0,NO,NO
+1,HOG,33.36,Consumer Cyclical,Recreational Vehicles,95.0,70.0,94.0,94.0,1.0946,1.0804,0.0,NO,NO
+2,MCFT,21.68,Consumer Cyclical,Recreational Vehicles,62.0,77.0,32.0,46.0,0.8016,0.7866,0.0,NO,NO
+3,BC,73.4,Consumer Cyclical,Recreational Vehicles,51.0,15.0,79.0,20.0,2.1339,2.1075,0.0,NO,NO
+4,PII,61.25,Consumer Cyclical,Recreational Vehicles,47.0,30.0,76.0,20.0,2.3121,2.1964,0.0,NO,NO
+5,LCII,103.71,Consumer Cyclical,Recreational Vehicles,32.0,80.0,82.0,80.0,2.885,2.8264,0.0,NO,NO
+1,FCNCN,22.07,Finance,Regional banks,13.0,78.0,19.0,18.0,0.5179,0.5164,0.0,NO,NO
+1,VSTS,16.11,Industrials,Rental & Leasing Services,97.0,92.0,96.0,89.0,0.7014,0.6718,0.0,NO,NO
+2,R,302.12,Industrials,Rental & Leasing Services,94.0,90.0,95.0,85.0,7.4796,7.1804,0.0,NO,NO
+3,PRG,44.1,Industrials,Rental & Leasing Services,93.0,96.0,92.0,92.0,1.6821,1.6293,0.0,NO,NO
+4,AER,177.62,Industrials,Rental & Leasing Services,92.0,92.0,94.0,92.0,4.305,3.9529,0.0,NO,NO
+5,URI,1169.0,Industrials,Rental & Leasing Services,92.0,59.0,93.0,80.0,49.8843,43.2586,0.0,NO,NO
+1,LEGH,29.39,Consumer Cyclical,Residential Construction,92.0,23.0,86.0,90.0,1.1434,1.1319,0.0,NO,NO
+2,CVCO,691.38,Consumer Cyclical,Residential Construction,91.0,89.0,95.0,91.0,21.2464,21.1436,0.0,NO,NO
+3,SKY,96.6,Consumer Cyclical,Residential Construction,87.0,93.0,91.0,92.0,3.0979,3.0721,0.0,NO,NO
+4,PHM,126.98,Consumer Cyclical,Residential Construction,65.0,70.0,81.0,79.0,3.6261,3.5375,0.0,NO,NO
+5,TOL,143.96,Consumer Cyclical,Residential Construction,61.0,24.0,80.0,71.0,4.3007,4.2807,0.0,NO,NO
+1,VAC,111.62,Consumer Cyclical,Resorts & Casinos,95.0,16.0,91.0,91.0,4.3278,4.1157,0.0,NO,NO
+2,PENN,18.43,Consumer Cyclical,Resorts & Casinos,84.0,91.0,88.0,30.0,0.6536,0.6493,0.0,NO,NO
+3,CZR,29.25,Consumer Cyclical,Resorts & Casinos,78.0,75.0,66.0,62.0,0.1804,0.1757,0.0,NO,NO
+4,CPHC,15.82,Consumer Cyclical,Resorts & Casinos,62.0,84.0,74.0,65.0,0.3371,0.2693,1.43,NO,NO
+5,HGV,44.07,Consumer Cyclical,Resorts & Casinos,58.0,88.0,86.0,21.0,1.4994,1.4115,0.0,NO,NO
+1,CBRL,72.26,Consumer Cyclical,Restaurants,98.0,88.0,96.0,98.0,3.1329,3.0693,0.0,NO,NO
+2,BJRI,64.68,Consumer Cyclical,Restaurants,96.0,89.0,90.0,95.0,2.5625,2.4982,0.0,NO,NO
+3,CAKE,106.89,Consumer Cyclical,Restaurants,96.0,27.0,73.0,97.0,4.4314,4.3014,0.0,NO,NO
+4,EAT,213.7,Consumer Cyclical,Restaurants,93.0,83.0,34.0,96.0,8.265,8.1586,0.0,NO,NO
+5,BDL,45.7,Consumer Cyclical,Restaurants,92.0,0.0,73.0,94.0,2.7107,2.5893,0.0,NO,NO
+1,VNT,46.13,Technology,Scientific & Technical Instruments,95.0,97.0,97.0,96.0,1.2218,1.2161,0.0,NO,NO
+2,MLAB,142.79,Technology,Scientific & Technical Instruments,95.0,94.0,90.0,92.0,5.5364,5.3121,0.0,NO,NO
+3,GRMN,289.22,Technology,Scientific & Technical Instruments,90.0,89.0,85.0,88.0,8.5893,7.985,0.0,NO,NO
+4,FTV,68.0,Technology,Scientific & Technical Instruments,89.0,80.0,94.0,83.0,1.4589,1.4096,0.0,NO,NO
+5,ITRI,105.98,Technology,Scientific & Technical Instruments,88.0,91.0,90.0,92.0,3.03,2.9064,0.0,NO,NO
+1,CIX,45.67,Industrials,Security & Protection Services,97.0,97.0,96.0,97.0,2.8704,2.7325,0.0,NO,NO
+2,GEO,34.68,Industrials,Security & Protection Services,97.0,96.0,91.0,94.0,1.5295,1.4995,0.0,NO,NO
+3,CXW,32.47,Industrials,Security & Protection Services,95.0,87.0,51.0,94.0,1.3907,1.3657,0.0,NO,NO
+4,ALLE,192.74,Industrials,Security & Protection Services,93.0,80.0,95.0,95.0,4.0571,4.0143,0.0,NO,NO
+5,MG,20.27,Industrials,Security & Protection Services,92.0,73.0,87.0,82.0,0.0816,0.0809,0.0,NO,NO
+1,ENTG,170.78,Technology,Semiconductor Equipment & Materials,96.0,93.0,96.0,89.0,12.7079,10.6857,1.67,NO,NO
+2,COHU,46.88,Technology,Semiconductor Equipment & Materials,93.0,14.0,81.0,13.0,3.6664,3.0171,2.61,NO,NO
+3,AXTI,41.37,Technology,Semiconductor Equipment & Materials,93.0,2.0,5.0,0.0,5.1741,4.1627,1.23,NO,NO
+4,AEHR,57.18,Technology,Semiconductor Equipment & Materials,89.0,5.0,5.0,1.0,6.2036,4.8657,1.67,NO,NO
+5,Q,121.69,Technology,Semiconductor Equipment & Materials,81.0,82.0,82.0,9.0,6.9141,5.5581,1.08,NO,NO
+1,MXL,51.27,Technology,Semiconductors,97.0,2.0,15.0,1.0,5.4479,4.2193,1.36,NO,NO
+2,AMD,490.43,Technology,Semiconductors,96.0,78.0,88.0,30.0,43.4743,37.0289,1.61,NO,NO
+3,MU,761.1,Technology,Semiconductors,96.0,6.0,8.0,8.0,67.0414,49.8329,2.61,NO,NO
+4,LSCC,143.97,Technology,Semiconductors,95.0,98.0,96.0,34.0,11.3657,8.6157,13.46,NO,NO
+5,PI,195.73,Technology,Semiconductors,94.0,89.0,91.0,95.0,12.7139,11.3548,0.0,NO,NO
+1,FVNNU,126.06,Financial Services,Shell Companies,98.0,98.0,99.0,98.0,13.91,13.6921,0.0,NO,NO
+2,WSTNU,27.26,Financial Services,Shell Companies,98.0,98.0,98.0,98.0,3.0621,2.6136,0.0,NO,NO
+3,RIBBU,36.94,Financial Services,Shell Companies,98.0,93.0,98.0,98.0,29.4364,25.73,0.0,NO,NO
+4,RFAI,30.7,Financial Services,Shell Companies,98.0,82.0,4.0,98.0,4.7746,3.9686,0.0,NO,NO
+5,RFAIU,32.77,Financial Services,Shell Companies,98.0,82.0,3.0,98.0,5.1257,4.5479,0.0,NO,NO
+1,AYA,23.52,Basic Materials,Silver,87.0,81.0,7.0,89.0,1.5586,1.165,0.0,NO,NO
+1,VIA,47.0,Technology,Software - Application,98.0,97.0,98.0,98.0,2.0985,2.0838,0.0,NO,NO
+2,IBTA,58.45,Technology,Software - Application,98.0,26.0,98.0,97.0,2.3505,2.3048,0.0,NO,NO
+3,AMPL,19.41,Technology,Software - Application,98.0,94.0,97.0,98.0,0.9564,0.9304,0.0,NO,NO
+4,UPBD,29.62,Technology,Software - Application,97.0,97.0,98.0,96.0,1.2113,1.1813,0.0,NO,NO
+5,DCBO,34.84,Technology,Software - Application,97.0,95.0,97.0,98.0,1.8821,1.7373,0.0,NO,NO
+1,NTSK,37.03,Technology,Software - Infrastructure,98.0,98.0,98.0,98.0,2.6506,2.2838,11.26,NO,NO
+2,RPD,18.14,Technology,Software - Infrastructure,98.0,96.0,98.0,98.0,1.26,1.1818,0.0,NO,NO
+3,TENB,55.97,Technology,Software - Infrastructure,98.0,95.0,98.0,97.0,3.5043,3.27,2.31,NO,NO
+4,PANW,461.91,Technology,Software - Infrastructure,98.0,97.0,97.0,97.0,26.5079,21.2184,10.29,NO,NO
+5,OKTA,232.17,Technology,Software - Infrastructure,98.0,96.0,97.0,97.0,17.337,14.2941,9.14,NO,NO
+1,NXT,76.65,Technology,Solar,6.0,2.0,28.0,1.0,5.9536,5.3811,0.0,NO,NO
+2,FSLR,153.22,Technology,Solar,2.0,3.0,5.0,1.0,8.2434,7.4012,0.0,NO,NO
+3,ENPH,22.8,Technology,Solar,1.0,1.0,1.0,0.0,1.5136,1.3386,0.0,NO,NO
+4,SEDG,21.3,Technology,Solar,0.0,0.0,1.0,0.0,1.7211,1.6211,0.0,NO,NO
+1,TRNS,111.48,Industrials,Specialty Business Services,96.0,96.0,96.0,88.0,4.7077,4.392,0.36,NO,NO
+2,FA,22.05,Industrials,Specialty Business Services,95.0,77.0,85.0,94.0,0.6881,0.6671,0.0,NO,NO
+3,TISI,25.36,Industrials,Specialty Business Services,94.0,88.0,41.0,95.0,0.9944,0.9944,0.0,NO,NO
+4,ARMK,60.67,Industrials,Specialty Business Services,93.0,93.0,87.0,85.0,1.8482,1.7375,0.0,NO,NO
+5,ABM,54.74,Industrials,Specialty Business Services,92.0,81.0,93.0,94.0,1.1179,1.1179,0.0,NO,NO
+1,SCL,68.46,Basic Materials,Specialty Chemicals,93.0,63.0,90.0,93.0,1.6786,1.5971,0.15,NO,NO
+2,AVNT,46.42,Basic Materials,Specialty Chemicals,92.0,90.0,88.0,93.0,1.2846,1.2296,0.26,NO,NO
+3,DD,160.27,Basic Materials,Specialty Chemicals,90.0,86.0,95.0,84.0,4.4357,4.0714,0.0,NO,NO
+4,AXTA,38.43,Basic Materials,Specialty Chemicals,89.0,92.0,87.0,89.0,0.908,0.7605,0.0,NO,NO
+5,HWKN,159.15,Basic Materials,Specialty Chemicals,87.0,86.0,95.0,74.0,3.9532,3.8368,0.2,NO,NO
+1,PKOH,44.84,Industrials,Specialty Industrial Machinery,95.0,79.0,74.0,93.0,2.0239,1.8989,0.51,NO,NO
+2,TWIN,24.14,Industrials,Specialty Industrial Machinery,93.0,24.0,86.0,92.0,1.1957,1.0479,0.51,NO,NO
+3,GNRC,234.77,Industrials,Specialty Industrial Machinery,90.0,93.0,96.0,14.0,12.2343,10.9985,1.0,NO,NO
+4,ITT,232.93,Industrials,Specialty Industrial Machinery,90.0,94.0,92.0,88.0,7.5521,7.1543,0.0,NO,NO
+5,MIDD,134.07,Industrials,Specialty Industrial Machinery,89.0,92.0,94.0,79.0,3.5379,3.4886,0.0,NO,NO
+1,BBY,104.43,Consumer Cyclical,Specialty Retail,95.0,93.0,94.0,95.0,3.6157,3.5229,0.0,NO,NO
+2,ASO,66.02,Consumer Cyclical,Specialty Retail,94.0,91.0,98.0,92.0,2.6592,2.4442,0.0,NO,NO
+3,BOBS,20.58,Consumer Cyclical,Specialty Retail,93.0,96.0,95.0,96.0,0.9856,0.9849,0.0,NO,NO
+4,GME,25.43,Consumer Cyclical,Specialty Retail,90.0,87.0,96.0,85.0,0.9614,0.9386,0.0,NO,NO
+5,ULTA,636.45,Consumer Cyclical,Specialty Retail,88.0,71.0,92.0,94.0,18.3814,18.2814,0.0,NO,NO
+1,KFRC,55.22,Industrials,Staffing & Employment Services,95.0,20.0,82.0,85.0,1.8828,1.7764,0.0,NO,NO
+2,NSP,49.51,Industrials,Staffing & Employment Services,95.0,50.0,45.0,95.0,2.1139,2.0943,0.0,NO,NO
+3,KELYB,22.67,Industrials,Staffing & Employment Services,95.0,4.0,33.0,86.0,0.3657,0.1593,0.0,NO,NO
+4,HQI,15.52,Industrials,Staffing & Employment Services,93.0,12.0,34.0,91.0,1.27,1.1693,0.0,NO,NO
+5,TNET,64.36,Industrials,Staffing & Employment Services,90.0,73.0,31.0,94.0,2.3439,2.2196,0.0,NO,NO
+1,FRD,38.22,Basic Materials,Steel,96.0,13.0,12.0,96.0,2.1214,2.0279,0.0,NO,NO
+2,NUE,262.9,Basic Materials,Steel,91.0,22.0,76.0,64.0,9.0864,8.39,0.14,NO,NO
+3,RS,419.52,Basic Materials,Steel,90.0,17.0,86.0,77.0,12.1275,11.5596,0.0,NO,NO
+4,TX,51.86,Basic Materials,Steel,83.0,73.0,21.0,72.0,1.8083,1.5719,0.0,NO,NO
+5,WS,38.85,Basic Materials,Steel,72.0,25.0,88.0,23.0,2.3968,2.2761,0.0,NO,NO
+1,ATEX,109.57,Communication Services,Telecom Services,98.0,97.0,95.0,96.0,7.0246,6.6739,0.0,NO,NO
+2,IRDM,46.55,Communication Services,Telecom Services,96.0,89.0,69.0,20.0,1.3729,1.2764,0.0,NO,NO
+3,VEON,81.63,Communication Services,Telecom Services,95.0,86.0,95.0,96.0,4.0957,4.0464,0.31,NO,NO
+4,IDT,73.66,Communication Services,Telecom Services,93.0,9.0,88.0,93.0,2.1064,2.055,0.0,NO,NO
+5,GSAT,86.49,Communication Services,Telecom Services,90.0,84.0,86.0,74.0,0.8764,0.8521,0.0,NO,NO
+1,AIN,68.29,Consumer Cyclical,Textile Manufacturing,87.0,12.0,89.0,59.0,1.8468,1.7675,0.16,NO,NO
+1,NRP,119.3,Energy,Thermal Coal,79.0,80.0,86.0,84.0,3.7543,3.5314,0.0,NO,NO
+2,ARLP,23.16,Energy,Thermal Coal,15.0,6.0,18.0,20.0,0.5221,0.5071,0.0,NO,NO
+3,CNR,77.65,Energy,Thermal Coal,10.0,13.0,8.0,9.0,3.4673,3.0359,0.0,NO,NO
+4,NC,30.49,Energy,Thermal Coal,2.0,6.0,5.0,2.0,1.2779,1.24,0.0,NO,NO
+5,BTU,17.09,Energy,Thermal Coal,1.0,3.0,1.0,2.0,0.8442,0.7523,0.0,NO,NO
+1,MO,77.13,Consumer Defensive,Tobacco,87.0,71.0,90.0,81.0,1.6686,1.5036,0.0,NO,NO
+2,PM,188.05,Consumer Defensive,Tobacco,81.0,8.0,79.0,79.0,5.0886,4.9121,0.0,NO,NO
+3,BTI,59.97,Consumer Defensive,Tobacco,74.0,41.0,88.0,73.0,1.2807,1.0575,0.0,NO,NO
+4,UVV,36.26,Consumer Defensive,Tobacco,4.0,11.0,7.0,5.0,1.365,1.2786,0.0,NO,NO
+5,TPB,50.09,Consumer Defensive,Tobacco,1.0,1.0,2.0,2.0,3.4046,3.3554,0.0,NO,NO
+1,EML,33.05,Industrials,Tools & Accessories,96.0,94.0,94.0,96.0,1.485,1.4357,0.49,NO,NO
+2,SWK,109.36,Industrials,Tools & Accessories,94.0,86.0,92.0,94.0,3.6964,3.5057,0.0,NO,NO
+3,TTC,106.61,Industrials,Tools & Accessories,91.0,57.0,93.0,88.0,2.23,2.1986,0.0,NO,NO
+4,RBC,522.85,Industrials,Tools & Accessories,67.0,88.0,87.0,19.0,14.815,13.3004,0.01,NO,NO
+5,LECO,269.08,Industrials,Tools & Accessories,65.0,17.0,64.0,69.0,8.5879,8.1479,0.08,NO,NO
+1,LIND,40.41,Consumer Cyclical,Travel Services,98.0,96.0,98.0,97.0,1.9179,1.3029,0.1,NO,NO
+2,VIK,102.6,Consumer Cyclical,Travel Services,94.0,96.0,94.0,85.0,4.1371,3.9046,0.0,NO,NO
+3,ABNB,182.18,Consumer Cyclical,Travel Services,92.0,92.0,64.0,93.0,6.1715,5.7836,0.0,NO,NO
+4,RCL,333.1,Consumer Cyclical,Travel Services,91.0,89.0,95.0,85.0,12.4186,11.6564,0.0,NO,NO
+5,PRSU,50.63,Consumer Cyclical,Travel Services,91.0,8.0,86.0,85.0,1.6386,1.6079,0.0,NO,NO
+1,RXO,29.61,Industrials,Trucking,97.0,87.0,98.0,79.0,0.4717,0.461,0.0,NO,NO
+2,ULH,28.56,Industrials,Trucking,97.0,7.0,98.0,97.0,1.9039,1.8954,0.0,NO,NO
+3,ARCB,141.9,Industrials,Trucking,94.0,88.0,83.0,47.0,5.9386,5.6236,0.0,NO,NO
+4,CVLG,34.15,Industrials,Trucking,85.0,81.0,71.0,9.0,1.435,1.4257,0.0,NO,NO
+5,XPO,195.0,Industrials,Trucking,80.0,81.0,86.0,20.0,7.8771,7.5121,0.0,NO,NO
+1,CCJ,68.07,Energy,Uranium,2.0,15.0,2.0,3.0,3.165,2.6686,0.12,NO,NO
+2,LEU,90.96,Energy,Uranium,0.0,19.0,0.0,1.0,7.0386,6.5321,0.23,NO,NO
+1,BIP,46.06,Utilities,Utilities - Diversified,91.0,96.0,95.0,87.0,2.2257,2.1321,0.0,NO,NO
+2,UTL,55.19,Utilities,Utilities - Diversified,77.0,75.0,82.0,82.0,0.9046,0.9039,0.0,NO,NO
+3,AVA,39.63,Utilities,Utilities - Diversified,61.0,85.0,86.0,35.0,0.7371,0.6971,0.0,NO,NO
+4,SRE,81.81,Utilities,Utilities - Diversified,18.0,21.0,53.0,22.0,1.4864,1.43,0.0,NO,NO
+1,TLN,398.27,Utilities,Utilities - Independent Power Producers,89.0,93.0,96.0,76.0,18.426,15.3428,0.32,NO,NO
+2,KEN,64.45,Utilities,Utilities - Independent Power Producers,16.0,65.0,53.0,11.0,2.2771,1.2225,0.0,NO,NO
+3,CEG,263.5,Utilities,Utilities - Independent Power Producers,12.0,69.0,30.0,60.0,12.0175,10.3966,0.0,NO,NO
+4,VST,133.72,Utilities,Utilities - Independent Power Producers,11.0,21.0,31.0,17.0,5.7646,4.935,0.0,NO,NO
+5,NRG,102.9,Utilities,Utilities - Independent Power Producers,5.0,90.0,29.0,8.0,4.81,4.2414,0.49,NO,NO
+1,GNE,19.19,Utilities,Utilities - Regulated Electric,94.0,94.0,95.0,94.0,0.5957,0.5836,0.0,NO,NO
+2,ED,120.39,Utilities,Utilities - Regulated Electric,86.0,83.0,90.0,86.0,2.1807,2.0321,0.0,NO,NO
+3,OGE,52.09,Utilities,Utilities - Regulated Electric,84.0,89.0,90.0,83.0,0.7175,0.6925,0.0,NO,NO
+4,EVRG,88.26,Utilities,Utilities - Regulated Electric,83.0,84.0,88.0,80.0,1.2293,1.1993,0.0,NO,NO
+5,WEC,119.33,Utilities,Utilities - Regulated Electric,82.0,84.0,91.0,79.0,1.7539,1.6861,0.0,NO,NO
+1,HZN,81.44,Utilities,Utilities - Regulated Gas,85.0,51.0,90.0,84.0,2.5192,2.4164,0.0,NO,NO
+2,NJR,55.5,Utilities,Utilities - Regulated Gas,77.0,84.0,83.0,68.0,1.28,1.1857,0.0,NO,NO
+3,OGS,85.55,Utilities,Utilities - Regulated Gas,76.0,88.0,87.0,83.0,1.7936,1.5814,0.0,NO,NO
+4,CPK,136.52,Utilities,Utilities - Regulated Gas,74.0,47.0,83.0,84.0,2.515,2.3929,0.0,NO,NO
+5,NWN,51.72,Utilities,Utilities - Regulated Gas,73.0,83.0,85.0,77.0,0.8879,0.8,0.0,NO,NO
+1,WTRG,46.89,Utilities,Utilities - Regulated Water,89.0,89.0,91.0,91.0,0.9543,0.8643,0.0,NO,NO
+2,AWK,155.28,Utilities,Utilities - Regulated Water,88.0,89.0,90.0,91.0,3.29,2.8179,0.0,NO,NO
+3,AWR,89.61,Utilities,Utilities - Regulated Water,84.0,84.0,75.0,86.0,1.4421,1.4093,0.57,NO,NO
+4,MSEX,58.7,Utilities,Utilities - Regulated Water,80.0,80.0,77.0,84.0,1.0614,1.0471,0.0,NO,NO
+5,CWT,50.44,Utilities,Utilities - Regulated Water,78.0,83.0,74.0,83.0,0.9618,0.9204,0.0,NO,NO
+1,ENLT,78.03,Utilities,Utilities - Renewable,87.0,96.0,78.0,12.0,3.3511,2.0396,6.33,NO,NO
+2,BEP,34.85,Utilities,Utilities - Renewable,85.0,94.0,91.0,35.0,1.0371,0.9914,0.0,NO,NO
+3,MWH,31.61,Utilities,Utilities - Renewable,84.0,95.0,96.0,19.0,2.0728,1.8378,0.0,NO,NO
+4,BEPC,34.95,Utilities,Utilities - Renewable,37.0,94.0,90.0,21.0,1.0382,0.9968,0.66,NO,NO
+5,CWEN,33.28,Utilities,Utilities - Renewable,28.0,25.0,86.0,12.0,1.3177,1.3177,0.0,NO,NO
+1,ONT,24.47,Industrials,Waste Management,91.0,98.0,97.0,94.0,1.2806,1.2556,0.0,NO,NO
+2,NVRI,24.62,Industrials,Waste Management,91.0,97.0,86.0,90.0,0.9336,0.9193,0.0,NO,NO
+3,RSG,247.2,Industrials,Waste Management,85.0,80.0,90.0,88.0,4.4454,4.2418,0.0,NO,NO
+4,WM,242.12,Industrials,Waste Management,81.0,84.0,89.0,82.0,4.0804,3.7704,0.0,NO,NO
+5,WCN,178.03,Industrials,Waste Management,79.0,20.0,87.0,86.0,4.8432,4.6861,0.0,NO,NO
+1,NSLRL,25.25,n/a,n/a,56.0,73.0,76.0,62.0,0.0304,0.0246,0.0,NO,NO
+2,RWAYM,24.85,n/a,n/a,56.0,54.0,,,0.3993,0.2993,0.0,YES,NO
+3,TRNZ,25.37,n/a,n/a,53.0,74.0,75.0,62.0,0.1298,0.1241,0.0,NO,NO
+4,TRNI,25.25,n/a,n/a,50.0,75.0,72.0,58.0,0.0939,0.0882,0.0,NO,NO
+5,SAX,24.35,n/a,n/a,45.0,27.0,60.0,,0.3386,0.3215,0.0,NO,NO
