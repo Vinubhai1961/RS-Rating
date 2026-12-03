@@ -316,7 +316,7 @@ def calculate_rvol_and_strong_start(
             (latest["low"]  >= prev["close"] * ss_low_mult)
         )
         
-        if ticker == "SNOW":
+    if ticker == "SNOW":
         print("=== SNOW RVOL DEBUG ===")
         print(f"Latest date          : {df.index[-1].date()}")
         print(f"Latest volume        : {latest_vol:,.0f}")
