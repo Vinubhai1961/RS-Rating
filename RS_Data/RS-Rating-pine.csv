@@ -1,19 +1,19 @@
 // Auto-generated RS Rating thresholds - do not edit manually
-// Last updated: 2026-12-02 21:58 UTC
+// Last updated: 2026-12-03 00:39 UTC
 
 // RS thresholds
 usa99 = input.float(179.13, "USA 99th → RS ≥", group="USA Thresholds")
 usa98 = input.float(154.68, "USA 98th → RS ≥", group="USA Thresholds")
 usa95 = input.float(128.86, "USA 95th → RS ≥", group="USA Thresholds")
 usa90 = input.float(115.74, "USA 90th → RS ≥", group="USA Thresholds")
-usa85 = input.float(109.31, "USA 85th → RS ≥", group="USA Thresholds")
+usa85 = input.float(109.26, "USA 85th → RS ≥", group="USA Thresholds")
 usa80 = input.float(105.57, "USA 80th → RS ≥", group="USA Thresholds")
-usa75 = input.float(103.34, "USA 75th → RS ≥", group="USA Thresholds")
+usa75 = input.float(103.35, "USA 75th → RS ≥", group="USA Thresholds")
 usa70 = input.float(101.69, "USA 70th → RS ≥", group="USA Thresholds")
 usa60 = input.float(99.38, "USA 60th → RS ≥", group="USA Thresholds")
 usa50 = input.float(97.74, "USA 50th → RS ≥", group="USA Thresholds")
 usa40 = input.float(95.97, "USA 40th → RS ≥", group="USA Thresholds")
-usa30 = input.float(94.33, "USA 30th → RS ≥", group="USA Thresholds")
+usa30 = input.float(94.32, "USA 30th → RS ≥", group="USA Thresholds")
 usa20 = input.float(91.47, "USA 20th → RS ≥", group="USA Thresholds")
 usa10 = input.float(83.02, "USA 10th → RS ≥", group="USA Thresholds")
 usa05 = input.float(74.76, "USA 5th → RS ≥", group="USA Thresholds")
@@ -71,5 +71,5 @@ usa6m30 = input.float(95.95, "USA6M 30th → RS ≥", group="USA6M Thresholds")
 usa6m20 = input.float(90.82, "USA6M 20th → RS ≥", group="USA6M Thresholds")
 usa6m10 = input.float(80.77, "USA6M 10th → RS ≥", group="USA6M Thresholds")
 usa6m05 = input.float(68.84, "USA6M 5th → RS ≥", group="USA6M Thresholds")
-usa6m01 = input.float(47.61, "USA6M 1th → RS ≥", group="USA6M Thresholds")
+usa6m01 = input.float(47.79, "USA6M 1th → RS ≥", group="USA6M Thresholds")
 
