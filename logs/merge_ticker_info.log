@@ -3865,3 +3865,33 @@
 2026-12-04 21:33:09,129 [INFO] Output file: data/ticker_info.json
 2026-12-04 21:33:09,129 [INFO] ============================================================
 2026-12-04 21:33:09,130 [INFO] Ticker info merge completed. Elapsed time: 0.1s
+2026-12-07 21:32:58,247 [INFO] Starting ticker info merge process at 09:32 PM EDT on Monday, December 07, 2026
+2026-12-07 21:32:58,247 [INFO] Searching for ticker_info_part_*.json files in data
+2026-12-07 21:32:58,247 [INFO] Found 6 part files to merge: ['ticker_info_part_0.json', 'ticker_info_part_1.json', 'ticker_info_part_2.json', 'ticker_info_part_3.json', 'ticker_info_part_4.json', 'ticker_info_part_5.json']
+2026-12-07 21:32:58,250 [INFO] Loaded 2019 tickers from ticker_info_part_0.json
+2026-12-07 21:32:58,252 [INFO] Loaded 2019 tickers from ticker_info_part_1.json
+2026-12-07 21:32:58,254 [INFO] Loaded 2019 tickers from ticker_info_part_2.json
+2026-12-07 21:32:58,257 [INFO] Loaded 2019 tickers from ticker_info_part_3.json
+2026-12-07 21:32:58,261 [INFO] Loaded 2019 tickers from ticker_info_part_4.json
+2026-12-07 21:32:58,264 [INFO] Loaded 2018 tickers from ticker_info_part_5.json
+2026-12-07 21:32:58,266 [INFO] Loaded excluded symbols: 634
+2026-12-07 21:32:58,336 [INFO] ============================================================
+2026-12-07 21:32:58,336 [INFO] MERGE TICKER INFO SUMMARY
+2026-12-07 21:32:58,336 [INFO] ============================================================
+2026-12-07 21:32:58,336 [INFO] Part files merged: 6
+2026-12-07 21:32:58,336 [INFO] Rows before exclusion: 12113
+2026-12-07 21:32:58,336 [INFO] Stock count before exclusion: 6891
+2026-12-07 21:32:58,336 [INFO] ETF count before exclusion: 5222
+2026-12-07 21:32:58,336 [INFO] Unknown count before exclusion: 0
+2026-12-07 21:32:58,336 [INFO] Excluded symbols loaded: 634
+2026-12-07 21:32:58,336 [INFO] Removed excluded symbols: 0
+2026-12-07 21:32:58,336 [INFO] Rows after exclusion: 12113
+2026-12-07 21:32:58,336 [INFO] Final Stock count: 6891
+2026-12-07 21:32:58,337 [INFO] Final ETF count: 5222
+2026-12-07 21:32:58,337 [INFO] Final Unknown type count: 0
+2026-12-07 21:32:58,337 [INFO] Duplicate symbols seen while merging: 0
+2026-12-07 21:32:58,337 [INFO] Sample duplicate symbols: []
+2026-12-07 21:32:58,337 [INFO] Sample removed excluded symbols: []
+2026-12-07 21:32:58,337 [INFO] Output file: data/ticker_info.json
+2026-12-07 21:32:58,337 [INFO] ============================================================
+2026-12-07 21:32:58,339 [INFO] Ticker info merge completed. Elapsed time: 0.1s
