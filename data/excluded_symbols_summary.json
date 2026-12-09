@@ -1,6 +1,6 @@
 {
   "by_reason": {
-    "autocallable": 37,
+    "autocallable": 38,
     "buffer": 436,
     "covered call": 29,
     "etn": 17,
@@ -512,6 +512,11 @@
     },
     {
       "reason": "autocallable",
+      "security_name": "Calamos Nasdaq Autocallable Growth ETF",
+      "symbol": "CAGQ"
+    },
+    {
+      "reason": "autocallable",
       "security_name": "Calamos Autocallable Income ETF",
       "symbol": "CAIE"
     },
@@ -1004,12 +1009,7 @@
       "reason": "buffer",
       "security_name": "Corgi Emerging Markets Equities 15% Structured Buffer ETF - September Series",
       "symbol": "EMSE"
-    },
-    {
-      "reason": "buffer",
-      "security_name": "Innovator Emerging Markets Power Buffer ETF - October",
-      "symbol": "EOCT"
     }
   ],
-  "total_excluded": 634
+  "total_excluded": 635
 }
