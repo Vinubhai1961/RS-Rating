@@ -958,6 +958,13 @@
       "type": "Stock"
     }
   },
+  "ACOR": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "ACP": {
     "info": {
       "industry": "Asset Management",
@@ -1933,8 +1940,8 @@
   },
   "AGD": {
     "info": {
-      "industry": "Asset Management",
-      "sector": "Financial Services",
+      "industry": "n/a",
+      "sector": "n/a",
       "type": "Stock"
     }
   },
@@ -4255,6 +4262,13 @@
       "type": "ETF"
     }
   },
+  "AOMC": {
+    "info": {
+      "industry": "Other Industrial Metals & Mining",
+      "sector": "Basic Materials",
+      "type": "Stock"
+    }
+  },
   "AOMD": {
     "info": {
       "industry": "n/a",
@@ -4456,6 +4470,13 @@
       "industry": "REIT - Hotel & Motel",
       "sector": "Real Estate",
       "type": "Stock"
+    }
+  },
+  "APLG": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
     }
   },
   "APLM": {
@@ -12009,6 +12030,13 @@
       "industry": "Banks - Regional",
       "sector": "Financial Services",
       "type": "Stock"
+    }
+  },
+  "BWEM": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
     }
   },
   "BWEN": {
@@ -20922,6 +20950,13 @@
       "type": "ETF"
     }
   },
+  "DRTG": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "DRTS": {
     "info": {
       "industry": "Biotechnology",
@@ -20934,6 +20969,20 @@
       "industry": "n/a",
       "sector": "n/a",
       "type": "Stock"
+    }
+  },
+  "DRTU": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
+  "DRTW": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
     }
   },
   "DRUG": {
@@ -36021,6 +36070,13 @@
       "type": "ETF"
     }
   },
+  "HWHY": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "HWIV": {
     "info": {
       "industry": "ETF",
@@ -41174,6 +41230,13 @@
     }
   },
   "JHMB": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
+  "JHMC": {
     "info": {
       "industry": "ETF",
       "sector": "ETF",
@@ -50420,13 +50483,6 @@
       "type": "ETF"
     }
   },
-  "MYCF": {
-    "info": {
-      "industry": "ETF",
-      "sector": "ETF",
-      "type": "ETF"
-    }
-  },
   "MYCG": {
     "info": {
       "industry": "ETF",
@@ -50568,13 +50624,6 @@
     }
   },
   "MYLD": {
-    "info": {
-      "industry": "ETF",
-      "sector": "ETF",
-      "type": "ETF"
-    }
-  },
-  "MYMF": {
     "info": {
       "industry": "ETF",
       "sector": "ETF",
@@ -50745,6 +50794,13 @@
   "NAC": {
     "info": {
       "industry": "Asset Management",
+      "sector": "Financial Services",
+      "type": "Stock"
+    }
+  },
+  "NACB": {
+    "info": {
+      "industry": "Banks - Regional",
       "sector": "Financial Services",
       "type": "Stock"
     }
@@ -54967,13 +55023,6 @@
     "info": {
       "industry": "Biotechnology",
       "sector": "Healthcare",
-      "type": "Stock"
-    }
-  },
-  "OMEX": {
-    "info": {
-      "industry": "Other Industrial Metals & Mining",
-      "sector": "Basic Materials",
       "type": "Stock"
     }
   },
@@ -60773,6 +60822,13 @@
       "type": "ETF"
     }
   },
+  "QC": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "QCLN": {
     "info": {
       "industry": "ETF",
@@ -64151,13 +64207,6 @@
     "info": {
       "industry": "Software - Application",
       "sector": "Technology",
-      "type": "Stock"
-    }
-  },
-  "RPID": {
-    "info": {
-      "industry": "Medical Devices",
-      "sector": "Healthcare",
       "type": "Stock"
     }
   },
@@ -71000,6 +71049,13 @@
       "type": "Stock"
     }
   },
+  "STSY": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
+    }
+  },
   "STT": {
     "info": {
       "industry": "Asset Management",
@@ -73079,13 +73135,6 @@
       "type": "Stock"
     }
   },
-  "TGHL": {
-    "info": {
-      "industry": "Software - Infrastructure",
-      "sector": "Technology",
-      "type": "Stock"
-    }
-  },
   "TGLB": {
     "info": {
       "industry": "ETF",
@@ -74887,8 +74936,8 @@
   },
   "TRLN": {
     "info": {
-      "industry": "n/a",
-      "sector": "n/a",
+      "industry": "Biotechnology",
+      "sector": "Healthcare",
       "type": "Stock"
     }
   },
@@ -81456,6 +81505,13 @@
       "industry": "Software - Application",
       "sector": "Technology",
       "type": "Stock"
+    }
+  },
+  "WQLC": {
+    "info": {
+      "industry": "ETF",
+      "sector": "ETF",
+      "type": "ETF"
     }
   },
   "WQTM": {
