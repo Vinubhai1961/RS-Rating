@@ -1,59 +1,59 @@
-Analysis of nasdaqtraded.txt (as of 2026-12-10 13:40:59):
+Analysis of nasdaqtraded.txt (as of 2026-12-11 14:11:46):
 
-1. Total Securities: 13323
+1. Total Securities: 13331
    - Represents the total number of securities listed across all exchanges in the file.
 
-2. Number of ETFs: 5877
+2. Number of ETFs: 5892
    - Counts securities marked as ETFs (ETF = Y), which track indices, commodities, or asset baskets.
 
 3. Security Type Breakdown:
-ETF                5877
-Common Stock       3968
-Other              2325
-Preferred Stock     437
-Warrant             383
-Other               333
+ETF                5892
+Common Stock       3965
+Other              2324
+Preferred Stock     436
+Warrant             382
+Other               332
    - Categorizes securities based on ETF status and keywords in Security Name (e.g., Common Stock, Preferred Stock). Top 5 types shown, others in 'Other'.
 
 4. Securities by Exchange:
 Exchange Name
-Other            5639
-NASDAQ           2872
-NYSE Arca        2793
-BATS             1703
-NYSE American     313
+Other            5637
+NASDAQ           2870
+NYSE Arca        2797
+BATS             1712
+NYSE American     312
 IEX                 3
    - Shows the distribution of securities across exchanges (e.g., NASDAQ, NYSE).
 
 5. Exchange vs. Security Type Breakdown:
 Security Type  Common Stock   ETF  Other  Preferred Stock  Unit  Warrant
 Exchange Name                                                           
-BATS                      2  1697      4                0     0        0
+BATS                      2  1706      4                0     0        0
 IEX                       0     0      3                0     0        0
-NASDAQ                 1547    81    827              312    74       31
-NYSE American           178     0    104               17     6        8
-NYSE Arca                 1  2773     15                1     3        0
-Other                  2240  1326   1370              107   250      344
+NASDAQ                 1547    81    827              311    74       30
+NYSE American           177     0    104               17     6        8
+NYSE Arca                 1  2777     15                1     3        0
+Other                  2238  1328   1369              107   249      344
    - Shows the count of each security type per exchange (e.g., ETFs on NASDAQ).
 
 6. NASDAQ Market Categories:
 Market Category
-    2872
+    2870
    - For NASDAQ-listed securities, indicates market tiers: Q (Global Select, large-cap), G (Global, mid-cap), S (Capital, small-cap).
 
 7. NASDAQ Securities with Financial Issues:
 No distressed securities found.
 
-8. Number of Warrant Stocks: 383
+8. Number of Warrant Stocks: 382
    - Counts securities categorized as warrants (e.g., rights to buy stock at a specific price).
 
 9. Top 5 Sectors:
 Sector
-Unknown       11506
+Unknown       11510
 Financial       630
 Technology      498
 Healthcare      330
-Energy          311
+Energy          315
    - Inferred from Security Name keywords, showing the most common industries.
 
 10. Top 5 Securities by Round Lot Size:
@@ -71,22 +71,22 @@ Chart.js Pie Chart for Security Types:
   "type": "pie",
   "data": {
     "labels": [
-      "ETF: 5877",
-      "Common Stock: 3968",
-      "Other: 2325",
-      "Preferred Stock: 437",
-      "Warrant: 383",
-      "Other: 333"
+      "ETF: 5892",
+      "Common Stock: 3965",
+      "Other: 2324",
+      "Preferred Stock: 436",
+      "Warrant: 382",
+      "Other: 332"
     ],
     "datasets": [
       {
         "data": [
-          5877,
-          3968,
-          2325,
-          437,
-          383,
-          333
+          5892,
+          3965,
+          2324,
+          436,
+          382,
+          332
         ],
         "backgroundColor": [
           "#36A2EB",
