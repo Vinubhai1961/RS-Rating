@@ -3,7 +3,7 @@
     "autocallable": 38,
     "buffer": 436,
     "covered call": 29,
-    "etn": 17,
+    "etn": 19,
     "income strategy": 48,
     "microsectors": 37,
     "weeklypay": 24,
@@ -946,6 +946,11 @@
       "symbol": "DULL"
     },
     {
+      "reason": "etn",
+      "security_name": "Medium-Term Senior Notes, Series N, REX 3x Inverse Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046",
+      "symbol": "DWTS"
+    },
+    {
       "reason": "covered call",
       "security_name": "Global X Dow 30 Covered Call & Growth ETF",
       "symbol": "DYLG"
@@ -1004,12 +1009,7 @@
       "reason": "buffer",
       "security_name": "Corgi Emerging Markets Equities 15% Structured Buffer ETF - May Series",
       "symbol": "EMMY"
-    },
-    {
-      "reason": "buffer",
-      "security_name": "Corgi Emerging Markets Equities 15% Structured Buffer ETF - September Series",
-      "symbol": "EMSE"
     }
   ],
-  "total_excluded": 635
+  "total_excluded": 637
 }
