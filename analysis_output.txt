@@ -1,23 +1,23 @@
-Analysis of nasdaqtraded.txt (as of 2026-12-13 12:21:48):
+Analysis of nasdaqtraded.txt (as of 2026-12-14 13:06:31):
 
-1. Total Securities: 13331
+1. Total Securities: 13317
    - Represents the total number of securities listed across all exchanges in the file.
 
-2. Number of ETFs: 5892
+2. Number of ETFs: 5879
    - Counts securities marked as ETFs (ETF = Y), which track indices, commodities, or asset baskets.
 
 3. Security Type Breakdown:
-ETF                5892
+ETF                5879
 Common Stock       3965
 Other              2324
 Preferred Stock     436
-Warrant             382
+Warrant             381
 Other               332
    - Categorizes securities based on ETF status and keywords in Security Name (e.g., Common Stock, Preferred Stock). Top 5 types shown, others in 'Other'.
 
 4. Securities by Exchange:
 Exchange Name
-Other            5637
+Other            5623
 NASDAQ           2870
 NYSE Arca        2797
 BATS             1712
@@ -33,7 +33,7 @@ IEX                       0     0      3                0     0        0
 NASDAQ                 1547    81    827              311    74       30
 NYSE American           177     0    104               17     6        8
 NYSE Arca                 1  2777     15                1     3        0
-Other                  2238  1328   1369              107   249      344
+Other                  2238  1315   1369              107   249      343
    - Shows the count of each security type per exchange (e.g., ETFs on NASDAQ).
 
 6. NASDAQ Market Categories:
@@ -44,14 +44,14 @@ Market Category
 7. NASDAQ Securities with Financial Issues:
 No distressed securities found.
 
-8. Number of Warrant Stocks: 382
+8. Number of Warrant Stocks: 381
    - Counts securities categorized as warrants (e.g., rights to buy stock at a specific price).
 
 9. Top 5 Sectors:
 Sector
-Unknown       11510
-Financial       630
-Technology      498
+Unknown       11499
+Financial       629
+Technology      496
 Healthcare      330
 Energy          315
    - Inferred from Security Name keywords, showing the most common industries.
@@ -71,21 +71,21 @@ Chart.js Pie Chart for Security Types:
   "type": "pie",
   "data": {
     "labels": [
-      "ETF: 5892",
+      "ETF: 5879",
       "Common Stock: 3965",
       "Other: 2324",
       "Preferred Stock: 436",
-      "Warrant: 382",
+      "Warrant: 381",
       "Other: 332"
     ],
     "datasets": [
       {
         "data": [
-          5892,
+          5879,
           3965,
           2324,
           436,
-          382,
+          381,
           332
         ],
         "backgroundColor": [
