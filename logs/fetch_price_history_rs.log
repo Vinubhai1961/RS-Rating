@@ -1,14 +1,12 @@
 ===== FETCH PRICE HISTORY RS LOG - COMBINED =====
-Run Date: 2026-12-14 17:53:48 EDT
+Run Date: 2026-12-15 17:55:18 EDT
 Total Partitions: 4
 
 >>> Partition 0 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-12-14 21:48:44
-Successful: 1824 | Skipped: 1 | Failed: 0
---- Skipped Tickers ---
-CWEM: Too few valid rows: 1
+FINAL SUMMARY - Partition finished at 2026-12-15 21:52:39
+Successful: 1673 | Skipped: 0 | Failed: 0
 ================================================================================
 
 === END OF PARTITION 0 ===
@@ -16,11 +14,8 @@ CWEM: Too few valid rows: 1
 >>> Partition 1 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-12-14 21:51:00
-Successful: 1823 | Skipped: 2 | Failed: 0
---- Skipped Tickers ---
-GWTT: Too few valid rows: 1
-JHMC: Too few valid rows: 1
+FINAL SUMMARY - Partition finished at 2026-12-15 21:49:23
+Successful: 1673 | Skipped: 0 | Failed: 0
 ================================================================================
 
 === END OF PARTITION 1 ===
@@ -28,11 +23,8 @@ JHMC: Too few valid rows: 1
 >>> Partition 2 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-12-14 21:48:46
-Successful: 1823 | Skipped: 2 | Failed: 0
---- Skipped Tickers ---
-OILY: Too few valid rows: 1
-PCSA: Too few valid rows: 1
+FINAL SUMMARY - Partition finished at 2026-12-15 21:49:43
+Successful: 1673 | Skipped: 0 | Failed: 0
 ================================================================================
 
 === END OF PARTITION 2 ===
@@ -40,14 +32,15 @@ PCSA: Too few valid rows: 1
 >>> Partition 3 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-12-14 21:50:05
-Successful: 1820 | Skipped: 6 | Failed: 0
+FINAL SUMMARY - Partition finished at 2026-12-15 21:50:51
+Successful: 1669 | Skipped: 7 | Failed: 0
 --- Skipped Tickers ---
 SDC: Too few valid rows: 1
+TBIT: Too few valid rows: 1
 TFIX: Too few valid rows: 1
 TRLL: Too few valid rows: 1
 VEN: Too few valid rows: 1
-VMAX: Too few valid rows: 1
+WNTN: Too few valid rows: 1
 YASX: Too few valid rows: 1
 ================================================================================
 
