@@ -44672,3 +44672,350 @@
 2026-12-14 21:43:31,026 [INFO] C tickers: (none)
 2026-12-14 21:43:31,026 [INFO] D count: 0
 2026-12-14 21:43:31,026 [INFO] D tickers: (none)
+2026-12-15 21:44:49,074 [INFO] Loaded problematic exclusion tickers: 156
+2026-12-15 21:44:49,089 [INFO] ============================================================
+2026-12-15 21:44:49,090 [INFO] PROBLEMATIC TICKER EXCLUSION SUMMARY
+2026-12-15 21:44:49,090 [INFO] ============================================================
+2026-12-15 21:44:49,090 [INFO] Rows before exclusion: 6811
+2026-12-15 21:44:49,090 [INFO] Problematic tickers loaded: 156
+2026-12-15 21:44:49,090 [INFO] Excluded tickers count: 116
+2026-12-15 21:44:49,090 [INFO] Rows after exclusion: 6695
+2026-12-15 21:44:49,090 [INFO] Excluded tickers: ['ABXL', 'ADAMG', 'ADAMI', 'ADAMO', 'AEFC', 'AFGB', 'AFGC', 'AFGD', 'AIZN', 'AMUB', 'AOMD', 'APOS', 'AQNB', 'ASBA', 'ATHS', 'ATMP', 'BAR', 'BEPJ', 'BIPJ', 'CCZ', 'CICB', 'CICC', 'CIMO', 'CIMP', 'CMSA', 'CMSC', 'CMSD', 'CRBD', 'CUBB', 'DCBG', 'DGP', 'DHCNI', 'DHCNL', 'DJP', 'DTK', 'DTW', 'DUKB', 'EAI', 'ECCV', 'ELLA', 'EMP', 'ENJ', 'ENO', 'FGN', 'FGSN', 'HCXY', 'HTFC', 'HWCPZ', 'INBKZ', 'JBK', 'KKRT', 'METCI', 'METCZ', 'MFAN', 'MFICL', 'MGR', 'MGRE', 'MITP', 'MLCIL', 'MLPB', 'NEWTH', 'NEWTI', 'NEWTO', 'NRUC', 'OFSSH', 'OFSSO', 'OXLCI', 'OXSQG', 'OXSQH', 'PFLA', 'PFXNZ', 'PMTV', 'PMTW', 'PRH', 'PRHIZ', 'PRS', 'RCD', 'RILYG', 'RILYT', 'RWAYI', 'RWAYL', 'RWTO', 'RWTP', 'RWTQ', 'RWTS', 'RZC', 'SAJ', 'SAV', 'SAZ', 'SCCD', 'SCCE', 'SCCF', 'SCCG', 'SFB', 'SOJC', 'SOJD', 'SOJE', 'SOJF', 'SREA', 'SRJN', 'TBB', 'TCPA', 'TMUSI', 'TMUSL', 'TMUSZ', 'TPGXL', 'UCIB', 'UNMA', 'UZD', 'UZE', 'UZF', 'VXX', 'VXZ', 'WHLRL', 'WLDSW', 'XELLL']
+2026-12-15 21:44:49,090 [INFO] ============================================================
+2026-12-15 21:44:49,179 [INFO] ============================================================
+2026-12-15 21:44:49,179 [INFO] APPLY TICKER PRICE MASTER SUMMARY
+2026-12-15 21:44:49,179 [INFO] ============================================================
+2026-12-15 21:44:49,179 [INFO] Mode: FILL MISSING ONLY + EXCLUDE PROBLEMATIC TICKERS
+2026-12-15 21:44:49,179 [INFO] ticker_price rows before exclusion: 6811
+2026-12-15 21:44:49,179 [INFO] ticker_price rows after exclusion: 6695
+2026-12-15 21:44:49,179 [INFO] matched master tickers: 2498
+2026-12-15 21:44:49,179 [INFO] coverage before exclusion: 36.68%
+2026-12-15 21:44:49,179 [INFO] missing in master: 4313
+2026-12-15 21:44:49,179 [INFO] duplicate ticker_price rows: 0
+2026-12-15 21:44:49,179 [INFO] sector filled: 42
+2026-12-15 21:44:49,179 [INFO] industry filled: 42
+2026-12-15 21:44:49,179 [INFO] type filled: 0
+2026-12-15 21:44:49,179 [INFO] sector mismatches report-only: 2388
+2026-12-15 21:44:49,179 [INFO] industry mismatches report-only: 2162
+2026-12-15 21:44:49,179 [INFO] type count before: {'Stock': 2615, 'ETF': 4196}
+2026-12-15 21:44:49,179 [INFO] type count after: {'Stock': 2615, 'ETF': 4196}
+2026-12-15 21:44:49,180 [INFO] remaining blank/n-a sector: 6
+2026-12-15 21:44:49,180 [INFO] remaining blank/n-a industry: 6
+2026-12-15 21:44:49,180 [INFO] remaining bad type: 0
+2026-12-15 21:44:49,180 [INFO] sample missing in master: ['AAA', 'AAAA', 'AAAB', 'AAAC', 'AAAD', 'AAAP', 'AAAU', 'AADR', 'AAEQ', 'AAOZ', 'AAPB', 'AAPE', 'AAPR', 'AAPU', 'AAPX', 'AAUA', 'AAUB', 'AAUD', 'AAUS', 'AAVM', 'AAXJ', 'ABCS', 'ABEQ', 'ABFL', 'ABI', 'ABIG', 'ABLD', 'ABLG', 'ABLS', 'ABND', 'ABOT', 'ABXB', 'ABXL', 'ACEM', 'ACEP', 'ACES', 'ACGO', 'ACGR', 'ACHP', 'ACIG', 'ACIN', 'ACIO', 'ACIV', 'ACKY', 'ACLC', 'ACLO', 'ACMG', 'ACOM', 'ACOR', 'ACP']
+2026-12-15 21:44:49,180 [INFO] sample duplicate ticker_price rows: []
+2026-12-15 21:44:49,180 [INFO] sample remaining blank sector: ['ADAMK', 'NSLRL', 'RWAYM', 'SAX', 'TRNI', 'TRNZ']
+2026-12-15 21:44:49,180 [INFO] sample remaining blank industry: ['ADAMK', 'NSLRL', 'RWAYM', 'SAX', 'TRNI', 'TRNZ']
+2026-12-15 21:44:49,180 [INFO] sample remaining bad type: []
+2026-12-15 21:44:49,180 [INFO] ============================================================
+2026-12-15 21:44:49,180 [INFO] Sample sector fills:
+2026-12-15 21:44:49,180 [INFO] ADAMH | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] AOMN | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] ATLCZ | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] BANFP | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] BMNP | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] BPOPM | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] CHTRP | sector: n/a -> Consumer services
+2026-12-15 21:44:49,180 [INFO] CIMN | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] CMSA | sector: n/a -> Utilities
+2026-12-15 21:44:49,180 [INFO] CMSD | sector: n/a -> Utilities
+2026-12-15 21:44:49,180 [INFO] DDT | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] DTK | sector: n/a -> Utilities
+2026-12-15 21:44:49,180 [INFO] ECCU | sector: n/a -> Miscellaneous
+2026-12-15 21:44:49,180 [INFO] EIIA | sector: n/a -> Miscellaneous
+2026-12-15 21:44:49,180 [INFO] ELC | sector: n/a -> Utilities
+2026-12-15 21:44:49,180 [INFO] ENJ | sector: n/a -> Utilities
+2026-12-15 21:44:49,180 [INFO] ENO | sector: n/a -> Utilities
+2026-12-15 21:44:49,180 [INFO] FCNCN | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] KMPB | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] KTH | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] KTN | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] METAM | sector: n/a -> Technology services
+2026-12-15 21:44:49,180 [INFO] MFAO | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] MITN | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] NEWTG | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] NIQ | sector: n/a -> Technology services
+2026-12-15 21:44:49,180 [INFO] NMFCZ | sector: n/a -> Miscellaneous
+2026-12-15 21:44:49,180 [INFO] OXLCG | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] OXLCL | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] OXLCM | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] PMTU | sector: n/a -> Finance
+2026-12-15 21:44:49,180 [INFO] PRS | sector: n/a -> Finance
+2026-12-15 21:44:49,181 [INFO] PYT | sector: n/a -> Finance
+2026-12-15 21:44:49,181 [INFO] RWTN | sector: n/a -> Finance
+2026-12-15 21:44:49,181 [INFO] SAY | sector: n/a -> Miscellaneous
+2026-12-15 21:44:49,181 [INFO] SI | sector: n/a -> Health technology
+2026-12-15 21:44:49,181 [INFO] SOJD | sector: n/a -> Utilities
+2026-12-15 21:44:49,181 [INFO] SOJE | sector: n/a -> Utilities
+2026-12-15 21:44:49,181 [INFO] TPGXL | sector: n/a -> Finance
+2026-12-15 21:44:49,181 [INFO] TVC | sector: n/a -> Government
+2026-12-15 21:44:49,181 [INFO] TVE | sector: n/a -> Government
+2026-12-15 21:44:49,181 [INFO] XELLL | sector: n/a -> Utilities
+2026-12-15 21:44:49,181 [INFO] Sample industry fills:
+2026-12-15 21:44:49,181 [INFO] ADAMH | industry: n/a -> Real estate investment trusts
+2026-12-15 21:44:49,181 [INFO] AOMN | industry: n/a -> Real estate investment trusts
+2026-12-15 21:44:49,181 [INFO] ATLCZ | industry: n/a -> Finance/Rental/Leasing
+2026-12-15 21:44:49,181 [INFO] BANFP | industry: n/a -> Finance/Rental/Leasing
+2026-12-15 21:44:49,181 [INFO] BMNP | industry: n/a -> Financial conglomerates
+2026-12-15 21:44:49,181 [INFO] BPOPM | industry: n/a -> Finance/Rental/Leasing
+2026-12-15 21:44:49,181 [INFO] CHTRP | industry: n/a -> Cable/Satellite TV
+2026-12-15 21:44:49,181 [INFO] CIMN | industry: n/a -> Real estate investment trusts
+2026-12-15 21:44:49,181 [INFO] CMSA | industry: n/a -> Electric utilities
+2026-12-15 21:44:49,181 [INFO] CMSD | industry: n/a -> Electric utilities
+2026-12-15 21:44:49,181 [INFO] DDT | industry: n/a -> Finance/Rental/Leasing
+2026-12-15 21:44:49,181 [INFO] DTK | industry: n/a -> Electric utilities
+2026-12-15 21:44:49,181 [INFO] ECCU | industry: n/a -> Investment trusts
+2026-12-15 21:44:49,181 [INFO] EIIA | industry: n/a -> Investment trusts
+2026-12-15 21:44:49,181 [INFO] ELC | industry: n/a -> Electric utilities
+2026-12-15 21:44:49,181 [INFO] ENJ | industry: n/a -> Gas distributors
+2026-12-15 21:44:49,181 [INFO] ENO | industry: n/a -> Gas distributors
+2026-12-15 21:44:49,181 [INFO] FCNCN | industry: n/a -> Regional banks
+2026-12-15 21:44:49,181 [INFO] KMPB | industry: n/a -> Property/Casualty insurance
+2026-12-15 21:44:49,181 [INFO] KTH | industry: n/a -> Finance/Rental/Leasing
+2026-12-15 21:44:49,181 [INFO] KTN | industry: n/a -> Finance/Rental/Leasing
+2026-12-15 21:44:49,181 [INFO] METAM | industry: n/a -> Internet software/Services
+2026-12-15 21:44:49,181 [INFO] MFAO | industry: n/a -> Real estate investment trusts
+2026-12-15 21:44:49,181 [INFO] MITN | industry: n/a -> Real estate investment trusts
+2026-12-15 21:44:49,181 [INFO] NEWTG | industry: n/a -> Finance/Rental/Leasing
+2026-12-15 21:44:49,182 [INFO] NIQ | industry: n/a -> Packaged software
+2026-12-15 21:44:49,182 [INFO] NMFCZ | industry: n/a -> Investment trusts
+2026-12-15 21:44:49,182 [INFO] OXLCG | industry: n/a -> Financial conglomerates
+2026-12-15 21:44:49,182 [INFO] OXLCL | industry: n/a -> Financial conglomerates
+2026-12-15 21:44:49,182 [INFO] OXLCM | industry: n/a -> Financial conglomerates
+2026-12-15 21:44:49,182 [INFO] PMTU | industry: n/a -> Real estate investment trusts
+2026-12-15 21:44:49,182 [INFO] PRS | industry: n/a -> Life/Health insurance
+2026-12-15 21:44:49,182 [INFO] PYT | industry: n/a -> Finance/Rental/Leasing
+2026-12-15 21:44:49,182 [INFO] RWTN | industry: n/a -> Real estate investment trusts
+2026-12-15 21:44:49,182 [INFO] SAY | industry: n/a -> Investment trusts
+2026-12-15 21:44:49,182 [INFO] SI | industry: n/a -> Medical specialties
+2026-12-15 21:44:49,182 [INFO] SOJD | industry: n/a -> Electric utilities
+2026-12-15 21:44:49,182 [INFO] SOJE | industry: n/a -> Electric utilities
+2026-12-15 21:44:49,182 [INFO] TPGXL | industry: n/a -> Investment managers
+2026-12-15 21:44:49,182 [INFO] TVC | industry: n/a -> General government
+2026-12-15 21:44:49,182 [INFO] TVE | industry: n/a -> General government
+2026-12-15 21:44:49,182 [INFO] XELLL | industry: n/a -> Electric utilities
+2026-12-15 21:44:49,182 [INFO] Sample type fills:
+2026-12-15 21:44:49,182 [INFO] Sample sector mismatches report-only:
+2026-12-15 21:44:49,182 [INFO] A | ticker_price sector: Healthcare | master sector: Health technology
+2026-12-15 21:44:49,182 [INFO] AA | ticker_price sector: Basic Materials | master sector: Non-energy minerals
+2026-12-15 21:44:49,182 [INFO] AAMI | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,182 [INFO] AAOI | ticker_price sector: Technology | master sector: Electronic technology
+2026-12-15 21:44:49,182 [INFO] AAON | ticker_price sector: Industrials | master sector: Producer manufacturing
+2026-12-15 21:44:49,182 [INFO] AAP | ticker_price sector: Consumer Cyclical | master sector: Retail trade
+2026-12-15 21:44:49,182 [INFO] AAPG | ticker_price sector: Healthcare | master sector: Health technology
+2026-12-15 21:44:49,182 [INFO] AAPL | ticker_price sector: Technology | master sector: Electronic technology
+2026-12-15 21:44:49,182 [INFO] AAT | ticker_price sector: Real Estate | master sector: Finance
+2026-12-15 21:44:49,182 [INFO] AAUC | ticker_price sector: Basic Materials | master sector: Non-energy minerals
+2026-12-15 21:44:49,182 [INFO] AB | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,183 [INFO] ABBV | ticker_price sector: Healthcare | master sector: Health technology
+2026-12-15 21:44:49,183 [INFO] ABCB | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,183 [INFO] ABG | ticker_price sector: Consumer Cyclical | master sector: Retail trade
+2026-12-15 21:44:49,183 [INFO] ABM | ticker_price sector: Industrials | master sector: Commercial services
+2026-12-15 21:44:49,183 [INFO] ABNB | ticker_price sector: Consumer Cyclical | master sector: Consumer services
+2026-12-15 21:44:49,183 [INFO] ABT | ticker_price sector: Healthcare | master sector: Health technology
+2026-12-15 21:44:49,183 [INFO] ABVX | ticker_price sector: Healthcare | master sector: Health technology
+2026-12-15 21:44:49,183 [INFO] ACAD | ticker_price sector: Healthcare | master sector: Health technology
+2026-12-15 21:44:49,183 [INFO] ACGL | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,183 [INFO] ACGLO | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,183 [INFO] ACHC | ticker_price sector: Healthcare | master sector: Health services
+2026-12-15 21:44:49,183 [INFO] ACIW | ticker_price sector: Technology | master sector: Technology services
+2026-12-15 21:44:49,183 [INFO] ACLS | ticker_price sector: Technology | master sector: Producer manufacturing
+2026-12-15 21:44:49,183 [INFO] ACM | ticker_price sector: Industrials | master sector: Industrial services
+2026-12-15 21:44:49,183 [INFO] ACMR | ticker_price sector: Technology | master sector: Producer manufacturing
+2026-12-15 21:44:49,183 [INFO] ACN | ticker_price sector: Technology | master sector: Technology services
+2026-12-15 21:44:49,183 [INFO] ACNB | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,183 [INFO] ACT | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,183 [INFO] ACU | ticker_price sector: Consumer Defensive | master sector: Distribution services
+2026-12-15 21:44:49,183 [INFO] ACV | ticker_price sector: Financial Services | master sector: Miscellaneous
+2026-12-15 21:44:49,183 [INFO] AD | ticker_price sector: Communication Services | master sector: Communications
+2026-12-15 21:44:49,183 [INFO] ADAML | ticker_price sector: Real Estate | master sector: Finance
+2026-12-15 21:44:49,183 [INFO] ADAMM | ticker_price sector: Real Estate | master sector: Finance
+2026-12-15 21:44:49,183 [INFO] ADAMN | ticker_price sector: Real Estate | master sector: Finance
+2026-12-15 21:44:49,183 [INFO] ADBE | ticker_price sector: Technology | master sector: Technology services
+2026-12-15 21:44:49,183 [INFO] ADC | ticker_price sector: Real Estate | master sector: Finance
+2026-12-15 21:44:49,183 [INFO] ADEA | ticker_price sector: Technology | master sector: Technology services
+2026-12-15 21:44:49,183 [INFO] ADI | ticker_price sector: Technology | master sector: Electronic technology
+2026-12-15 21:44:49,184 [INFO] ADM | ticker_price sector: Consumer Defensive | master sector: Process industries
+2026-12-15 21:44:49,184 [INFO] ADP | ticker_price sector: Technology | master sector: Technology services
+2026-12-15 21:44:49,184 [INFO] ADPT | ticker_price sector: Healthcare | master sector: Health technology
+2026-12-15 21:44:49,184 [INFO] ADSK | ticker_price sector: Technology | master sector: Technology services
+2026-12-15 21:44:49,184 [INFO] ADUS | ticker_price sector: Healthcare | master sector: Health services
+2026-12-15 21:44:49,184 [INFO] ADV | ticker_price sector: Communication Services | master sector: Commercial services
+2026-12-15 21:44:49,184 [INFO] ADX | ticker_price sector: Financial Services | master sector: Miscellaneous
+2026-12-15 21:44:49,184 [INFO] AEHR | ticker_price sector: Technology | master sector: Electronic technology
+2026-12-15 21:44:49,184 [INFO] AEIS | ticker_price sector: Industrials | master sector: Electronic technology
+2026-12-15 21:44:49,184 [INFO] AEM | ticker_price sector: Basic Materials | master sector: Non-energy minerals
+2026-12-15 21:44:49,184 [INFO] AEO | ticker_price sector: Consumer Cyclical | master sector: Retail trade
+2026-12-15 21:44:49,184 [INFO] AER | ticker_price sector: Industrials | master sector: Finance
+2026-12-15 21:44:49,184 [INFO] AERO | ticker_price sector: Industrials | master sector: Transportation
+2026-12-15 21:44:49,184 [INFO] AFG | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,184 [INFO] AFL | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,184 [INFO] AFRM | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,184 [INFO] AGCO | ticker_price sector: Industrials | master sector: Producer manufacturing
+2026-12-15 21:44:49,184 [INFO] AGI | ticker_price sector: Basic Materials | master sector: Non-energy minerals
+2026-12-15 21:44:49,184 [INFO] AGIO | ticker_price sector: Healthcare | master sector: Health technology
+2026-12-15 21:44:49,184 [INFO] AGL | ticker_price sector: Healthcare | master sector: Health services
+2026-12-15 21:44:49,184 [INFO] AGM | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,184 [INFO] AGNCL | ticker_price sector: Real Estate | master sector: Finance
+2026-12-15 21:44:49,184 [INFO] AGNCM | ticker_price sector: Real Estate | master sector: Finance
+2026-12-15 21:44:49,184 [INFO] AGNCN | ticker_price sector: Real Estate | master sector: Finance
+2026-12-15 21:44:49,184 [INFO] AGNCO | ticker_price sector: Real Estate | master sector: Finance
+2026-12-15 21:44:49,184 [INFO] AGNCP | ticker_price sector: Real Estate | master sector: Finance
+2026-12-15 21:44:49,184 [INFO] AGNCZ | ticker_price sector: Real Estate | master sector: Finance
+2026-12-15 21:44:49,184 [INFO] AGO | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,184 [INFO] AGX | ticker_price sector: Industrials | master sector: Industrial services
+2026-12-15 21:44:49,184 [INFO] AGYS | ticker_price sector: Technology | master sector: Technology services
+2026-12-15 21:44:49,184 [INFO] AHR | ticker_price sector: Real Estate | master sector: Finance
+2026-12-15 21:44:49,185 [INFO] AIG | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,185 [INFO] AII | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,185 [INFO] AIN | ticker_price sector: Consumer Cyclical | master sector: Process industries
+2026-12-15 21:44:49,185 [INFO] AIO | ticker_price sector: Financial Services | master sector: Miscellaneous
+2026-12-15 21:44:49,185 [INFO] AIP | ticker_price sector: Technology | master sector: Electronic technology
+2026-12-15 21:44:49,185 [INFO] AIR | ticker_price sector: Industrials | master sector: Electronic technology
+2026-12-15 21:44:49,185 [INFO] AIRT | ticker_price sector: Industrials | master sector: Transportation
+2026-12-15 21:44:49,185 [INFO] AIRTP | ticker_price sector: Industrials | master sector: Transportation
+2026-12-15 21:44:49,185 [INFO] AIT | ticker_price sector: Industrials | master sector: Distribution services
+2026-12-15 21:44:49,185 [INFO] AIZ | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,185 [INFO] AJG | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,185 [INFO] AKAM | ticker_price sector: Technology | master sector: Technology services
+2026-12-15 21:44:49,185 [INFO] AKR | ticker_price sector: Real Estate | master sector: Finance
+2026-12-15 21:44:49,185 [INFO] AKTS | ticker_price sector: Healthcare | master sector: Health technology
+2026-12-15 21:44:49,185 [INFO] ALAB | ticker_price sector: Technology | master sector: Electronic technology
+2026-12-15 21:44:49,185 [INFO] ALB | ticker_price sector: Basic Materials | master sector: Process industries
+2026-12-15 21:44:49,185 [INFO] ALC | ticker_price sector: Healthcare | master sector: Health technology
+2026-12-15 21:44:49,185 [INFO] ALCO | ticker_price sector: Consumer Defensive | master sector: Process industries
+2026-12-15 21:44:49,185 [INFO] ALG | ticker_price sector: Industrials | master sector: Producer manufacturing
+2026-12-15 21:44:49,185 [INFO] ALGM | ticker_price sector: Technology | master sector: Electronic technology
+2026-12-15 21:44:49,185 [INFO] ALGN | ticker_price sector: Healthcare | master sector: Health technology
+2026-12-15 21:44:49,185 [INFO] ALGT | ticker_price sector: Industrials | master sector: Transportation
+2026-12-15 21:44:49,185 [INFO] ALH | ticker_price sector: Consumer Cyclical | master sector: Producer manufacturing
+2026-12-15 21:44:49,185 [INFO] ALK | ticker_price sector: Industrials | master sector: Transportation
+2026-12-15 21:44:49,185 [INFO] ALKS | ticker_price sector: Healthcare | master sector: Health technology
+2026-12-15 21:44:49,185 [INFO] ALL | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,185 [INFO] ALLE | ticker_price sector: Industrials | master sector: Consumer durables
+2026-12-15 21:44:49,185 [INFO] ALLY | ticker_price sector: Financial Services | master sector: Finance
+2026-12-15 21:44:49,185 [INFO] ALMR | ticker_price sector: Healthcare | master sector: Health technology
+2026-12-15 21:44:49,185 [INFO] ALNT | ticker_price sector: Technology | master sector: Producer manufacturing
+2026-12-15 21:44:49,185 [INFO] Sample industry mismatches report-only:
+2026-12-15 21:44:49,186 [INFO] A | ticker_price industry: Diagnostics & Research | master industry: Medical specialties
+2026-12-15 21:44:49,186 [INFO] AAMI | ticker_price industry: Asset Management | master industry: Investment managers
+2026-12-15 21:44:49,186 [INFO] AAOI | ticker_price industry: Communication Equipment | master industry: Semiconductors
+2026-12-15 21:44:49,186 [INFO] AAON | ticker_price industry: Building Products & Equipment | master industry: Industrial machinery
+2026-12-15 21:44:49,186 [INFO] AAP | ticker_price industry: Auto Parts | master industry: Specialty stores
+2026-12-15 21:44:49,186 [INFO] AAPG | ticker_price industry: Biotechnology | master industry: Pharmaceuticals: major
+2026-12-15 21:44:49,186 [INFO] AAPL | ticker_price industry: Consumer Electronics | master industry: Telecommunications equipment
+2026-12-15 21:44:49,186 [INFO] AAT | ticker_price industry: REIT - Diversified | master industry: Real estate investment trusts
+2026-12-15 21:44:49,186 [INFO] AAUC | ticker_price industry: Gold | master industry: Precious metals
+2026-12-15 21:44:49,186 [INFO] AB | ticker_price industry: Asset Management | master industry: Investment managers
+2026-12-15 21:44:49,186 [INFO] ABBV | ticker_price industry: Drug Manufacturers - General | master industry: Pharmaceuticals: major
+2026-12-15 21:44:49,186 [INFO] ABCB | ticker_price industry: Banks - Regional | master industry: Regional banks
+2026-12-15 21:44:49,186 [INFO] ABG | ticker_price industry: Auto & Truck Dealerships | master industry: Specialty stores
+2026-12-15 21:44:49,186 [INFO] ABM | ticker_price industry: Specialty Business Services | master industry: Miscellaneous commercial services
+2026-12-15 21:44:49,186 [INFO] ABNB | ticker_price industry: Travel Services | master industry: Hotels/Resorts/Cruise lines
+2026-12-15 21:44:49,186 [INFO] ABT | ticker_price industry: Medical Devices | master industry: Medical specialties
+2026-12-15 21:44:49,186 [INFO] ABVX | ticker_price industry: Biotechnology | master industry: Pharmaceuticals: other
+2026-12-15 21:44:49,186 [INFO] ACAD | ticker_price industry: Biotechnology | master industry: Pharmaceuticals: major
+2026-12-15 21:44:49,186 [INFO] ACGL | ticker_price industry: Insurance - Diversified | master industry: Multi-line insurance
+2026-12-15 21:44:49,186 [INFO] ACGLO | ticker_price industry: Insurance - Diversified | master industry: Multi-line insurance
+2026-12-15 21:44:49,186 [INFO] ACHC | ticker_price industry: Medical Care Facilities | master industry: Medical/Nursing services
+2026-12-15 21:44:49,186 [INFO] ACIW | ticker_price industry: Software - Infrastructure | master industry: Packaged software
+2026-12-15 21:44:49,186 [INFO] ACLS | ticker_price industry: Semiconductor Equipment & Materials | master industry: Industrial machinery
+2026-12-15 21:44:49,186 [INFO] ACMR | ticker_price industry: Semiconductor Equipment & Materials | master industry: Industrial machinery
+2026-12-15 21:44:49,186 [INFO] ACNB | ticker_price industry: Banks - Regional | master industry: Regional banks
+2026-12-15 21:44:49,186 [INFO] ACT | ticker_price industry: Insurance - Specialty | master industry: Multi-line insurance
+2026-12-15 21:44:49,186 [INFO] ACU | ticker_price industry: Household & Personal Products | master industry: Wholesale distributors
+2026-12-15 21:44:49,186 [INFO] ACV | ticker_price industry: Asset Management | master industry: Investment trusts
+2026-12-15 21:44:49,186 [INFO] AD | ticker_price industry: Telecom Services | master industry: Wireless telecommunications
+2026-12-15 21:44:49,186 [INFO] ADAML | ticker_price industry: REIT - Mortgage | master industry: Real estate investment trusts
+2026-12-15 21:44:49,187 [INFO] ADAMM | ticker_price industry: REIT - Mortgage | master industry: Real estate investment trusts
+2026-12-15 21:44:49,187 [INFO] ADAMN | ticker_price industry: REIT - Mortgage | master industry: Real estate investment trusts
+2026-12-15 21:44:49,187 [INFO] ADBE | ticker_price industry: Software - Application | master industry: Packaged software
+2026-12-15 21:44:49,187 [INFO] ADC | ticker_price industry: REIT - Retail | master industry: Real estate investment trusts
+2026-12-15 21:44:49,187 [INFO] ADEA | ticker_price industry: Software - Application | master industry: Packaged software
+2026-12-15 21:44:49,187 [INFO] ADM | ticker_price industry: Farm Products | master industry: Agricultural commodities/Milling
+2026-12-15 21:44:49,187 [INFO] ADP | ticker_price industry: Software - Application | master industry: Packaged software
+2026-12-15 21:44:49,187 [INFO] ADPT | ticker_price industry: Diagnostics & Research | master industry: Biotechnology
+2026-12-15 21:44:49,187 [INFO] ADSK | ticker_price industry: Software - Application | master industry: Packaged software
+2026-12-15 21:44:49,187 [INFO] ADUS | ticker_price industry: Medical Care Facilities | master industry: Medical/Nursing services
+2026-12-15 21:44:49,187 [INFO] ADV | ticker_price industry: Advertising Agencies | master industry: Advertising/Marketing services
+2026-12-15 21:44:49,187 [INFO] ADX | ticker_price industry: Asset Management | master industry: Investment trusts
+2026-12-15 21:44:49,187 [INFO] AEE | ticker_price industry: Utilities - Regulated Electric | master industry: Electric utilities
+2026-12-15 21:44:49,187 [INFO] AEHR | ticker_price industry: Semiconductor Equipment & Materials | master industry: Electronic production equipment
+2026-12-15 21:44:49,187 [INFO] AEIS | ticker_price industry: Electrical Equipment & Parts | master industry: Electronic production equipment
+2026-12-15 21:44:49,187 [INFO] AEM | ticker_price industry: Gold | master industry: Precious metals
+2026-12-15 21:44:49,187 [INFO] AEO | ticker_price industry: Apparel Retail | master industry: Apparel/Footwear retail
+2026-12-15 21:44:49,187 [INFO] AEP | ticker_price industry: Utilities - Regulated Electric | master industry: Electric utilities
+2026-12-15 21:44:49,187 [INFO] AER | ticker_price industry: Rental & Leasing Services | master industry: Finance/Rental/Leasing
+2026-12-15 21:44:49,187 [INFO] AFG | ticker_price industry: Insurance - Property & Casualty | master industry: Property/Casualty insurance
+2026-12-15 21:44:49,187 [INFO] AFL | ticker_price industry: Insurance - Life | master industry: Multi-line insurance
+2026-12-15 21:44:49,187 [INFO] AFRM | ticker_price industry: Credit Services | master industry: Finance/Rental/Leasing
+2026-12-15 21:44:49,187 [INFO] AGCO | ticker_price industry: Farm & Heavy Construction Machinery | master industry: Trucks/Construction/Farm machinery
+2026-12-15 21:44:49,187 [INFO] AGI | ticker_price industry: Gold | master industry: Precious metals
+2026-12-15 21:44:49,187 [INFO] AGIO | ticker_price industry: Biotechnology | master industry: Pharmaceuticals: major
+2026-12-15 21:44:49,187 [INFO] AGL | ticker_price industry: Medical Care Facilities | master industry: Medical/Nursing services
+2026-12-15 21:44:49,187 [INFO] AGM | ticker_price industry: Credit Services | master industry: Finance/Rental/Leasing
+2026-12-15 21:44:49,188 [INFO] AGNCL | ticker_price industry: REIT - Mortgage | master industry: Real estate investment trusts
+2026-12-15 21:44:49,188 [INFO] AGNCM | ticker_price industry: REIT - Mortgage | master industry: Real estate investment trusts
+2026-12-15 21:44:49,188 [INFO] AGNCN | ticker_price industry: REIT - Mortgage | master industry: Real estate investment trusts
+2026-12-15 21:44:49,188 [INFO] AGNCO | ticker_price industry: REIT - Mortgage | master industry: Real estate investment trusts
+2026-12-15 21:44:49,188 [INFO] AGNCP | ticker_price industry: REIT - Mortgage | master industry: Real estate investment trusts
+2026-12-15 21:44:49,188 [INFO] AGNCZ | ticker_price industry: REIT - Mortgage | master industry: Real estate investment trusts
+2026-12-15 21:44:49,188 [INFO] AGO | ticker_price industry: Insurance - Specialty | master industry: Specialty insurance
+2026-12-15 21:44:49,188 [INFO] AGYS | ticker_price industry: Software - Application | master industry: Packaged software
+2026-12-15 21:44:49,188 [INFO] AHR | ticker_price industry: REIT - Healthcare Facilities | master industry: Real estate investment trusts
+2026-12-15 21:44:49,188 [INFO] AIG | ticker_price industry: Insurance - Diversified | master industry: Multi-line insurance
+2026-12-15 21:44:49,188 [INFO] AII | ticker_price industry: Insurance - Property & Casualty | master industry: Property/Casualty insurance
+2026-12-15 21:44:49,188 [INFO] AIN | ticker_price industry: Textile Manufacturing | master industry: Textiles
+2026-12-15 21:44:49,188 [INFO] AIO | ticker_price industry: Asset Management | master industry: Investment trusts
+2026-12-15 21:44:49,188 [INFO] AIRT | ticker_price industry: Conglomerates | master industry: Air freight/Couriers
+2026-12-15 21:44:49,188 [INFO] AIRTP | ticker_price industry: Conglomerates | master industry: Air freight/Couriers
+2026-12-15 21:44:49,188 [INFO] AIT | ticker_price industry: Industrial Distribution | master industry: Wholesale distributors
+2026-12-15 21:44:49,188 [INFO] AIZ | ticker_price industry: Insurance - Property & Casualty | master industry: Property/Casualty insurance
+2026-12-15 21:44:49,188 [INFO] AJG | ticker_price industry: Insurance Brokers | master industry: Insurance brokers/Services
+2026-12-15 21:44:49,188 [INFO] AKAM | ticker_price industry: Software - Infrastructure | master industry: Data processing services
+2026-12-15 21:44:49,188 [INFO] AKR | ticker_price industry: REIT - Retail | master industry: Real estate investment trusts
+2026-12-15 21:44:49,188 [INFO] AKTS | ticker_price industry: Biotechnology | master industry: Pharmaceuticals: major
+2026-12-15 21:44:49,188 [INFO] ALB | ticker_price industry: Specialty Chemicals | master industry: Chemicals: specialty
+2026-12-15 21:44:49,188 [INFO] ALC | ticker_price industry: Medical Instruments & Supplies | master industry: Medical specialties
+2026-12-15 21:44:49,188 [INFO] ALCO | ticker_price industry: Farm Products | master industry: Agricultural commodities/Milling
+2026-12-15 21:44:49,188 [INFO] ALG | ticker_price industry: Farm & Heavy Construction Machinery | master industry: Trucks/Construction/Farm machinery
+2026-12-15 21:44:49,188 [INFO] ALGN | ticker_price industry: Medical Instruments & Supplies | master industry: Medical specialties
+2026-12-15 21:44:49,188 [INFO] ALH | ticker_price industry: Furnishings, Fixtures & Appliances | master industry: Industrial machinery
+2026-12-15 21:44:49,188 [INFO] ALKS | ticker_price industry: Drug Manufacturers - Specialty & Generic | master industry: Pharmaceuticals: major
+2026-12-15 21:44:49,188 [INFO] ALL | ticker_price industry: Insurance - Property & Casualty | master industry: Multi-line insurance
+2026-12-15 21:44:49,188 [INFO] ALLE | ticker_price industry: Security & Protection Services | master industry: Tools & hardware
+2026-12-15 21:44:49,188 [INFO] ALLY | ticker_price industry: Credit Services | master industry: Finance/Rental/Leasing
+2026-12-15 21:44:49,189 [INFO] ALMR | ticker_price industry: Medical Devices | master industry: Biotechnology
+2026-12-15 21:44:49,189 [INFO] ALNT | ticker_price industry: Electronic Components | master industry: Electrical products
+2026-12-15 21:44:49,189 [INFO] ALNY | ticker_price industry: Biotechnology | master industry: Pharmaceuticals: major
+2026-12-15 21:44:49,189 [INFO] ALRM | ticker_price industry: Software - Application | master industry: Packaged software
+2026-12-15 21:44:49,189 [INFO] ALRS | ticker_price industry: Banks - Regional | master industry: Major banks
+2026-12-15 21:44:49,189 [INFO] ALSN | ticker_price industry: Auto Parts | master industry: Auto parts: OEM
+2026-12-15 21:44:49,189 [INFO] ALV | ticker_price industry: Auto Parts | master industry: Auto parts: OEM
+2026-12-15 21:44:49,189 [INFO] ALX | ticker_price industry: REIT - Retail | master industry: Real estate investment trusts
+2026-12-15 21:44:49,189 [INFO] AM | ticker_price industry: Oil & Gas Midstream | master industry: Oil & gas pipelines
+2026-12-15 21:44:49,189 [INFO] AMAL | ticker_price industry: Banks - Regional | master industry: Regional banks
+2026-12-15 21:44:49,189 [INFO] AMAT | ticker_price industry: Semiconductor Equipment & Materials | master industry: Industrial machinery
+2026-12-15 21:44:49,189 [INFO] AMBA | ticker_price industry: Semiconductor Equipment & Materials | master industry: Semiconductors
+2026-12-15 21:44:49,189 [INFO] ============================================================
+2026-12-15 21:44:49,189 [INFO] MISSING SECTOR TICKERS BY LETTER A/B/C/D
+2026-12-15 21:44:49,189 [INFO] ============================================================
+2026-12-15 21:44:49,189 [INFO] A count: 1
+2026-12-15 21:44:49,189 [INFO] A tickers: ADAMK
+2026-12-15 21:44:49,189 [INFO] B count: 0
+2026-12-15 21:44:49,189 [INFO] B tickers: (none)
+2026-12-15 21:44:49,189 [INFO] C count: 0
+2026-12-15 21:44:49,189 [INFO] C tickers: (none)
+2026-12-15 21:44:49,189 [INFO] D count: 0
+2026-12-15 21:44:49,189 [INFO] D tickers: (none)
+2026-12-15 21:44:49,189 [INFO] ============================================================
+2026-12-15 21:44:49,189 [INFO] MISSING INDUSTRY TICKERS BY LETTER A/B/C/D
+2026-12-15 21:44:49,189 [INFO] ============================================================
+2026-12-15 21:44:49,189 [INFO] A count: 1
+2026-12-15 21:44:49,189 [INFO] A tickers: ADAMK
+2026-12-15 21:44:49,189 [INFO] B count: 0
+2026-12-15 21:44:49,189 [INFO] B tickers: (none)
+2026-12-15 21:44:49,189 [INFO] C count: 0
+2026-12-15 21:44:49,189 [INFO] C tickers: (none)
+2026-12-15 21:44:49,189 [INFO] D count: 0
+2026-12-15 21:44:49,189 [INFO] D tickers: (none)
