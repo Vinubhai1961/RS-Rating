@@ -1,12 +1,15 @@
 ===== FETCH PRICE HISTORY RS LOG - COMBINED =====
-Run Date: 2026-12-15 17:55:18 EDT
+Run Date: 2026-12-16 17:55:18 EDT
 Total Partitions: 4
 
 >>> Partition 0 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-12-15 21:52:39
-Successful: 1673 | Skipped: 0 | Failed: 0
+FINAL SUMMARY - Partition finished at 2026-12-16 21:50:41
+Successful: 1764 | Skipped: 2 | Failed: 0
+--- Skipped Tickers ---
+AMIB: Too few valid rows: 1
+BERK: Too few valid rows: 1
 ================================================================================
 
 === END OF PARTITION 0 ===
@@ -14,8 +17,11 @@ Successful: 1673 | Skipped: 0 | Failed: 0
 >>> Partition 1 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-12-15 21:49:23
-Successful: 1673 | Skipped: 0 | Failed: 0
+FINAL SUMMARY - Partition finished at 2026-12-16 21:52:21
+Successful: 1764 | Skipped: 2 | Failed: 0
+--- Skipped Tickers ---
+KEI: Too few valid rows: 1
+KGRD: Too few valid rows: 1
 ================================================================================
 
 === END OF PARTITION 1 ===
@@ -23,8 +29,11 @@ Successful: 1673 | Skipped: 0 | Failed: 0
 >>> Partition 2 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-12-15 21:49:43
-Successful: 1673 | Skipped: 0 | Failed: 0
+FINAL SUMMARY - Partition finished at 2026-12-16 21:50:37
+Successful: 1764 | Skipped: 2 | Failed: 0
+--- Skipped Tickers ---
+LO: Too few valid rows: 1
+MSIB: Too few valid rows: 1
 ================================================================================
 
 === END OF PARTITION 2 ===
@@ -32,15 +41,13 @@ Successful: 1673 | Skipped: 0 | Failed: 0
 >>> Partition 3 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-12-15 21:50:51
-Successful: 1669 | Skipped: 7 | Failed: 0
+FINAL SUMMARY - Partition finished at 2026-12-16 21:49:45
+Successful: 1764 | Skipped: 5 | Failed: 0
 --- Skipped Tickers ---
 SDC: Too few valid rows: 1
-TBIT: Too few valid rows: 1
-TFIX: Too few valid rows: 1
-TRLL: Too few valid rows: 1
+TOOO: Too few valid rows: 1
 VEN: Too few valid rows: 1
-WNTN: Too few valid rows: 1
+WUN: Too few valid rows: 1
 YASX: Too few valid rows: 1
 ================================================================================
 
