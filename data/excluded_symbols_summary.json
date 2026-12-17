@@ -3,10 +3,10 @@
     "autocallable": 38,
     "buffer": 436,
     "covered call": 29,
-    "etn": 19,
+    "etn": 18,
     "income strategy": 48,
     "microsectors": 37,
-    "weeklypay": 24,
+    "weeklypay": 16,
     "yield premium": 6
   },
   "sample": [
@@ -276,11 +276,6 @@
       "symbol": "BABO"
     },
     {
-      "reason": "weeklypay",
-      "security_name": "Roundhill BABA WeeklyPay ETF",
-      "symbol": "BABW"
-    },
-    {
       "reason": "covered call",
       "security_name": "Amplify Bitcoin Max Income Covered Call ETF",
       "symbol": "BAGY"
@@ -389,11 +384,6 @@
       "reason": "income strategy",
       "security_name": "YieldMax BRK.B Option Income Strategy ETF",
       "symbol": "BRKC"
-    },
-    {
-      "reason": "weeklypay",
-      "security_name": "Roundhill BRKB WeeklyPay ETF",
-      "symbol": "BRKW"
     },
     {
       "reason": "microsectors",
@@ -574,11 +564,6 @@
       "reason": "income strategy",
       "security_name": "YieldMax COIN Option Income Strategy ETF",
       "symbol": "CONY"
-    },
-    {
-      "reason": "weeklypay",
-      "security_name": "Roundhill COST WeeklyPay ETF",
-      "symbol": "COSW"
     },
     {
       "reason": "income strategy",
@@ -1009,7 +994,22 @@
       "reason": "buffer",
       "security_name": "Corgi Emerging Markets Equities 15% Structured Buffer ETF - May Series",
       "symbol": "EMMY"
+    },
+    {
+      "reason": "buffer",
+      "security_name": "Corgi Emerging Markets Equities 15% Structured Buffer ETF - September Series",
+      "symbol": "EMSE"
+    },
+    {
+      "reason": "buffer",
+      "security_name": "Innovator Emerging Markets Power Buffer ETF - October",
+      "symbol": "EOCT"
+    },
+    {
+      "reason": "etn",
+      "security_name": "Leverage Shares 2X Long ETN Daily ETF",
+      "symbol": "ETNG"
     }
   ],
-  "total_excluded": 637
+  "total_excluded": 628
 }
