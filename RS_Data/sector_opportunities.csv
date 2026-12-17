@@ -1,19 +1,21 @@
 SectorRank,Sector,LeaderRank,Ticker,Leader_Score,Setup_Type,Tightness,Setup_Price,Dist_52WH_%,ATR_%,RS Percentile,1M_RS Percentile,3M_RS Percentile,6M_RS Percentile,IPO,Gap (%),HVE,SMA50,SMA200,SMA10W,SMA30W,Industry
-1,Health technology,1,SI,95.8,RS Leader,,23.37,,,96.0,95.0,96.0,93.0,NO,0.0,NO,20.85,18.35,21.41,20.16,Medical specialties
-2,Technology services,1,METAM,60.9,RS Leader,,53.92,,,85.0,92.0,,,YES,1.07,NO,,,,,Internet software/Services
-2,Technology services,2,NIQ,56.9,RS Leader,,15.94,,,93.0,7.0,30.0,98.0,NO,0.0,NO,18.37,13.88,18.12,15.04,Packaged software
-3,Healthcare,1,AVRX,98.0,RS Leader,,23.41,,,98.0,98.0,98.0,98.0,NO,3.53,NO,7.32,7.16,8.1,5.96,Biotechnology
-3,Healthcare,2,SLGL,98.0,RS Leader,,231.25,,,98.0,98.0,98.0,98.0,NO,0.72,NO,103.7,82.24,108.16,85.85,Biotechnology
-3,Healthcare,3,IRLA,98.0,RS Leader,,64.21,,,98.0,98.0,98.0,98.0,NO,0.0,NO,39.48,28.1,41.63,30.84,Biotechnology
-3,Healthcare,4,CARL,98.0,RS Leader,,25.29,,,98.0,98.0,98.0,98.0,NO,0.0,NO,17.91,13.57,18.76,15.08,Health Information Services
-3,Healthcare,5,FENC,98.0,RS Leader,,17.02,,,98.0,98.0,98.0,97.0,NO,0.0,NO,12.21,10.03,12.54,11.22,Biotechnology
-4,Communication Services,1,FIRY,98.0,RS Leader,,15.69,,,98.0,98.0,98.0,97.0,NO,0.79,NO,13.56,9.26,13.86,11.15,Electronic Gaming & Multimedia
-4,Communication Services,2,ATEX,97.2,RS Leader,,99.13,,,98.0,97.0,96.0,92.0,NO,0.0,NO,86.58,74.83,86.9,87.06,Telecom Services
-4,Communication Services,3,CRTO,97.0,RS Leader,,26.52,,,96.0,98.0,98.0,96.0,NO,5.55,YES,17.97,18.23,18.66,18.43,Advertising Agencies
-4,Communication Services,4,LFTO,95.6,RS Leader,,28.98,,,94.0,96.0,98.0,85.0,NO,0.0,NO,20.49,,21.97,,Advertising Agencies
-4,Communication Services,5,MGNI,95.6,RS Leader,,31.22,,,97.0,93.0,95.0,97.0,NO,0.0,NO,26.42,19.99,26.75,23.02,Advertising Agencies
-5,Miscellaneous,1,EIIA,75.5,RS Leader,,25.16,,,70.0,84.0,79.0,71.0,NO,0.0,NO,24.99,25.15,24.91,25.12,Investment trusts
-5,Miscellaneous,2,SAY,71.1,RS Leader,,25.06,,,66.0,75.0,77.0,67.0,NO,0.0,NO,25.18,25.25,25.13,25.2,Investment trusts
-5,Miscellaneous,3,ECCU,71.0,RS Leader,,24.99,,,68.0,71.0,76.0,70.0,NO,0.0,NO,25.05,25.16,25.04,25.16,Investment trusts
-5,Miscellaneous,4,NMFCZ,69.5,RS Leader,,25.14,,,65.0,80.0,70.0,70.0,NO,0.0,NO,25.2,25.3,25.16,25.27,Investment trusts
-5,Miscellaneous,5,GECCG,68.8,RS Leader,,24.66,,,66.0,71.0,72.0,66.0,NO,0.0,NO,24.55,24.75,24.6,24.77,Investment trusts
+1,Distribution services,1,MCK,77.7,RS Leader,,1030.89,,,92.0,19.0,93.0,94.0,NO,0.0,NO,1037.75,889.36,1048.46,909.81,Medical distributors
+1,Distribution services,2,MSM,66.0,RS Leader,,115.16,,,85.0,53.0,43.0,58.0,NO,0.84,NO,118.42,113.39,116.11,119.66,Wholesale distributors
+2,Health services,1,LMRI,94.8,RS Leader,,16.12,,,95.0,91.0,97.0,97.0,NO,0.0,NO,13.24,11.17,13.73,11.83,Medical/Nursing services
+2,Health services,2,LH,92.3,RS Leader,,381.89,,,95.0,83.0,94.0,96.0,NO,0.0,NO,357.9,303.31,362.46,319.82,Medical/Nursing services
+2,Health services,3,PACS,89.0,RS Leader,,48.99,,,93.0,73.0,93.0,94.0,NO,0.0,NO,47.15,41.35,47.65,44.28,Hospital/Nursing management
+2,Health services,4,NRC,85.7,RS Leader,,25.66,,,94.0,51.0,95.0,94.0,NO,0.0,NO,24.4,20.74,24.78,22.0,Services to the health industry
+2,Health services,5,OPCH,85.5,RS Leader,,31.45,,,91.0,56.0,96.0,95.0,NO,0.0,NO,31.49,25.86,31.54,25.84,Medical/Nursing services
+3,Health technology,1,KOD,97.8,RS Leader,,134.4,,,98.0,97.0,98.0,98.0,NO,0.0,NO,104.26,56.19,106.38,64.45,Biotechnology
+3,Health technology,2,MOBI,97.5,RS Leader,,18.68,,,97.0,98.0,98.0,93.0,NO,0.0,NO,12.75,,13.38,12.19,Medical specialties
+3,Health technology,3,MBX,97.4,RS Leader,,80.82,,,98.0,98.0,96.0,97.0,NO,0.0,NO,57.96,49.51,59.1,56.94,Biotechnology
+3,Health technology,4,MRNA,97.2,RS Leader,,242.05,,,98.0,94.0,98.0,98.0,NO,0.0,NO,228.53,117.49,227.15,144.3,Biotechnology
+3,Health technology,5,MANE,97.1,RS Leader,,148.83,,,98.0,95.0,97.0,96.0,NO,1.39,NO,132.16,105.41,131.67,116.59,Pharmaceuticals: major
+4,Healthcare,1,AVRX,98.0,RS Leader,,28.23,,,98.0,98.0,98.0,98.0,NO,0.0,NO,7.75,7.23,8.58,6.12,Biotechnology
+4,Healthcare,2,SLGL,98.0,RS Leader,,242.72,,,98.0,98.0,98.0,98.0,NO,0.32,NO,107.12,83.02,109.3,86.23,Biotechnology
+4,Healthcare,3,IRLA,98.0,RS Leader,,70.73,,,98.0,98.0,98.0,98.0,NO,0.0,NO,40.36,28.35,42.28,31.05,Biotechnology
+4,Healthcare,4,CARL,98.0,RS Leader,,26.94,,,98.0,98.0,98.0,98.0,NO,1.5,NO,18.17,13.64,18.92,15.13,Health Information Services
+4,Healthcare,5,ALKS,98.0,RS Leader,,69.01,,,98.0,98.0,98.0,96.0,NO,0.64,NO,47.53,43.32,49.47,47.93,Drug Manufacturers - Specialty & Generic
+5,Communications,1,OOMA,93.2,RS Leader,,24.04,,,96.0,97.0,86.0,95.0,NO,1.33,NO,19.49,18.88,19.58,20.16,Major telecommunications
+5,Communications,2,LILAP,62.7,RS Leader,,19.08,,,89.0,37.0,36.0,77.0,NO,0.0,NO,19.49,,19.44,,Major telecommunications
+5,Communications,3,KT,16.7,RS Leader,,17.08,,,15.0,13.0,22.0,38.0,NO,0.0,NO,17.64,19.15,17.5,18.25,Major telecommunications
