@@ -1,21 +1,19 @@
 SectorRank,Sector,LeaderRank,Ticker,Leader_Score,Setup_Type,Tightness,Setup_Price,Dist_52WH_%,ATR_%,RS Percentile,1M_RS Percentile,3M_RS Percentile,6M_RS Percentile,IPO,Gap (%),HVE,SMA50,SMA200,SMA10W,SMA30W,Industry
-1,Distribution services,1,MCK,77.7,RS Leader,,1030.89,,,92.0,19.0,93.0,94.0,NO,0.0,NO,1037.75,889.36,1048.46,909.81,Medical distributors
-1,Distribution services,2,MSM,66.0,RS Leader,,115.16,,,85.0,53.0,43.0,58.0,NO,0.84,NO,118.42,113.39,116.11,119.66,Wholesale distributors
-2,Health services,1,LMRI,94.8,RS Leader,,16.12,,,95.0,91.0,97.0,97.0,NO,0.0,NO,13.24,11.17,13.73,11.83,Medical/Nursing services
-2,Health services,2,LH,92.3,RS Leader,,381.89,,,95.0,83.0,94.0,96.0,NO,0.0,NO,357.9,303.31,362.46,319.82,Medical/Nursing services
-2,Health services,3,PACS,89.0,RS Leader,,48.99,,,93.0,73.0,93.0,94.0,NO,0.0,NO,47.15,41.35,47.65,44.28,Hospital/Nursing management
-2,Health services,4,NRC,85.7,RS Leader,,25.66,,,94.0,51.0,95.0,94.0,NO,0.0,NO,24.4,20.74,24.78,22.0,Services to the health industry
-2,Health services,5,OPCH,85.5,RS Leader,,31.45,,,91.0,56.0,96.0,95.0,NO,0.0,NO,31.49,25.86,31.54,25.84,Medical/Nursing services
-3,Health technology,1,KOD,97.8,RS Leader,,134.4,,,98.0,97.0,98.0,98.0,NO,0.0,NO,104.26,56.19,106.38,64.45,Biotechnology
-3,Health technology,2,MOBI,97.5,RS Leader,,18.68,,,97.0,98.0,98.0,93.0,NO,0.0,NO,12.75,,13.38,12.19,Medical specialties
-3,Health technology,3,MBX,97.4,RS Leader,,80.82,,,98.0,98.0,96.0,97.0,NO,0.0,NO,57.96,49.51,59.1,56.94,Biotechnology
-3,Health technology,4,MRNA,97.2,RS Leader,,242.05,,,98.0,94.0,98.0,98.0,NO,0.0,NO,228.53,117.49,227.15,144.3,Biotechnology
-3,Health technology,5,MANE,97.1,RS Leader,,148.83,,,98.0,95.0,97.0,96.0,NO,1.39,NO,132.16,105.41,131.67,116.59,Pharmaceuticals: major
-4,Healthcare,1,AVRX,98.0,RS Leader,,28.23,,,98.0,98.0,98.0,98.0,NO,0.0,NO,7.75,7.23,8.58,6.12,Biotechnology
-4,Healthcare,2,SLGL,98.0,RS Leader,,242.72,,,98.0,98.0,98.0,98.0,NO,0.32,NO,107.12,83.02,109.3,86.23,Biotechnology
-4,Healthcare,3,IRLA,98.0,RS Leader,,70.73,,,98.0,98.0,98.0,98.0,NO,0.0,NO,40.36,28.35,42.28,31.05,Biotechnology
-4,Healthcare,4,CARL,98.0,RS Leader,,26.94,,,98.0,98.0,98.0,98.0,NO,1.5,NO,18.17,13.64,18.92,15.13,Health Information Services
-4,Healthcare,5,ALKS,98.0,RS Leader,,69.01,,,98.0,98.0,98.0,96.0,NO,0.64,NO,47.53,43.32,49.47,47.93,Drug Manufacturers - Specialty & Generic
-5,Communications,1,OOMA,93.2,RS Leader,,24.04,,,96.0,97.0,86.0,95.0,NO,1.33,NO,19.49,18.88,19.58,20.16,Major telecommunications
-5,Communications,2,LILAP,62.7,RS Leader,,19.08,,,89.0,37.0,36.0,77.0,NO,0.0,NO,19.49,,19.44,,Major telecommunications
-5,Communications,3,KT,16.7,RS Leader,,17.08,,,15.0,13.0,22.0,38.0,NO,0.0,NO,17.64,19.15,17.5,18.25,Major telecommunications
+1,Health technology,1,SI,96.1,RS Leader,,24.43,,,96.0,95.0,97.0,94.0,NO,0.0,NO,21.1,18.46,21.51,20.2,Medical specialties
+2,Technology services,1,METAM,61.6,RS Leader,,56.14,,,86.0,93.0,,,YES,0.54,NO,,,,,Internet software/Services
+2,Technology services,2,NIQ,55.7,RS Leader,,16.28,,,92.0,14.0,23.0,98.0,NO,0.38,NO,18.31,13.91,18.15,15.05,Packaged software
+3,Healthcare,1,AVRX,98.0,RS Leader,,28.0,,,98.0,98.0,98.0,98.0,NO,0.0,NO,8.18,7.31,8.56,6.11,Biotechnology
+3,Healthcare,2,SLGL,98.0,RS Leader,,253.0,,,98.0,98.0,98.0,98.0,NO,0.0,NO,110.77,83.89,110.33,86.57,Biotechnology
+3,Healthcare,3,IRLA,98.0,RS Leader,,69.97,,,98.0,98.0,98.0,98.0,NO,0.0,NO,41.18,28.59,42.21,31.03,Biotechnology
+3,Healthcare,4,CARL,98.0,RS Leader,,26.72,,,98.0,98.0,98.0,98.0,NO,0.0,NO,18.42,13.71,18.9,15.13,Health Information Services
+3,Healthcare,5,FENC,97.8,RS Leader,,17.92,,,98.0,97.0,98.0,97.0,NO,0.0,NO,12.5,10.13,12.63,11.25,Biotechnology
+4,Communication Services,1,ATEX,97.2,RS Leader,,111.66,,,98.0,97.0,96.0,95.0,NO,0.0,NO,87.84,75.55,88.15,87.48,Telecom Services
+4,Communication Services,2,CRTO,96.8,RS Leader,,26.45,,,96.0,97.0,98.0,96.0,NO,0.0,NO,18.43,18.31,18.65,18.43,Advertising Agencies
+4,Communication Services,3,LFTO,96.8,RS Leader,,33.81,,,96.0,97.0,98.0,93.0,NO,0.0,NO,21.14,,22.45,,Advertising Agencies
+4,Communication Services,4,FIRY,96.7,RS Leader,,16.14,,,98.0,93.0,97.0,97.0,NO,0.0,NO,13.71,9.38,13.9,11.16,Electronic Gaming & Multimedia
+4,Communication Services,5,MGNI,96.3,RS Leader,,32.88,,,97.0,95.0,96.0,97.0,NO,0.0,NO,26.72,20.18,26.92,23.08,Advertising Agencies
+5,Technology,1,RYDE,98.0,RS Leader,,21.0,,,98.0,98.0,98.0,98.0,NO,0.0,NO,5.98,2.11,4.98,2.15,Software - Application
+5,Technology,2,NTSK,98.0,RS Leader,,39.29,,,98.0,98.0,98.0,98.0,NO,3.26,NO,26.2,15.78,27.28,18.24,Software - Infrastructure
+5,Technology,3,NAVN,97.8,RS Leader,,34.04,,,98.0,97.0,98.0,96.0,NO,0.0,NO,27.3,22.29,27.77,25.43,Software - Application
+5,Technology,4,RPD,97.8,RS Leader,,20.34,,,98.0,97.0,98.0,98.0,NO,2.06,NO,15.82,10.63,16.07,12.35,Software - Infrastructure
+5,Technology,5,TENB,97.8,RS Leader,,57.18,,,98.0,97.0,98.0,98.0,NO,3.71,NO,46.48,33.31,47.08,38.41,Software - Infrastructure
