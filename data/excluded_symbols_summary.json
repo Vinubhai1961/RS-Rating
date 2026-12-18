@@ -3,7 +3,7 @@
     "autocallable": 38,
     "buffer": 436,
     "covered call": 29,
-    "etn": 18,
+    "etn": 13,
     "income strategy": 48,
     "microsectors": 37,
     "weeklypay": 16,
@@ -296,11 +296,6 @@
       "symbol": "BCCC"
     },
     {
-      "reason": "etn",
-      "security_name": "ETRACS Quarterly Pay 1.5x Leveraged MarketVector BDC Liquid Index ETN due June 10, 2050",
-      "symbol": "BDCX"
-    },
-    {
       "reason": "buffer",
       "security_name": "Innovator U.S. Equity Buffer ETF - December",
       "symbol": "BDEC"
@@ -534,11 +529,6 @@
       "reason": "autocallable",
       "security_name": "Calamos Least-Of Autocallable Income ETF",
       "symbol": "CAYN"
-    },
-    {
-      "reason": "etn",
-      "security_name": "ETRACS Monthly Pay 1.5X Leveraged Closed-End Fund Index ETN",
-      "symbol": "CEFD"
     },
     {
       "reason": "buffer",
@@ -1009,7 +999,17 @@
       "reason": "etn",
       "security_name": "Leverage Shares 2X Long ETN Daily ETF",
       "symbol": "ETNG"
+    },
+    {
+      "reason": "buffer",
+      "security_name": "FT Vest U.S. Equity Buffer ETF - April",
+      "symbol": "FAPR"
+    },
+    {
+      "reason": "buffer",
+      "security_name": "FT Vest U.S. Equity Buffer ETF - August",
+      "symbol": "FAUG"
     }
   ],
-  "total_excluded": 628
+  "total_excluded": 623
 }
