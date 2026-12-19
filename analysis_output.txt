@@ -1,23 +1,23 @@
-Analysis of nasdaqtraded.txt (as of 2026-12-18 04:33:34):
+Analysis of nasdaqtraded.txt (as of 2026-12-19 04:27:17):
 
-1. Total Securities: 13309
+1. Total Securities: 13313
    - Represents the total number of securities listed across all exchanges in the file.
 
-2. Number of ETFs: 5883
+2. Number of ETFs: 5885
    - Counts securities marked as ETFs (ETF = Y), which track indices, commodities, or asset baskets.
 
 3. Security Type Breakdown:
-ETF                5883
+ETF                5885
 Common Stock       3961
-Other              2319
+Other              2320
 Preferred Stock     433
 Warrant             381
-Other               332
+Other               333
    - Categorizes securities based on ETF status and keywords in Security Name (e.g., Common Stock, Preferred Stock). Top 5 types shown, others in 'Other'.
 
 4. Securities by Exchange:
 Exchange Name
-Other            5625
+Other            5629
 NASDAQ           2855
 NYSE Arca        2803
 BATS             1711
@@ -33,7 +33,7 @@ IEX                       0     0      3                0     0        0
 NASDAQ                 1545    72    825              309    74       30
 NYSE American           177     0    104               17     6        8
 NYSE Arca                 1  2787     12                0     3        0
-Other                  2236  1319   1369              107   249      343
+Other                  2236  1321   1370              107   250      343
    - Shows the count of each security type per exchange (e.g., ETFs on NASDAQ).
 
 6. NASDAQ Market Categories:
@@ -49,10 +49,10 @@ No distressed securities found.
 
 9. Top 5 Sectors:
 Sector
-Unknown       11489
+Unknown       11492
 Financial       631
 Technology      497
-Healthcare      328
+Healthcare      329
 Energy          316
    - Inferred from Security Name keywords, showing the most common industries.
 
@@ -71,22 +71,22 @@ Chart.js Pie Chart for Security Types:
   "type": "pie",
   "data": {
     "labels": [
-      "ETF: 5883",
+      "ETF: 5885",
       "Common Stock: 3961",
-      "Other: 2319",
+      "Other: 2320",
       "Preferred Stock: 433",
       "Warrant: 381",
-      "Other: 332"
+      "Other: 333"
     ],
     "datasets": [
       {
         "data": [
-          5883,
+          5885,
           3961,
-          2319,
+          2320,
           433,
           381,
-          332
+          333
         ],
         "backgroundColor": [
           "#36A2EB",
