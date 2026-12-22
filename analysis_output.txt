@@ -1,17 +1,17 @@
-Analysis of nasdaqtraded.txt (as of 2026-12-21 04:41:32):
+Analysis of nasdaqtraded.txt (as of 2026-12-22 05:57:44):
 
 1. Total Securities: 13309
    - Represents the total number of securities listed across all exchanges in the file.
 
-2. Number of ETFs: 5884
+2. Number of ETFs: 5886
    - Counts securities marked as ETFs (ETF = Y), which track indices, commodities, or asset baskets.
 
 3. Security Type Breakdown:
-ETF                5884
-Common Stock       3959
+ETF                5886
+Common Stock       3958
 Other              2319
 Preferred Stock     433
-Warrant             381
+Warrant             380
 Other               333
    - Categorizes securities based on ETF status and keywords in Security Name (e.g., Common Stock, Preferred Stock). Top 5 types shown, others in 'Other'.
 
@@ -33,7 +33,7 @@ IEX                       0     0      3                0     0        0
 NASDAQ                 1544    72    826              309    74       30
 NYSE American           177     0    104               17     6        8
 NYSE Arca                 1  2788     12                0     3        0
-Other                  2235  1318   1368              107   250      343
+Other                  2234  1320   1368              107   250      342
    - Shows the count of each security type per exchange (e.g., ETFs on NASDAQ).
 
 6. NASDAQ Market Categories:
@@ -44,7 +44,7 @@ Market Category
 7. NASDAQ Securities with Financial Issues:
 No distressed securities found.
 
-8. Number of Warrant Stocks: 381
+8. Number of Warrant Stocks: 380
    - Counts securities categorized as warrants (e.g., rights to buy stock at a specific price).
 
 9. Top 5 Sectors:
@@ -71,21 +71,21 @@ Chart.js Pie Chart for Security Types:
   "type": "pie",
   "data": {
     "labels": [
-      "ETF: 5884",
-      "Common Stock: 3959",
+      "ETF: 5886",
+      "Common Stock: 3958",
       "Other: 2319",
       "Preferred Stock: 433",
-      "Warrant: 381",
+      "Warrant: 380",
       "Other: 333"
     ],
     "datasets": [
       {
         "data": [
-          5884,
-          3959,
+          5886,
+          3958,
           2319,
           433,
-          381,
+          380,
           333
         ],
         "backgroundColor": [
