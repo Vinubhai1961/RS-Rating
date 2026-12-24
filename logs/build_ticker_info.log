@@ -15032,3 +15032,72 @@
 2026-12-23 21:32:29,226 [INFO] Elapsed Seconds               : 65.39
 2026-12-23 21:32:29,226 [INFO] ======================================================================
 2026-12-23 21:32:29,226 [INFO] ✅ Partition completed successfully.
+2026-12-24 21:31:05,542 [INFO] 🚀 Starting ticker info build - Partition 0/6
+2026-12-24 21:31:05,542 [INFO] Fetching NASDAQ symbol master list ...
+2026-12-24 21:31:05,543 [DEBUG] Starting new HTTPS connection (1): www.nasdaqtrader.com:443
+2026-12-24 21:31:05,688 [DEBUG] https://www.nasdaqtrader.com:443 "GET /dynamic/symdir/nasdaqtraded.txt HTTP/1.1" 200 235010
+2026-12-24 21:31:05,837 [INFO] Retrieved 12748 eligible symbols before ETF filtering.
+2026-12-24 21:31:05,844 [INFO] ============================================================
+2026-12-24 21:31:05,844 [INFO] ETF FILTER SUMMARY
+2026-12-24 21:31:05,844 [INFO] ============================================================
+2026-12-24 21:31:05,844 [INFO] NASDAQ eligible symbols before ETF filter: 12748
+2026-12-24 21:31:05,844 [INFO] Excluded ETF products: 626
+2026-12-24 21:31:05,844 [INFO] Remaining symbols after ETF filter: 12122
+2026-12-24 21:31:05,844 [INFO] ------------------------------------------------------------
+2026-12-24 21:31:05,844 [INFO] ETF FILTER BREAKDOWN
+2026-12-24 21:31:05,844 [INFO] autocallable              : 38
+2026-12-24 21:31:05,844 [INFO] buffer                    : 439
+2026-12-24 21:31:05,844 [INFO] covered call              : 29
+2026-12-24 21:31:05,844 [INFO] etn                       : 13
+2026-12-24 21:31:05,844 [INFO] income strategy           : 48
+2026-12-24 21:31:05,844 [INFO] microsectors              : 37
+2026-12-24 21:31:05,845 [INFO] weeklypay                 : 16
+2026-12-24 21:31:05,845 [INFO] yield premium             : 6
+2026-12-24 21:31:05,845 [INFO] ============================================================
+2026-12-24 21:31:05,845 [INFO] Final eligible symbols after ETF filtering: 12122
+2026-12-24 21:31:05,847 [INFO] Partition 1/6: 2021 symbols
+2026-12-24 21:31:05,848 [INFO] Symbols needing update in this slice: 2021
+2026-12-24 21:31:07,724 [INFO] Batch 1/14 - Updated: 141 | Unresolved: 9 | Updated total: 141
+2026-12-24 21:31:07,724 [DEBUG] Sleeping 4.61s before next batch...
+2026-12-24 21:31:14,266 [INFO] Batch 2/14 - Updated: 132 | Unresolved: 18 | Updated total: 273
+2026-12-24 21:31:14,266 [DEBUG] Sleeping 3.27s before next batch...
+2026-12-24 21:31:19,321 [INFO] Batch 3/14 - Updated: 144 | Unresolved: 6 | Updated total: 417
+2026-12-24 21:31:19,321 [DEBUG] Sleeping 2.23s before next batch...
+2026-12-24 21:31:23,360 [INFO] Batch 4/14 - Updated: 140 | Unresolved: 10 | Updated total: 557
+2026-12-24 21:31:23,360 [DEBUG] Sleeping 4.23s before next batch...
+2026-12-24 21:31:29,609 [INFO] Batch 5/14 - Updated: 137 | Unresolved: 13 | Updated total: 694
+2026-12-24 21:31:29,609 [DEBUG] Sleeping 4.60s before next batch...
+2026-12-24 21:31:36,244 [INFO] Batch 6/14 - Updated: 140 | Unresolved: 10 | Updated total: 834
+2026-12-24 21:31:36,244 [DEBUG] Sleeping 3.79s before next batch...
+2026-12-24 21:31:42,159 [INFO] Batch 7/14 - Updated: 145 | Unresolved: 5 | Updated total: 979
+2026-12-24 21:31:42,160 [DEBUG] Sleeping 2.87s before next batch...
+2026-12-24 21:31:46,988 [INFO] Batch 8/14 - Updated: 139 | Unresolved: 11 | Updated total: 1118
+2026-12-24 21:31:46,988 [DEBUG] Sleeping 2.76s before next batch...
+2026-12-24 21:31:51,662 [INFO] Batch 9/14 - Updated: 136 | Unresolved: 14 | Updated total: 1254
+2026-12-24 21:31:51,662 [DEBUG] Sleeping 4.89s before next batch...
+2026-12-24 21:31:58,542 [INFO] Batch 10/14 - Updated: 141 | Unresolved: 9 | Updated total: 1395
+2026-12-24 21:31:58,542 [DEBUG] Sleeping 4.98s before next batch...
+2026-12-24 21:32:05,462 [INFO] Batch 11/14 - Updated: 140 | Unresolved: 10 | Updated total: 1535
+2026-12-24 21:32:05,462 [DEBUG] Sleeping 4.87s before next batch...
+2026-12-24 21:32:13,064 [INFO] Batch 12/14 - Updated: 145 | Unresolved: 5 | Updated total: 1680
+2026-12-24 21:32:13,064 [DEBUG] Sleeping 4.37s before next batch...
+2026-12-24 21:32:19,825 [INFO] Batch 13/14 - Updated: 141 | Unresolved: 9 | Updated total: 1821
+2026-12-24 21:32:19,825 [DEBUG] Sleeping 4.27s before next batch...
+2026-12-24 21:32:25,675 [INFO] Batch 14/14 - Updated: 69 | Unresolved: 2 | Updated total: 1890
+2026-12-24 21:32:25,675 [INFO] Retry sub-pass for 131 unresolved symbols ...
+2026-12-24 21:32:28,025 [INFO] Retry batch updated: 0 | still unresolved: 131
+2026-12-24 21:32:31,692 [INFO] ======================================================================
+2026-12-24 21:32:31,692 [INFO] BUILD TICKER INFO - PARTITION SUMMARY
+2026-12-24 21:32:31,692 [INFO] ======================================================================
+2026-12-24 21:32:31,692 [INFO] Timestamp Utc                 : 2026-12-24T21:32:31
+2026-12-24 21:32:31,692 [INFO] Partition Index               : 0
+2026-12-24 21:32:31,692 [INFO] Partition Total               : 6
+2026-12-24 21:32:31,692 [INFO] Symbols In Slice              : 2021
+2026-12-24 21:32:31,692 [INFO] Symbols Needing Update        : 2021
+2026-12-24 21:32:31,692 [INFO] Batches Run                   : 14
+2026-12-24 21:32:31,692 [INFO] Total Updated                 : 1890
+2026-12-24 21:32:31,692 [INFO] Unresolved After Run          : 131
+2026-12-24 21:32:31,692 [INFO] Entries In File               : 2021
+2026-12-24 21:32:31,692 [INFO] Elapsed Seconds               : 86.15
+2026-12-24 21:32:31,692 [INFO] ======================================================================
+2026-12-24 21:32:31,692 [INFO] ✅ Partition completed successfully.
