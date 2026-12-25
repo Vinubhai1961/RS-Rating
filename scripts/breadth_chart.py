@@ -23,6 +23,7 @@ Extra options:
     --index SPY    overlay an index (needs: pip install yfinance)
 
 Requires: pandas, matplotlib, plotly   (pip install pandas matplotlib plotly)
+The HTML is fully self-contained (works offline, ~4 MB).
 """
 
 import argparse
@@ -84,15 +85,10 @@ def tidy(ax, df, pct=False):
         ax.yaxis.set_major_formatter(lambda v, _: f"{v:.0f}%")
 
 
-def label_last(ax, df, col, color, name, dy=8):
-    """Annotate the final value of a series (dy staggers overlapping labels)."""
-    s = df[col].dropna()
-    if s.empty:
-        return
-    ax.annotate(f"{name} {s.iloc[-1]:.1f}",
-                xy=(s.index[-1], s.iloc[-1]),
-                xytext=(-4, dy), textcoords="offset points",
-                ha="right", fontsize=9, fontweight="bold", color=color)
+def last(df, col):
+    """Latest value of a column, formatted for legend labels."""
+    v = df[col].dropna()
+    return f"{v.iloc[-1]:.1f}" if len(v) else "n/a"
 
 
 # ---------------------------------------------------------------- panels
@@ -101,11 +97,10 @@ def panel_ma(ax, df):
                                  ("Above 50SMA %", GREEN, "50-DMA", -32),
                                  ("Above 200SMA %", GOLD, "200-DMA", 10)]:
         if col in df:
-            ax.plot(df.index, df[col], color=color, lw=2.2, label=f"% > {name}")
-            label_last(ax, df, col, color, name, dy)
+            ax.plot(df.index, df[col], color=color, lw=2.2, label=f"% > {name}  ({last(df, col)})")
     ax.axhline(50, color="#999999", lw=1, ls="--")
     ax.set_title("Participation: % of stocks above moving averages")
-    ax.legend(loc="lower left", ncol=3, fontsize=9)
+    ax.legend(loc="lower left", ncol=1, fontsize=9)
     tidy(ax, df, pct=True)
 
 
@@ -122,11 +117,9 @@ def panel_thrust(ax, df):
 
 def panel_momentum(ax, df):
     if "UP 20% in 5Days" in df:
-        ax.plot(df.index, df["UP 20% in 5Days"], color=GREEN, lw=2.2, label="Up 20% in 5 days")
-        label_last(ax, df, "UP 20% in 5Days", GREEN, "up")
+        ax.plot(df.index, df["UP 20% in 5Days"], color=GREEN, lw=2.2, label=f"Up 20% in 5 days  ({last(df, 'UP 20% in 5Days')})")
     if "Down 20% in 5Days" in df:
-        ax.plot(df.index, df["Down 20% in 5Days"], color=RED, lw=2.2, label="Down 20% in 5 days")
-        label_last(ax, df, "Down 20% in 5Days", RED, "dn")
+        ax.plot(df.index, df["Down 20% in 5Days"], color=RED, lw=2.2, label=f"Down 20% in 5 days  ({last(df, 'Down 20% in 5Days')})")
     ax.set_ylim(bottom=0)
     ax.set_title("Momentum extremes: stocks moving +/-20% in 5 days")
     ax.legend(loc="upper left", fontsize=9)
@@ -135,11 +128,9 @@ def panel_momentum(ax, df):
 
 def panel_hl(ax, df):
     if "0-25% 52WKH %" in df:
-        ax.plot(df.index, df["0-25% 52WKH %"], color=GREEN, lw=2.2, label="Within 25% of 52wk HIGH")
-        label_last(ax, df, "0-25% 52WKH %", GREEN, "high")
+        ax.plot(df.index, df["0-25% 52WKH %"], color=GREEN, lw=2.2, label=f"Within 25% of 52wk HIGH  ({last(df, '0-25% 52WKH %')}%)")
     if "0-25% 52WKL %" in df:
-        ax.plot(df.index, df["0-25% 52WKL %"], color=RED, lw=2.2, label="Within 25% of 52wk LOW")
-        label_last(ax, df, "0-25% 52WKL %", RED, "low")
+        ax.plot(df.index, df["0-25% 52WKL %"], color=RED, lw=2.2, label=f"Within 25% of 52wk LOW  ({last(df, '0-25% 52WKL %')}%)")
     ax.set_title("Proximity to 52-week highs vs lows")
     ax.legend(loc="center left", fontsize=9)
     tidy(ax, df, pct=True)
@@ -289,7 +280,7 @@ def interactive(df, outdir, index_symbol=None):
         legend=dict(orientation="h", y=1.07),
         margin=dict(t=130))
     path = os.path.join(outdir, "breadth_interactive.html")
-    fig.write_html(path, include_plotlyjs="cdn")
+    fig.write_html(path, include_plotlyjs=True)
     return path
 
 
