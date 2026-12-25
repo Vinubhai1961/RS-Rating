@@ -23,7 +23,7 @@ jobs:
       - name: Install dependencies
         run: |
           pip install --upgrade pip
-          pip install pandas numpy
+          pip install pandas numpy matplotlib plotly
 
       - name: Build market breadth
         run: |
@@ -33,12 +33,19 @@ jobs:
             --output-dir market_breadth \
             --timezone America/New_York
 
+      - name: Build breadth charts (PNG + interactive HTML)
+        run: |
+          CSV=$(ls market_breadth/market_breadth_*.csv | sort | tail -n 1)
+          echo "Charting $CSV"
+          python scripts/breadth_chart.py "$CSV" --outdir market_breadth/charts
+
       - name: Commit and push if market breadth changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add market_breadth/market_breadth_*.csv || true
+          git add market_breadth/charts || true
 
           if git diff --staged --quiet; then
             echo "No changes to market_breadth files"
