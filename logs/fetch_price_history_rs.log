@@ -1,14 +1,14 @@
 ===== FETCH PRICE HISTORY RS LOG - COMBINED =====
-Run Date: 2026-12-24 17:54:31 EDT
+Run Date: 2026-12-28 17:54:11 EDT
 Total Partitions: 4
 
 >>> Partition 0 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-12-24 21:50:45
-Successful: 1852 | Skipped: 1 | Failed: 0
+FINAL SUMMARY - Partition finished at 2026-12-28 21:50:12
+Successful: 1850 | Skipped: 1 | Failed: 0
 --- Skipped Tickers ---
-AAIB: Too few valid rows: 1
+AXMVV: Too few valid rows: 1
 ================================================================================
 
 === END OF PARTITION 0 ===
@@ -16,10 +16,11 @@ AAIB: Too few valid rows: 1
 >>> Partition 1 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-12-24 21:50:49
-Successful: 1852 | Skipped: 1 | Failed: 0
+FINAL SUMMARY - Partition finished at 2026-12-28 21:48:54
+Successful: 1849 | Skipped: 2 | Failed: 0
 --- Skipped Tickers ---
-JOHI: Too few valid rows: 1
+FLEXV: Too few valid rows: 1
+FYEG: Too few valid rows: 1
 ================================================================================
 
 === END OF PARTITION 1 ===
@@ -27,10 +28,8 @@ JOHI: Too few valid rows: 1
 >>> Partition 2 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-12-24 21:50:53
-Successful: 1852 | Skipped: 1 | Failed: 0
---- Skipped Tickers ---
-QNDP: Too few valid rows: 1
+FINAL SUMMARY - Partition finished at 2026-12-28 21:50:51
+Successful: 1851 | Skipped: 0 | Failed: 0
 ================================================================================
 
 === END OF PARTITION 2 ===
@@ -38,11 +37,13 @@ QNDP: Too few valid rows: 1
 >>> Partition 3 Log
 
 ================================================================================
-FINAL SUMMARY - Partition finished at 2026-12-24 21:51:42
-Successful: 1848 | Skipped: 5 | Failed: 0
+FINAL SUMMARY - Partition finished at 2026-12-28 21:50:37
+Successful: 1845 | Skipped: 7 | Failed: 0
 --- Skipped Tickers ---
 SDC: Too few valid rows: 1
+TAIV: Too few valid rows: 1
 TFIX: Too few valid rows: 1
+TMQQ: Too few valid rows: 1
 TRLL: Too few valid rows: 1
 VEN: Too few valid rows: 1
 YASX: Too few valid rows: 1
