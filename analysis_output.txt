@@ -1,6 +1,6 @@
-Analysis of nasdaqtraded.txt (as of 2026-12-31 05:34:07):
+Analysis of nasdaqtraded.txt (as of 2027-01-01 05:54:22):
 
-1. Total Securities: 13295
+1. Total Securities: 13296
    - Represents the total number of securities listed across all exchanges in the file.
 
 2. Number of ETFs: 5889
@@ -8,7 +8,7 @@ Analysis of nasdaqtraded.txt (as of 2026-12-31 05:34:07):
 
 3. Security Type Breakdown:
 ETF                5889
-Common Stock       3956
+Common Stock       3957
 Other              2310
 Preferred Stock     432
 Warrant             378
@@ -17,7 +17,7 @@ Other               330
 
 4. Securities by Exchange:
 Exchange Name
-Other            5615
+Other            5616
 NASDAQ           2851
 NYSE Arca        2811
 BATS             1706
@@ -33,7 +33,7 @@ IEX                       0     0      3                0     0        0
 NASDAQ                 1543    71    825              309    73       30
 NYSE American           176     0    103               17     6        7
 NYSE Arca                 1  2795     12                0     3        0
-Other                  2234  1323   1361              106   248      341
+Other                  2235  1323   1361              106   248      341
    - Shows the count of each security type per exchange (e.g., ETFs on NASDAQ).
 
 6. NASDAQ Market Categories:
@@ -49,7 +49,7 @@ No distressed securities found.
 
 9. Top 5 Sectors:
 Sector
-Unknown       11478
+Unknown       11479
 Financial       629
 Technology      495
 Healthcare      329
@@ -72,7 +72,7 @@ Chart.js Pie Chart for Security Types:
   "data": {
     "labels": [
       "ETF: 5889",
-      "Common Stock: 3956",
+      "Common Stock: 3957",
       "Other: 2310",
       "Preferred Stock: 432",
       "Warrant: 378",
@@ -82,7 +82,7 @@ Chart.js Pie Chart for Security Types:
       {
         "data": [
           5889,
-          3956,
+          3957,
           2310,
           432,
           378,
